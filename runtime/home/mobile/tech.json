@@ -1,0 +1,57 @@
+{
+ "c2d": {
+  "putImageData": 5,
+  "drawImage": 8,
+  "stroke": 8631,
+  "fill": 1648,
+  "fillRect": 310,
+  "createPattern": 23,
+  "clip": 7,
+  "createRadialGradient": 22,
+  "createLinearGradient": 7
+ },
+ "offscreen": 0,
+ "workers": [],
+ "sharedWorkers": [],
+ "serviceWorkers": [],
+ "serviceWorkerRegs": [],
+ "worklets": [],
+ "audio": {
+  "contexts": 0,
+  "nodes": {},
+  "connections": 0,
+  "sampleRate": 0
+ },
+ "wasm": [],
+ "gpu": {
+  "requested": true,
+  "adapter": null,
+  "device": null,
+  "error": "no adapter",
+  "wgsl": 0,
+  "renderPipelines": 0,
+  "computePipelines": 0,
+  "bindGroups": 0,
+  "bindGroupLayouts": 0,
+  "buffers": 0,
+  "bufferBytes": 0,
+  "textures": [],
+  "samplers": 0,
+  "renderPasses": 0,
+  "computePasses": 0,
+  "draws": 0,
+  "dispatches": 0,
+  "submits": 0,
+  "canvasFormats": []
+ },
+ "gpuProbe": "adapter available",
+ "cdpWorkers": [],
+ "shadowRoots": 0,
+ "customElements": [],
+ "iframes": [
+  {
+   "src": "",
+   "title": "Powered by Netlify"
+  }
+ ]
+}

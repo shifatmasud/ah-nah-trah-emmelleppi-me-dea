@@ -1,0 +1,68 @@
+175	13	ExpressionStatement	"use strict";
+192	95	var	script :LogicalExpression
+290	20	IfStatement	if (!script) return;
+314	26	var	ds :MemberExpression
+344	83	var	warn :ArrowFunctionExpression
+431	25	var	raw :MemberExpression
+459	17	IfStatement	if (!raw) return;
+479	73	var	variant :ConditionalExpression
+555	53	IfStatement	if (!variant) return warn("unknown variant: " + raw);
+612	60	var	APP_HOSTS :ArrayExpression
+675	78	var	APP_HOST :ConditionalExpression
+756	163	var	SITE_ID :ConditionalExpression
+923	63	IfStatement	if (!APP_HOST) return warn("missing or invalid data-app-host");
+989	104	IfStatement	if (variant === "owner-private" && !SITE_ID) return warn("missing or invalid
+1334	67	var	HIDEABLE :LogicalExpression
+1807	35	var	UTM_SOURCE :Literal
+2100	25	var	HUD_VARIANT :Literal
+2128	82	IfStatement	if (HUD_VARIANT === "main" || !/^[a-z0-9-]+$/.test(HUD_VARIANT)) HUD_VARIANT = "
+2214	113	IfStatement	if ( document.getElementById("nl-hud-frame") || document.getElementById(
+2397	46	var	STORE_KEY :BinaryExpression
+2558	71	var	HIDE_TTL_MS :ConditionalExpression
+2632	174	var	writeState :ArrowFunctionExpression
+3042	198	var	hiddenIsLive :ArrowFunctionExpression
+3325	343	var	readState :ArrowFunctionExpression
+3671	92	var	hideValue :ArrowFunctionExpression
+3767	26	var	saved :CallExpression
+3796	31	IfStatement	if (saved === "hidden") return;
+3830	71	var	startMinimized :LogicalExpression
+3905	92	var	overview :ArrowFunctionExpression
+4000	144	var	hudLink :ArrowFunctionExpression
+4147	90	var	promptLink :ArrowFunctionExpression
+4389	1473	var	LOGO :ArrowFunctionExpression
+5865	672	var	AI_SVG :ArrowFunctionExpression
+6540	1336	var	SHARE_SVG :TemplateLiteral
+7879	1138	var	TOOLS_SVG :TemplateLiteral
+9020	318	var	LOCK_SVG :TemplateLiteral
+9341	1426	var	LAUNCH_SVG :TemplateLiteral
+10771	392	var	CHEVRON_SVG :ArrowFunctionExpression
+11167	218	var	CLOSE_SVG :TemplateLiteral
+11389	246	var	ARROW_UP_SVG :TemplateLiteral
+11639	93	var	FONT :TemplateLiteral
+11736	41	var	PAD :ObjectExpression
+11780	28	var	INSET :BinaryExpression
+11812	32	var	VW :Literal
+11847	32	var	VH :Literal
+11883	19	var	NARROW :Literal
+11906	194	var	rootClass :ArrowFunctionExpression
+12104	1405	var	BASE_CSS :TemplateLiteral
+13513	1349	var	MEASURE_JS :TemplateLiteral
+14928	6928	function()	publicDoc
+21898	11212	function()	ownerPrivateDoc
+33140	47	var	frame :CallExpression
+33191	140	var	base :Literal
+33335	31	var	CLOSED :Literal
+33370	435	IfStatement	if (variant === "public") { frame.id = "nl-badge-frame"; frame.setAttrib
+33809	16	var	BLEED :Literal
+33829	502	function(boxes,w,h,dx,dy)	clipFor
+34335	901	var	onMessage :ArrowFunctionExpression
+35239	46	ExpressionStatement	window.addEventListener("message", onMessage);
+35289	206	var	sendViewport :ArrowFunctionExpression
+35498	19	var	queued :Literal
+35520	166	var	onViewportChange :ArrowFunctionExpression
+35689	45	ExpressionStatement	frame.addEventListener("load", sendViewport);
+35737	52	ExpressionStatement	window.addEventListener("resize", onViewportChange);
+35792	63	ExpressionStatement	window.addEventListener("orientationchange", onViewportChange);
+35859	230	function()	teardown
+36093	53	var	mount :ArrowFunctionExpression
+36149	88	IfStatement	if (document.body) mount(); else document.addEventListener("DOMContentLoaded",

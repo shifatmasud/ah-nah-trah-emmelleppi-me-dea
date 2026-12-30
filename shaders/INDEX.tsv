@@ -1,0 +1,33 @@
+file	source	start	length	uniforms/bindings
+glsl/bN.chunk.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	720121	507	
+glsl/_getGLSLVertexCode.chunk.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	732032	263	
+glsl/_getGLSLFragmentCode.chunk.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	732400	195	
+wgsl/HP.code.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	822607	1827	
+wgsl/DF.tsl_xor.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	851702	78	
+wgsl/DF.mod_float.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	851801	78	
+wgsl/DF.mod_vec2.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	851899	83	
+wgsl/DF.mod_vec3.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852002	83	
+wgsl/DF.mod_vec4.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852105	83	
+wgsl/DF.equals_bool.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852211	67	
+wgsl/DF.equals_bvec2.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852302	106	
+wgsl/DF.equals_bvec3.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852432	118	
+wgsl/DF.equals_bvec4.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852574	130	
+wgsl/DF.repeatWrapping_float.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852736	75	
+wgsl/DF.mirrorWrapping_float.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	852843	131	
+wgsl/DF.clampWrapping_float.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	853005	84	
+wgsl/DF.inverse_mat2.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	853113	228	
+wgsl/DF.inverse_mat3.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	853365	653	
+wgsl/DF.inverse_mat4.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	854042	1558	
+wgsl/DF.biquadraticTexture.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	855630	715	
+wgsl/DF.biquadraticTextureArray.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	856380	768	
+wgsl/getUniforms.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	874719	76	
+wgsl/getUniforms_2.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	874821	65	
+wgsl/getUniforms_3.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	876230	64	
+wgsl/_getWGSLVertexCode.vert.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	879274	247	
+wgsl/_getWGSLFragmentCode.frag.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	879618	158	
+wgsl/_getWGSLComputeCode.compute.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	879877	444	
+wgsl/_getWGSLStructBinding.chunk.wgsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	880552	71	
+glsl/S1.vert.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	1546358	594	uRes,uUv,uRot
+glsl/C1.frag.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	1546958	1557	uTex,uMode,uColor,uBias,uPx,uSpot
+glsl/w1.vert.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	1548521	144	uRes
+glsl/T1.frag.glsl	https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js	1548671	403	uColor,uLight,uPx

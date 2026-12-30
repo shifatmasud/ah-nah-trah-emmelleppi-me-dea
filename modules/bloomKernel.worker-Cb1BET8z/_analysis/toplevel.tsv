@@ -1,0 +1,14 @@
+12	30	var	e :new Map
+42	334	function(t)	t
+376	326	function(e,n,r)	n
+702	349	function(e,t,r,i=null)	r
+1051	141	function(e,t,n,r)	i
+1192	30	var	a :new Map
+1222	769	function(e,t,n,o,s)	o
+1991	199	function(e,t,n)	s
+2190	50	var	c :ArrayExpression
+2240	1386	function(e)	l
+3626	320	function(e,n)	u
+3946	494	function(e)	d
+4440	89	function(e)	f
+4529	125	ExpressionStatement	self.onmessage=e=>{let{id:t,p:n}=e.data,{spectrum:r,core:i}=f(n);self.postMessag

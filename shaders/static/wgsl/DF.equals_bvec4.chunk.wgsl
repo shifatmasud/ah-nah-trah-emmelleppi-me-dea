@@ -1,0 +1,2 @@
+// extracted from https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js at byte 852574
+fn tsl_equals_bvec4( a : vec4f, b : vec4f ) -> vec4<bool> { return vec4<bool>( a.x == b.x, a.y == b.y, a.z == b.z, a.w == b.w ); }

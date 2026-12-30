@@ -1,0 +1,943 @@
+0	132	var	__vite__mapDeps :ArrowFunctionExpression
+133	670	ExpressionStatement	(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.sup
+803	14	function()	e
+817	1116	var	t :new URLSearchParams | n :new URLSearchParams | r :ObjectExpression | i :ObjectExpression | a :TemplateLiteral | o :Literal | s :Literal | c :Literal | l :Literal | u :Literal | d :Literal | f :Literal | p :Literal | m :Literal | h :Literal | g :Literal | _ :Literal | v :Literal | y :Literal | b :Literal | x :Literal | S :Literal | C :Literal | w :Literal | T :Literal | E :Literal | D :Literal | O :Literal | k :Literal | A :Literal | j :Literal | ee :Literal | M :Literal | te :Literal | ne :Literal | re :Literal | ie :Literal | ae :Literal | oe :Literal | se :Literal | ce :Literal | le :Literal | ue :Literal | de :Literal | fe :Literal | pe :Literal | me :Literal | he :Literal | ge :Literal | _e :Literal | ve :Literal | ye :Literal | be :Literal | xe :Literal | Se :Literal | Ce :Literal | we :Literal | Te :Literal | Ee :Literal | De :Literal | Oe :Literal | ke :Literal | Ae :Literal | je :Literal | Me :Literal | Ne :Literal | Pe :Literal | Fe :Literal | Ie :Literal | Le :Literal | Re :Literal | ze :Literal | Be :Literal | Ve :Literal | He :Literal | Ue :Literal | We :Literal | Ge :Literal | Ke :Literal | qe :Literal | Je :Literal | Ye :Literal | Xe :Literal | Ze :Literal | Qe :Literal | $e :Literal | et :Literal | tt :TemplateLiteral | nt :TemplateLiteral | rt :TemplateLiteral | it :TemplateLiteral | at :Literal | ot :Literal | st :Literal | ct :Literal | lt :Literal | ut :Literal | dt :Literal | ft :Literal | pt :Literal | mt :Literal | ht :Literal | gt :ObjectExpression | _t :ObjectExpression | vt :ObjectExpression
+1933	78	function(e)	yt
+2011	70	function(e)	bt
+2081	81	function(e)	xt
+2162	66	function()	St
+2228	10	var	Ct :ObjectExpression
+2238	63	function(...e)	wt
+2301	232	function(e)	Tt
+2533	131	function(...e)	Et
+2664	133	function(...e)	Dt
+2797	65	function(...e)	Ot
+2862	159	function()	kt
+3021	1449	var	At :ObjectExpression | jt :ClassExpression | Mt :CallExpression | Nt :Literal | Pt :BinaryExpression | Ft :BinaryExpression
+4470	381	function()	It
+4851	52	function(e,t,n)	Lt
+4903	33	function(e,t)	Rt
+4936	50	function(e,t,n,r,i)	zt
+4986	46	function(e,t,n)	Bt
+5032	37	function(e,t,n)	Vt
+5069	53	function(e,t,n,r)	Ht
+5122	50	function(e,t=1)	Ut
+5172	68	function(e,t,n)	Wt
+5240	78	function(e,t,n)	Gt
+5318	60	function(e,t)	Kt
+5378	46	function(e,t)	qt
+5424	43	function(e)	Jt
+5467	145	function(e)	Yt
+5612	27	function(e)	Xt
+5639	27	function(e)	Zt
+5666	80	function(e)	Qt
+5746	57	function(e)	$t
+5803	58	function(e)	en
+5861	480	function(e,t,n,r,i)	tn
+6341	386	function(e,t)	nn
+6727	419	function(e,t)	rn
+7146	19072	var	an :ObjectExpression | on :ClassExpression | sn :ClassExpression | N :ClassExpression | cn :new N | ln :new sn | un :ClassExpression | dn :new un | fn :CallExpression | pn :CallExpression
+26218	2033	function()	mn
+28251	12	var	hn :CallExpression
+28263	78	function(e)	gn
+28341	62	function(e)	_n
+28403	1952	var	vn : | yn :ClassExpression | bn :Literal | xn :ClassExpression
+30355	351	function(e)	Sn
+30706	4154	var	Cn :Literal | wn :new N | Tn :ClassExpression
+34860	69	ExpressionStatement	Tn.DEFAULT_IMAGE=null,Tn.DEFAULT_MAPPING=300,Tn.DEFAULT_ANISOTROPY=1;
+34929	21592	var	En :ClassExpression | Dn :ClassExpression | On :ClassExpression | kn :ClassExpression | An :ClassExpression | jn :new N | Mn :new An | Nn :new N | Pn :new N | Fn :new N | In :new N | Ln :new N | Rn :new An | zn :new sn | Bn :ClassExpression
+56521	23	ExpressionStatement	Bn.DEFAULT_ORDER=`XYZ`;
+56544	11601	var	Vn :ClassExpression | Hn :Literal | Un :new N | Wn :new sn | Gn :new An | Kn :new N | qn :new N | Jn :new N | Yn :new sn | Xn :new N | Zn :new N | Qn :new N | $n :ObjectExpression | er :ObjectExpression | tr :ObjectExpression | nr :ObjectExpression | rr :ClassExpression
+68145	99	ExpressionStatement	rr.DEFAULT_UP=new N(0,1,0),rr.DEFAULT_MATRIX_AUTO_UPDATE=!0,rr.DEFAULT_MATRIX_WO
+68244	6184	var	ir :ClassExpression | ar :ObjectExpression | or :ClassExpression | sr :ObjectExpression | cr :ObjectExpression | lr :ObjectExpression
+74428	99	function(e,t,n)	ur
+74527	4866	var	dr :ClassExpression | fr :new dr
+79393	12	ExpressionStatement	dr.NAMES=sr;
+79405	9491	var	pr :ClassExpression | mr :new N | hr :new N | gr :new N | _r :new N | vr :new N | yr :new N | br :new N | xr :new N | Sr :new N | Cr :new N | wr :new En | Tr :new En | Er :new En | Dr :ClassExpression | Or :ClassExpression | kr :ArrayExpression | Ar :new N | jr :new Or | Mr :new N | Nr :new N | Pr :new N | Fr :new N | Ir :new N | Lr :new N | Rr :new N | zr :new N | Br :new N | Vr :new N
+88896	242	function(e,t,n,r,i)	Hr
+89138	12	var	Ur :CallExpression
+89150	970	function()	Wr
+90120	214	function(e)	Gr
+90334	132	function(e)	Kr
+90466	52887	var	qr :ClassExpression | Jr :new N | Yr :new on | Xr :Literal | Zr :ClassExpression | Qr :ClassExpression | $r :ClassExpression | ei :ClassExpression | ti :ClassExpression | ni :new Or | ri :new N | ii :new N | ai :ClassExpression | oi :Literal | si :new An | ci :new rr | li :new N | ui :new Or | di :new Or | fi :new N | pi :ClassExpression | mi :ClassExpression | hi :new N | gi :ClassExpression | _i :new N | vi :new N | yi :new un | bi :ClassExpression | xi :Literal | Si :ClassExpression | Ci :ClassExpression | wi :new N | Ti :new N | Ei :new N | Di :new N | Oi :ClassExpression | ki :ClassExpression | Ai :new An | ji :new Oi | Mi :new ai | Ni :new N | Pi :new N | Fi :new N | Ii :new N | Li :new N | Ri :new N | zi :new N | Bi :new N | Vi :ClassExpression
+143353	289	function(e,t,n,r,i,a,o,s)	Hi
+143642	532	function(e,t,n,r,i,a,o,s,c,l)	Ui
+144174	14184	var	Wi :new En | Gi :new En | Ki :new En | qi :new En | Ji :new An | Yi :new N | Xi :new ai | Zi :new An | Qi :new Oi | $i :ClassExpression | ea :ClassExpression | ta :ClassExpression | na :new An | ra :new An | ia :ClassExpression | aa :ClassExpression | oa :new An | sa :new An | ca :ArrayExpression | la :new Or | ua :new An | da :new Vi | fa :new ai | pa :ClassExpression | ma :new ai | ha :new on | ga :new N | _a :ClassExpression | va :new An | ya :ClassExpression | ba :ClassExpression | xa :new N | Sa :new N | Ca :new An | wa :new Oi | Ta :new ai | Ea :new N | Da :new N | Oa :ClassExpression
+158358	377	function(e,t,n,r,i,a,o)	ka
+158735	2454	var	Aa :new N | ja :new N | Ma :ClassExpression | Na :ClassExpression | Pa :ClassExpression | Fa :new An | Ia :new Oi | La :new ai | Ra :new N | za :ClassExpression
+161189	298	function(e,t,n,r,i,a,o)	Ba
+161487	10820	var	Va :ClassExpression | Ha :ClassExpression | Ua :ClassExpression | Wa :ClassExpression | Ga :ClassExpression | Ka :ClassExpression | qa :ClassExpression | Ja :ClassExpression | Ya :ClassExpression | Xa :ClassExpression | Za :ClassExpression | Qa :ClassExpression | $a :ClassExpression
+172307	350	function()	eo
+172657	1863	var	to :new N | no :new N | ro :new eo | io :new eo | ao :new eo | oo :ClassExpression
+174520	108	function(e,t,n,r,i)	so
+174628	40	function(e,t)	co
+174668	36	function(e,t)	lo
+174704	30	function(e,t)	uo
+174734	52	function(e,t,n,r)	fo
+174786	42	function(e,t)	po
+174828	44	function(e,t)	mo
+174872	38	function(e,t)	ho
+174910	32	function(e,t)	go
+174942	62	function(e,t,n,r,i)	_o
+175004	22715	var	vo :ClassExpression | yo :ClassExpression | bo :ClassExpression | xo :ClassExpression | So :ClassExpression | Co :ClassExpression | wo :CallExpression | To :ClassExpression | Eo :ClassExpression | Do :ClassExpression | Oo :ClassExpression | ko :ClassExpression | Ao :ClassExpression | jo :ClassExpression | Mo :ClassExpression | No :ClassExpression | Po :ClassExpression | Fo :ClassExpression | Io :ClassExpression | Lo :ClassExpression | Ro :ClassExpression
+197719	123	function(e,t)	zo
+197842	80	function(e)	Bo
+197922	122	function(e)	Vo
+198044	142	function(e,t,n)	Ho
+198186	420	function(e,t,n,r)	Uo
+198606	3101	var	Wo :ClassExpression | Go :ClassExpression | Ko :ClassExpression | qo :ClassExpression | Jo :ClassExpression
+201707	76	function(e,t,n,r,i)	Yo
+201783	76	function(e,t,n,r,i)	Xo
+201859	199	function(e,t,n,r,i)	Zo
+202058	4046	var	Qo :ClassExpression
+206104	59	function(e,t)	$o
+206163	150	ExpressionStatement	Qo.prototype.ValueTypeName=``,Qo.prototype.TimeBufferType=Float32Array,Qo.protot
+206313	58	var	es :ClassExpression
+206371	208	ExpressionStatement	es.prototype.ValueTypeName=`bool`,es.prototype.ValueBufferType=Array,es.prototyp
+206579	62	var	ts :ClassExpression
+206641	35	ExpressionStatement	ts.prototype.ValueTypeName=`color`;
+206676	62	var	ns :ClassExpression
+206738	36	ExpressionStatement	ns.prototype.ValueTypeName=`number`;
+206774	381	var	rs :ClassExpression | is :ClassExpression
+207155	91	ExpressionStatement	is.prototype.ValueTypeName=`quaternion`,is.prototype.InterpolantFactoryMethodSmo
+207246	58	var	as :ClassExpression
+207304	210	ExpressionStatement	as.prototype.ValueTypeName=`string`,as.prototype.ValueBufferType=Array,as.protot
+207514	62	var	os :ClassExpression
+207576	36	ExpressionStatement	os.prototype.ValueTypeName=`vector`;
+207612	2099	var	ss :ClassExpression
+209711	347	function(e)	cs
+210058	427	function(e)	ls
+210485	234	var	us :ObjectExpression
+210719	104	function(e)	ds
+210823	1641	var	fs :ClassExpression | ps :new fs | ms :ClassExpression
+212464	37	ExpressionStatement	ms.DEFAULT_MATERIAL_NAME=`__DEFAULT`;
+212501	31484	var	hs :ObjectExpression | gs :ClassExpression | _s :ClassExpression | vs :new WeakMap | ys :ClassExpression | bs :ClassExpression | xs :ClassExpression | Ss :ClassExpression | Cs :ClassExpression | ws :new An | Ts :new N | Es :new N | Ds :ClassExpression | Os :new N | ks :new sn | As :new N | js :ClassExpression | Ms :new N | Ns :new on | Ps :new on | Fs :ClassExpression | Is :ClassExpression | Ls :ClassExpression | Rs :ClassExpression | zs :ClassExpression | Bs :ClassExpression | Vs :ClassExpression | Hs :ClassExpression | Us :ClassExpression | Ws :ClassExpression | Gs :ClassExpression | Ks :ClassExpression | qs :ClassExpression | Js :new WeakMap | Ys :ClassExpression | Xs :UnaryExpression | Zs :Literal | Qs :ClassExpression | $s :ClassExpression | ec :ClassExpression | tc :TemplateLiteral | nc :CallExpression | rc :TemplateLiteral | ic :BinaryExpression | ac :CallExpression | oc :CallExpression | sc :CallExpression | cc :CallExpression | lc :CallExpression | uc :ArrayExpression | dc :ClassExpression | fc :ClassExpression
+243985	935	ExpressionStatement	fc.Composite=dc,fc.prototype.BindingType={Direct:0,EntireArray:1,ArrayElement:2,
+244920	13004	var	pc :ClassExpression | mc :new Float32Array | hc :ClassExpression | gc :ClassExpression | _c :ClassExpression | vc :ClassExpression | yc :ClassExpression
+257924	1848	function(e,t,n,r)	bc
+259772	341	function(e)	xc
+260113	242	ExpressionStatement	typeof __THREE_DEVTOOLS__<`u`&&__THREE_DEVTOOLS__.dispatchEvent(new CustomEvent(
+260355	8470	var	Sc :CallExpression | Cc :new WeakMap | wc :new WeakMap | Tc :new WeakMap | Ec :new WeakMap | Dc :ClassExpression | Oc :ArrayExpression
+268825	320	function(e)	kc
+269145	408	var	Ac :ClassExpression
+269553	445	function(e,t=0)	jc
+269998	142	var	Mc :ArrowFunctionExpression | Nc :ArrowFunctionExpression | Pc :ArrowFunctionExpression | Fc :new Map | Ic :new WeakMap
+270140	32	function(e)	Lc
+270172	307	function(e)	Rc
+270479	250	function(e)	zc
+270729	251	function(e)	Bc
+270980	238	function(e)	Vc
+271218	380	function(e)	Hc
+271598	288	function(e)	Uc
+271886	448	function(e,...t)	Wc
+272334	71	function(e)	Gc
+272405	115	function(e)	Kc
+272520	73	function(e)	qc
+272593	112	function(e)	Jc
+272705	6816	var	Yc :ObjectExpression | Xc :ObjectExpression | Zc :ObjectExpression | Qc :ObjectExpression | $c :ArrayExpression | el :ArrayExpression | tl :ArrayExpression | nl :ArrayExpression | rl :ObjectExpression | il :Literal | al :ClassExpression
+279521	24	ExpressionStatement	al.captureStackTrace=!1;
+279545	6322	var	ol :ClassExpression | sl :ClassExpression | cl :ClassExpression | ll :ClassExpression | ul :CallExpression | dl :ClassExpression | fl :ClassExpression | pl :ClassExpression | ml :ClassExpression | hl :Literal | gl :ClassExpression | _l :ClassExpression | vl :Literal | yl :new Map
+285867	414	function(e,t)	bl
+286281	130	var	xl :ArrowFunctionExpression | Sl :ArrowFunctionExpression
+286411	358	ExpressionStatement	al.prototype.assign=function(...e){if(this.isStackNode!==!0)return vl===null?Dt(
+286769	10	var	Cl :ObjectExpression
+286779	474	function(e,t,n)	wl
+287253	67	var	Tl :ArrayExpression | El :ArrayExpression | Dl :ArrayExpression
+287320	333	ForStatement	for(let e=0;e<4;e++){let t=Tl[e],n=El[e],r=Dl[e];wl(t,n,r);for(let i=0;i<4;i++){
+287653	187	ForStatement	for(let e=0;e<32;e++)Cl[e]={get(){this._cache=this._cache||{};let t=this._cache[
+287840	41	ExpressionStatement	Object.defineProperties(al.prototype,Cl);
+287881	2938	var	Ol :FunctionExpression | kl :FunctionExpression | Al :FunctionExpression | jl :FunctionExpression | Ml :FunctionExpression | Nl :ClassExpression
+290819	56	function(e)	Pl
+290875	408	function(e)	Fl
+291283	376	var	Il :ClassExpression | Ll :ArrayExpression | Rl :ArrayExpression | zl :ArrayExpression | Bl :ArrayExpression | Vl :new Map
+291659	36	ForOfStatement	for(let e of Ll)Vl.set(e,new gl(e));
+291695	15	var	Hl :new Map
+291710	43	ForOfStatement	for(let e of Rl)Hl.set(e,new gl(e,`uint`));
+291753	54	var	Ul :new Map
+291807	42	ForOfStatement	for(let e of zl)Ul.set(e,new gl(e,`int`));
+291849	48	var	Wl :new Map
+291897	36	ForOfStatement	for(let e of Bl)Wl.set(e,new gl(e));
+291933	38	ForOfStatement	for(let e of Bl)Wl.set(-e,new gl(-e));
+291971	590	var	Gl :ObjectExpression | Kl :new Map | ql :ArrowFunctionExpression | Jl :FunctionExpression
+292561	83	function(e)	Yl
+292644	76	var	Xl :ArrowFunctionExpression
+292720	36	function(e,t)	Zl
+292756	1246	var	Ql :ArrowFunctionExpression | $l :ArrowFunctionExpression | eu :ArrowFunctionExpression | tu :ArrowFunctionExpression | nu :ArrowFunctionExpression | ru :ArrowFunctionExpression | iu :ArrowFunctionExpression | au :ArrowFunctionExpression | ou :Literal | su :ClassExpression
+294002	180	function(e,t=null)	P
+294182	77	var	cu :ArrowFunctionExpression | lu :ArrowFunctionExpression | uu :ArrowFunctionExpression | du :ArrowFunctionExpression
+294259	45	function(e)	fu
+294304	17	ExpressionStatement	bl(`toStack`,fu);
+294321	403	var	pu :new Jl | F :new Jl | I :new Jl | L :new Jl | mu :new Jl | hu :new Jl | gu :new Jl | _u :new Jl | vu :new Jl | R :new Jl | yu :new Jl | bu :new Jl | xu :new Jl | Su :new Jl | Cu :new Jl | wu :new Jl | Tu :new Jl | Eu :new Jl | Du :new Jl | Ou :new Jl
+294724	326	ExpressionStatement	bl(`toColor`,pu),bl(`toFloat`,F),bl(`toInt`,I),bl(`toUint`,L),bl(`toBool`,mu),bl
+295050	88	var	ku :CallExpression | Au :ArrowFunctionExpression | ju :ArrowFunctionExpression
+295138	34	ExpressionStatement	bl(`element`,ku),bl(`convert`,Au);
+295172	4408	var	Mu :ClassExpression | Nu :ArrowFunctionExpression | Pu :ArrowFunctionExpression | Fu :CallExpression | Iu :CallExpression | Lu :CallExpression | Ru :CallExpression | zu :CallExpression | Bu :CallExpression | Vu :CallExpression | Hu :CallExpression | Uu :CallExpression | Wu :CallExpression | Gu :CallExpression | Ku :CallExpression | qu :CallExpression | Ju :CallExpression | Yu :CallExpression | Xu :CallExpression | Zu :CallExpression | Qu :CallExpression | $u :CallExpression | ed :CallExpression | td :CallExpression | nd :CallExpression | rd :CallExpression | id :CallExpression | ad :CallExpression | od :CallExpression | sd :CallExpression | cd :CallExpression | ld :CallExpression | ud :CallExpression | dd :CallExpression | fd :CallExpression | pd :ClassExpression | md :ArrowFunctionExpression | hd :ArrowFunctionExpression | gd :CallExpression | _d :CallExpression | vd :CallExpression | yd :ClassExpression | bd :ArrowFunctionExpression | xd :ClassExpression | Sd :ArrowFunctionExpression
+299580	42	ExpressionStatement	bl(`toArray`,(e,t)=>Sd(Array(t).fill(e)));
+299622	1329	var	Cd :CallExpression
+300951	16	ExpressionStatement	bl(`assign`,Cd);
+300967	1141	var	wd :ClassExpression | Td :ArrowFunctionExpression
+302108	14	ExpressionStatement	bl(`call`,Td);
+302122	4235	var	Ed :ObjectExpression | Dd :ClassExpression | Od :CallExpression | kd :CallExpression | Ad :CallExpression | jd :CallExpression | Md :CallExpression | Nd :CallExpression | Pd :CallExpression | Fd :CallExpression | Id :CallExpression | Ld :CallExpression | Rd :CallExpression | zd :CallExpression | Bd :CallExpression | Vd :CallExpression | Hd :CallExpression | Ud :CallExpression | Wd :CallExpression | Gd :CallExpression | Kd :CallExpression | qd :CallExpression | Jd :CallExpression | Yd :CallExpression | Xd :CallExpression | Zd :CallExpression | Qd :CallExpression
+306357	427	ExpressionStatement	bl(`add`,Od),bl(`sub`,kd),bl(`mul`,Ad),bl(`div`,jd),bl(`mod`,Md),bl(`equal`,Nd),
+306784	2360	var	z :ClassExpression
+309144	967	ExpressionStatement	z.ALL=`all`,z.ANY=`any`,z.RADIANS=`radians`,z.DEGREES=`degrees`,z.EXP=`exp`,z.EX
+310111	2610	var	$d :CallExpression | ef :CallExpression | tf :CallExpression | nf :CallExpression | rf :CallExpression | af :CallExpression | of :CallExpression | sf :CallExpression | cf :CallExpression | lf :CallExpression | uf :CallExpression | df :CallExpression | ff :CallExpression | pf :CallExpression | mf :CallExpression | hf :CallExpression | gf :CallExpression | _f :CallExpression | vf :CallExpression | yf :CallExpression | bf :CallExpression | xf :CallExpression | Sf :CallExpression | Cf :CallExpression | wf :CallExpression | Tf :CallExpression | Ef :CallExpression | Df :CallExpression | Of :CallExpression | kf :CallExpression | Af :CallExpression | jf :CallExpression | Mf :CallExpression | Nf :CallExpression | Pf :CallExpression | Ff :CallExpression | If :CallExpression | Lf :CallExpression | Rf :CallExpression | zf :CallExpression | Bf :CallExpression | Vf :CallExpression | Hf :CallExpression | Uf :CallExpression | Wf :CallExpression | Gf :CallExpression | Kf :CallExpression | qf :CallExpression | Jf :CallExpression | Yf :CallExpression | Xf :CallExpression | Zf :CallExpression | Qf :CallExpression | $f :CallExpression | ep :CallExpression | tp :ArrowFunctionExpression | np :ArrowFunctionExpression | rp :ArrowFunctionExpression | ip :CallExpression | ap :ArrowFunctionExpression | op :ArrowFunctionExpression | sp :ArrowFunctionExpression | cp :ArrowFunctionExpression | lp :CallExpression | up :ArrowFunctionExpression | dp :ArrowFunctionExpression | fp :CallExpression | pp :CallExpression | mp :CallExpression | hp :CallExpression | gp :ArrowFunctionExpression | _p :ArrowFunctionExpression | vp :ArrowFunctionExpression | yp :Identifier | bp :Identifier
+312721	1045	ExpressionStatement	bl(`all`,of),bl(`any`,sf),bl(`radians`,cf),bl(`degrees`,lf),bl(`exp`,uf),bl(`exp
+313766	1870	var	xp :CallExpression
+315636	16	ExpressionStatement	bl(`select`,xp);
+315652	847	var	Sp :ClassExpression | Cp :ArrowFunctionExpression | wp :ArrowFunctionExpression | Tp :ArrowFunctionExpression
+316499	97	function(e,t,n=null)	Ep
+316596	102	function(e,t=null)	Dp
+316698	221	function(e,t,n=null)	Op
+316919	99	function(e,t)	kp
+317018	196	ExpressionStatement	bl(`context`,Cp),bl(`label`,kp),bl(`uniformFlow`,wp),bl(`setName`,Tp),bl(`builti
+317214	1881	var	Ap :ClassExpression | jp :CallExpression | Mp :ArrowFunctionExpression | Np :ArrowFunctionExpression | Pp :ArrowFunctionExpression
+319095	53	ExpressionStatement	bl(`toVar`,Mp),bl(`toConst`,Np),bl(`toVarIntent`,Pp);
+319148	1733	var	Fp :ClassExpression | Ip :ArrowFunctionExpression | Lp :CallExpression | Rp :ArrowFunctionExpression
+320881	42	ExpressionStatement	bl(`toVarying`,Lp),bl(`toVertexStage`,Rp);
+320923	1120	var	zp :CallExpression | Bp :CallExpression | Vp :TemplateLiteral | Hp :TemplateLiteral | Up :ClassExpression | Wp :ArrowFunctionExpression | Gp :ArrowFunctionExpression | Kp :ArrowFunctionExpression
+322043	58	ExpressionStatement	bl(`workingToColorSpace`,Wp),bl(`colorSpaceToWorking`,Gp);
+322101	2254	var	qp :ClassExpression | Jp :ClassExpression | Yp :ArrowFunctionExpression | Xp :ClassExpression | Zp :ArrowFunctionExpression | Qp :ClassExpression | $p :ArrowFunctionExpression | em :CallExpression
+324355	37	ExpressionStatement	bl(`toneMapping`,(e,t,n)=>$p(t,n,e));
+324392	19	var	tm :new WeakMap
+324411	82	function(e,t)	nm
+324493	1571	var	rm :ClassExpression
+326064	506	function(e,t=null,n=0,r=0,i=ft,a=!1)	im
+326570	159	var	am :ArrowFunctionExpression | om :ArrowFunctionExpression | sm :ArrowFunctionExpression | cm :ArrowFunctionExpression
+326729	46	ExpressionStatement	bl(`toAttribute`,e=>am(e.value,e.bufferType));
+326775	620	var	lm :ClassExpression
+327395	162	ExpressionStatement	lm.VERTEX=`vertex`,lm.INSTANCE=`instance`,lm.SUBGROUP=`subgroup`,lm.INVOCATION_L
+327557	1821	var	um :CallExpression | dm :CallExpression | fm :CallExpression | pm :CallExpression | mm :CallExpression | hm :CallExpression | gm :ClassExpression | _m :ArrowFunctionExpression | vm :ArrowFunctionExpression
+329378	40	ExpressionStatement	bl(`compute`,vm),bl(`computeKernel`,_m);
+329418	515	var	ym :ClassExpression | bm :ArrowFunctionExpression
+329933	113	function(e,t=!0)	xm
+330046	32	ExpressionStatement	bl(`cache`,xm),bl(`isolate`,bm);
+330078	341	var	Sm :CallExpression
+330419	16	ExpressionStatement	bl(`bypass`,Sm);
+330435	126	var	Cm :CallExpression
+330561	57	function(e,t,n,r=F(0),i=F(1))	wm
+330618	35	ExpressionStatement	bl(`remap`,Cm),bl(`remapClamp`,wm);
+330653	359	var	Tm :ClassExpression | Em :CallExpression | Dm :ArrowFunctionExpression | Om :ArrowFunctionExpression
+331012	17	ExpressionStatement	bl(`discard`,Dm);
+331029	817	var	km :CallExpression | Am :CallExpression | jm :ClassExpression | Mm :ArrowFunctionExpression
+331846	22	ExpressionStatement	bl(`renderOutput`,Mm);
+331868	563	var	Nm :ClassExpression | Pm :ArrowFunctionExpression
+332431	15	ExpressionStatement	bl(`debug`,Pm);
+332446	1106	var	Fm :ClassExpression | Im :ClassExpression
+333552	66	function(e,t=``,n=null)	Lm
+333618	21	ExpressionStatement	bl(`toInspector`,Lm);
+333639	97	function(e)	Rm
+333736	12566	var	zm :ClassExpression | Bm :ArrowFunctionExpression | Vm :ArrowFunctionExpression | Hm :CallExpression | Um :CallExpression | Wm :ClassExpression | Gm :new Tn | Km :ClassExpression | qm :CallExpression | Jm :ArrowFunctionExpression | Ym :ArrowFunctionExpression | Xm :ArrowFunctionExpression | Zm :ArrowFunctionExpression | Qm :ArrowFunctionExpression | $m :ArrowFunctionExpression | eh :ClassExpression | th :ArrowFunctionExpression | nh :ClassExpression | rh :ClassExpression | ih :ArrowFunctionExpression | ah :CallExpression | oh : | sh : | ch :ClassExpression
+346302	76	ExpressionStatement	ch.COORDINATE=`coordinate`,ch.VIEWPORT=`viewport`,ch.SIZE=`size`,ch.UV=`uv`;
+346378	4977	var	lh :CallExpression | uh :CallExpression | dh :CallExpression | fh :CallExpression | ph :CallExpression | mh :MemberExpression | hh :CallExpression | gh :CallExpression | _h :Literal | vh :Literal | yh :Literal | bh :Literal | xh :Literal | Sh :Literal | Ch :Literal | wh :Literal | Th :Literal | Eh :Literal | Dh :Literal | Oh :Literal | kh :Literal | Ah :Literal | jh :CallExpression | Mh :CallExpression | Nh :CallExpression | Ph :CallExpression | Fh :CallExpression | Ih :CallExpression | Lh :CallExpression | Rh :CallExpression | zh :CallExpression | Bh :CallExpression | Vh :new ai | Hh :ClassExpression
+351355	146	ExpressionStatement	Hh.WORLD_MATRIX=`worldMatrix`,Hh.POSITION=`position`,Hh.SCALE=`scale`,Hh.VIEW_PO
+351501	4560	var	Uh :CallExpression | Wh :CallExpression | Gh :CallExpression | Kh :CallExpression | qh :CallExpression | Jh :CallExpression | Yh :new An | Xh :ClassExpression | Zh :CallExpression | Qh :CallExpression | $h :CallExpression | eg :CallExpression | tg :CallExpression | ng :CallExpression | rg :CallExpression | ig :CallExpression | ag :CallExpression | og :CallExpression | sg :CallExpression | cg :CallExpression | lg :CallExpression | ug :CallExpression | dg :CallExpression | fg :CallExpression | pg :CallExpression | mg :CallExpression | hg :CallExpression | gg :CallExpression | _g :CallExpression | vg :CallExpression | yg :CallExpression | bg :ArrowFunctionExpression | xg :CallExpression | Sg :CallExpression | Cg :CallExpression | wg :CallExpression | Tg :CallExpression | Eg :CallExpression | Dg :CallExpression | Og :CallExpression | kg :CallExpression
+356061	25	ExpressionStatement	bl(`transformNormal`,kg);
+356086	10689	var	Ag :CallExpression | jg :CallExpression | Mg :CallExpression | Ng :CallExpression | Pg :new An | Fg :CallExpression | Ig :CallExpression | Lg :CallExpression | Rg :CallExpression | zg :CallExpression | Bg :CallExpression | Vg :CallExpression | Hg :new Ga | Ug :CallExpression | Wg :ArrowFunctionExpression | Gg :ArrowFunctionExpression | Kg :ClassExpression | qg :ArrowFunctionExpression | Jg :ArrowFunctionExpression | Yg :ClassExpression | Xg :ArrowFunctionExpression | Zg :CallExpression | Qg :CallExpression | $g :CallExpression | e_ :CallExpression | t_ :CallExpression | n_ :Identifier | r_ :CallExpression | i_ :CallExpression | a_ :CallExpression | o_ :CallExpression | s_ :CallExpression | c_ :CallExpression | l_ :CallExpression | u_ :CallExpression | d_ :CallExpression | f_ :CallExpression | p_ :CallExpression | m_ :CallExpression | h_ :CallExpression | g_ :CallExpression | __ :CallExpression | v_ :CallExpression | y_ :CallExpression | b_ :CallExpression | x_ :CallExpression | S_ :ArrowFunctionExpression | C_ :CallExpression | w_ :ArrowFunctionExpression | T_ :ArrowFunctionExpression | E_ :ArrowFunctionExpression | D_ :ArrowFunctionExpression | O_ :ArrowFunctionExpression | k_ :CallExpression | A_ :CallExpression | j_ :CallExpression | M_ :CallExpression | N_ :new Map | P_ :ClassExpression
+366775	1087	ExpressionStatement	P_.ALPHA_TEST=`alphaTest`,P_.COLOR=`color`,P_.OPACITY=`opacity`,P_.SHININESS=`sh
+367862	2053	var	F_ :CallExpression | I_ :CallExpression | L_ :CallExpression | R_ :CallExpression | z_ :CallExpression | B_ :CallExpression | V_ :CallExpression | H_ :CallExpression | U_ :CallExpression | W_ :CallExpression | G_ :CallExpression | K_ :CallExpression | q_ :CallExpression | J_ :CallExpression | Y_ :CallExpression | X_ :CallExpression | Z_ :CallExpression | Q_ :CallExpression | $_ :CallExpression | ev :CallExpression | tv :CallExpression | nv :CallExpression | rv :CallExpression | iv :CallExpression | av :CallExpression | ov :CallExpression | sv :CallExpression | cv :CallExpression | lv :CallExpression | uv :CallExpression | dv :CallExpression | fv :CallExpression | pv :CallExpression | mv :CallExpression | hv :CallExpression | gv :CallExpression | _v :CallExpression | vv :CallExpression | yv :CallExpression | bv :CallExpression | xv :ClassExpression
+369915	283	ExpressionStatement	xv.OBJECT=`object`,xv.MATERIAL=`material`,xv.FRAME=`frame`,xv.AFTER_OBJECT=`afte
+370198	3156	var	Sv :ArrowFunctionExpression | Cv :ArrowFunctionExpression | wv :ArrowFunctionExpression | Tv :ArrowFunctionExpression | Ev :ArrowFunctionExpression | Dv :ArrowFunctionExpression | Ov :ArrowFunctionExpression | kv :ArrowFunctionExpression | Av :ArrowFunctionExpression | jv :ArrowFunctionExpression | Mv :CallExpression | Nv :ClassExpression | Pv :ArrowFunctionExpression | Fv :new WeakMap | Iv :new WeakMap | Lv :new WeakMap
+373354	368	function(e,t)	Rv
+373722	134	function(e,t,n)	zv
+373856	1402	var	Bv :CallExpression | Vv :CallExpression | Hv :CallExpression | Uv :new WeakMap | Wv :CallExpression | Gv :CallExpression
+375258	212	function(e,t)	Kv
+375470	211	function(e,t)	qv
+375681	676	var	Jv :CallExpression | Yv :CallExpression | Xv :CallExpression | Zv :new WeakMap | Qv :new WeakMap
+376357	232	function(e)	$v
+376589	320	function(e,t)	ey
+376909	206	function(e,t,n,r,i,a)	ty
+377115	228	function(e,t,n,r,i,a,o)	ny
+377343	524	function(e,t,n,r,i,a)	ry
+377867	4274	var	iy :CallExpression | ay :CallExpression | oy :ClassExpression | sy :ArrowFunctionExpression | cy :ArrowFunctionExpression | ly :ArrowFunctionExpression | uy :new WeakMap | dy :new En | fy :new WeakMap | py :CallExpression
+382141	1172	function(e)	my
+383313	4569	var	hy :CallExpression | gy :ClassExpression | _y :ClassExpression | vy :CallExpression | yy :ClassExpression | by :new on | xy :ClassExpression | Sy :CallExpression | Cy :CallExpression | wy :CallExpression | Ty :ArrowFunctionExpression | Ey :Literal | Dy :CallExpression | Oy :ClassExpression
+387882	73	ExpressionStatement	Oy.DEPTH_BASE=`depthBase`,Oy.DEPTH=`depth`,Oy.LINEAR_DEPTH=`linearDepth`;
+387955	682	var	ky :ArrowFunctionExpression | Ay :ArrowFunctionExpression | jy :CallExpression | My :ArrowFunctionExpression | Ny :ArrowFunctionExpression | Py :CallExpression | Fy :ArrowFunctionExpression | Iy :ArrowFunctionExpression | Ly :CallExpression | Ry :CallExpression | zy :CallExpression | By :CallExpression
+388637	19	ExpressionStatement	Ry.assign=e=>Ly(e);
+388656	1634	var	Vy :ClassExpression
+390290	83	ExpressionStatement	Vy.ALPHA_TO_COVERAGE=`alphaToCoverage`,Vy.DEFAULT=`default`,Vy.HARDWARE=`hardwar
+390373	10187	var	Hy :ArrowFunctionExpression | Uy :ArrowFunctionExpression | Wy :ArrowFunctionExpression | Gy :Literal | Ky :CallExpression | qy :CallExpression | Jy :CallExpression | Yy :ClassExpression | Xy :ArrowFunctionExpression | Zy :ClassExpression | Qy :new ba | $y :ClassExpression | eb :new Ro | tb :ClassExpression | nb :CallExpression | rb :CallExpression | ib :CallExpression | ab :CallExpression | ob :CallExpression | sb :CallExpression
+400560	2922	ExpressionStatement	P(({material:e})=>{let t=e._useDash,n=e._useWorldUnits,r=Bm(`instanceStart`),i=B
+403482	2393	var	cb :new Fo | lb :ClassExpression | ub :CallExpression | db :CallExpression | fb :ClassExpression | pb :new WeakMap | mb :ClassExpression
+405875	42	function(e)	hb
+405917	121	function(e)	gb
+406038	64	function(e,t)	_b
+406102	34501	var	vb :CallExpression | yb :ClassExpression | bb :ClassExpression | xb :ClassExpression | Sb :ClassExpression | Cb :new ki | wb :ClassExpression | Tb :CallExpression | Eb :CallExpression | Db :ArrowFunctionExpression | Ob :CallExpression | kb :CallExpression | Ab :ClassExpression | jb :new Io | Mb :ClassExpression | Nb :new No | Pb :ClassExpression | Fb :CallExpression | Ib :CallExpression | Lb :CallExpression | Rb :CallExpression | zb :CallExpression | Bb :CallExpression | Vb :CallExpression | Hb :CallExpression | Ub :new Uint16Array | Wb :Literal | Gb :CallExpression | Kb :CallExpression | qb :CallExpression | Jb :CallExpression | Yb :CallExpression | Xb :CallExpression | Zb :CallExpression | Qb :CallExpression | $b :CallExpression | ex :CallExpression | tx :CallExpression | nx :BinaryExpression | rx :ArrowFunctionExpression | ix :ArrowFunctionExpression | ax :ArrowFunctionExpression | ox :ArrowFunctionExpression | sx :ArrowFunctionExpression | cx :ArrowFunctionExpression | lx :ArrowFunctionExpression | ux :ArrowFunctionExpression | dx :ArrowFunctionExpression | fx :CallExpression | px :CallExpression | mx :CallExpression | hx :CallExpression | gx :CallExpression | _x :CallExpression | vx :CallExpression | yx :CallExpression | bx :CallExpression | xx :CallExpression | Sx :ArrowFunctionExpression | Cx :ArrowFunctionExpression | wx :ArrowFunctionExpression | Tx :CallExpression | Ex :CallExpression | Dx :CallExpression | Ox :CallExpression | kx :ClassExpression | Ax :Literal | jx :CallExpression | Mx :CallExpression | Nx :CallExpression | Px :CallExpression | Fx :CallExpression | Ix :CallExpression | Lx :CallExpression | Rx :CallExpression | zx :CallExpression | Bx :CallExpression | Vx :CallExpression | Hx :CallExpression | Ux :CallExpression | Wx :CallExpression | Gx :CallExpression | Kx :CallExpression | qx :CallExpression | Jx :CallExpression | Yx :CallExpression | Xx :CallExpression | Zx :CallExpression | Qx :CallExpression | $x :Literal | eS :Literal | tS :Literal | nS :Literal | rS :new Bs | iS :new Fs | aS :new dr | oS :Literal | sS :Literal | cS :Literal | lS :new N | uS :new N | dS :new WeakMap | fS :ArrayExpression | pS :CallExpression | mS :ClassExpression
+440603	678	function(e)	hS
+441281	232	function(e,t,n)	gS
+441513	101	function(e)	_S
+441614	230	function(e,t,n)	vS
+441844	233	function(e,t,n)	yS
+442077	68	function(e)	bS
+442145	75	function(e)	xS
+442220	19	var	SS :new WeakMap
+442239	109	function(e)	CS
+442348	443	function(e,t,n)	wS
+442791	80	function(e)	TS
+442871	1290	var	ES :ClassExpression
+444161	95	function(e)	DS
+444256	42	function(e)	OS
+444298	9973	var	kS :CallExpression | AS :new WeakMap | jS :ClassExpression | MS :ArrowFunctionExpression | NS :ArrowFunctionExpression | PS :ArrowFunctionExpression | FS :new jo | IS :ClassExpression | LS :new Mo | RS :ClassExpression | zS :CallExpression | BS :ClassExpression | VS :new Po | HS :ClassExpression | US :CallExpression | WS :new Lo | GS :ClassExpression | KS :CallExpression | qS :new Ci | JS :ClassExpression | YS :new Pa | XS :new on | ZS :ClassExpression | QS :CallExpression | $S :ClassExpression | eC :new Ao | tC :ClassExpression
+454271	33	ExpressionStatement	Nu(`vec3`),Nu(`vec3`),Nu(`vec3`);
+454304	1447	var	nC :ClassExpression | rC :ClassExpression | iC :Literal | aC :new WeakMap
+455751	328	function(e)	oC
+456079	8173	var	sC :ClassExpression | cC :ArrayExpression | lC :ClassExpression | uC :ClassExpression | dC :ObjectExpression | fC :Literal | pC :ClassExpression
+464252	83	function(e)	mC
+464335	73	function(e)	hC
+464408	344	function(e)	gC
+464752	13339	var	_C :ClassExpression | vC :ClassExpression | yC :ClassExpression | bC :ClassExpression | xC :ClassExpression | SC :Literal | CC :ClassExpression | wC :ClassExpression | TC :ClassExpression | EC :CallExpression
+478091	164	function(e,t)	DC
+478255	164	function(e,t)	OC
+478419	123	function(e)	kC
+478542	2350	var	AC :ClassExpression
+480892	153	function(e)	jC
+481045	1140	var	MC :ArrayExpression | NC :ClassExpression | PC :Literal | FC :ClassExpression
+482185	119	function(e)	IC
+482304	6241	var	LC :ClassExpression | RC :new N | zC :ClassExpression | BC :ClassExpression | VC :ClassExpression
+488545	95	function(e,t=null,n=null)	HC
+488640	38	ExpressionStatement	bl(`overrideNode`,(e,t,n)=>HC(t,n,e));
+488678	133	function(e,t=null)	UC
+488811	35	ExpressionStatement	bl(`overrideNodes`,(e,t)=>UC(t,e));
+488846	3025	var	WC :ClassExpression | GC :ArrowFunctionExpression | KC :CallExpression
+491871	140	function(e)	qC
+492011	2627	var	JC :ClassExpression | YC :ClassExpression | XC :ArrowFunctionExpression | ZC :ClassExpression | QC :CallExpression | $C :ClassExpression | ew :new $C | tw :new $C
+494638	79	function(e,t)	nw
+494717	8174	var	rw :CallExpression | iw :ClassExpression | aw :CallExpression | ow :ArrowFunctionExpression | sw :ArrowFunctionExpression | cw :ArrowFunctionExpression | lw :ArrowFunctionExpression | uw :ObjectExpression | dw :ClassExpression | fw :CallExpression | pw :CallExpression | mw :CallExpression | hw :CallExpression | gw :ArrowFunctionExpression | _w :ArrowFunctionExpression | vw :ArrowFunctionExpression | yw :ArrowFunctionExpression | bw :ClassExpression | xw :CallExpression | Sw :CallExpression | Cw :CallExpression | ww :CallExpression | Tw :CallExpression | Ew :ClassExpression | Dw :CallExpression | Ow :CallExpression | kw :CallExpression | Aw :CallExpression | jw :CallExpression
+502891	66	function(e,t)	Mw
+502957	3448	var	Nw :CallExpression | Pw :CallExpression | Fw :CallExpression | Iw :CallExpression | Lw :CallExpression | Rw :CallExpression | zw :CallExpression | Bw :CallExpression | Vw :CallExpression | Hw :CallExpression | Uw :CallExpression | Ww :ClassExpression | Gw :CallExpression | Kw :CallExpression | qw :CallExpression | Jw :CallExpression | Yw :CallExpression | Xw :CallExpression | Zw :CallExpression | Qw :CallExpression | $w :CallExpression | eT :ArrowFunctionExpression | tT :CallExpression | nT :CallExpression | rT :CallExpression | iT :ArrowFunctionExpression | aT :ArrowFunctionExpression | oT :ArrowFunctionExpression | sT :ArrowFunctionExpression
+506405	72	function(e,t=null)	cT
+506477	1426	var	lT :CallExpression | uT :CallExpression | dT :CallExpression | fT :CallExpression | pT :CallExpression | mT :CallExpression | hT :ArrowFunctionExpression | gT :new bi | _T :new N | vT :new N | yT :new N | bT :new An | xT :new N | ST :new En | CT :new N | wT :new N | TT :new En | ET :new on | DT :new Dn | OT :CallExpression
+507903	28	ExpressionStatement	DT.depthTexture=new Ka(1,1);
+507931	5111	var	kT :UnaryExpression | AT :ClassExpression | jT :ClassExpression | MT :ArrowFunctionExpression | NT :new Bs | PT :new class extends pi{constructor(e | FT :CallExpression | IT :ClassExpression
+513042	496	function(e,t={})	LT
+513538	119	function(e,t)	RT
+513657	393	function(e,t)	zT
+514050	127	function(e,t={})	BT
+514177	100	function(e,t)	VT
+514277	115	function(e,t)	HT
+514392	48	function(e,t,n)	UT
+514440	35	function(e,t,n)	WT
+514475	9837	var	GT :new on | KT :ClassExpression | qT :ArrowFunctionExpression | JT :ArrowFunctionExpression | YT :CallExpression | XT :CallExpression | ZT :CallExpression | QT :CallExpression | $T :CallExpression | eE :CallExpression | tE :ClassExpression | nE :ArrowFunctionExpression | rE :ClassExpression | iE :ClassExpression | aE :ArrowFunctionExpression | oE :ArrowFunctionExpression | sE :CallExpression | cE :new An | lE :CallExpression | uE :CallExpression | dE :CallExpression | fE :ClassExpression | pE :CallExpression | mE :ArrowFunctionExpression | hE :CallExpression | gE :CallExpression | _E :ClassExpression | vE :CallExpression | yE :ArrowFunctionExpression | bE :ArrowFunctionExpression | xE :ClassExpression | SE :ArrowFunctionExpression | CE :new WeakMap | wE :ClassExpression
+524312	71	function(e)	TE
+524383	100	function(e,t=0)	EE
+524483	14514	var	DE :CallExpression | OE :CallExpression | kE :CallExpression | AE :CallExpression | jE :CallExpression | ME :CallExpression | NE :CallExpression | PE :CallExpression | FE :CallExpression | IE :CallExpression | LE :ArrowFunctionExpression | RE :CallExpression | zE :CallExpression | BE :Literal | VE :CallExpression | HE :new on | UE :ClassExpression | WE :ClassExpression | GE :ClassExpression | KE :ArrowFunctionExpression | qE :ArrowFunctionExpression | JE :ArrowFunctionExpression | YE :ClassExpression | XE :ArrowFunctionExpression | ZE :CallExpression | QE :CallExpression | $E :CallExpression | eD :CallExpression | tD :CallExpression | nD :CallExpression | rD :CallExpression | iD :CallExpression | aD :CallExpression | oD :CallExpression | sD :ClassExpression | cD :CallExpression | lD :ArrowFunctionExpression | uD :ArrowFunctionExpression | dD :ArrowFunctionExpression | fD :ClassExpression | pD :ArrowFunctionExpression | mD :ArrowFunctionExpression | hD :ArrowFunctionExpression
+538997	92	function(e)	gD
+539089	9507	var	_D :CallExpression | vD :CallExpression | yD :CallExpression | bD :CallExpression | xD :Literal | SD :Literal | CD :CallExpression | wD :ClassExpression | TD :ArrowFunctionExpression | ED :CallExpression | DD :CallExpression | OD :CallExpression | kD :CallExpression | AD :CallExpression | jD :CallExpression | MD :ArrowFunctionExpression | ND :ArrowFunctionExpression | PD :ArrowFunctionExpression | FD :ClassExpression | ID :ClassExpression | LD :ArrowFunctionExpression | RD :ClassExpression | zD :CallExpression | BD :ArrowFunctionExpression | VD :ArrowFunctionExpression | HD :ArrowFunctionExpression | UD :ArrowFunctionExpression | WD :ArrowFunctionExpression | GD :ArrowFunctionExpression | KD :ArrowFunctionExpression | qD :ArrowFunctionExpression | JD :ArrowFunctionExpression | YD :ArrowFunctionExpression | XD :ClassExpression | ZD :CallExpression | QD :CallExpression | $D :CallExpression | eO :CallExpression | tO :CallExpression | nO :CallExpression | rO :CallExpression | iO :CallExpression | aO :CallExpression | oO :CallExpression | sO :CallExpression | cO :CallExpression | lO :CallExpression | uO :CallExpression | dO :CallExpression | fO :CallExpression | pO :CallExpression | mO :CallExpression | hO :CallExpression | gO :CallExpression | _O :CallExpression | vO :CallExpression | yO :CallExpression | bO :CallExpression | xO :CallExpression | SO :
+548596	84	function(e)	CO
+548680	361	function(e)	wO
+549041	61	function(e,t=pg)	TO
+549102	138	function(e)	EO
+549240	151	function(e)	DO
+549391	219	function(e)	OO
+549610	87880	var	kO :ArrowFunctionExpression | AO :CallExpression | jO :CallExpression | MO :CallExpression | NO :ArrowFunctionExpression | PO :ArrowFunctionExpression | FO :new WeakMap | IO :ArrayExpression | LO :ClassExpression | RO :ArrowFunctionExpression | zO :new WeakMap | BO :new rC | VO :ArrayExpression | HO :ArrowFunctionExpression | UO :ArrowFunctionExpression | WO :ArrowFunctionExpression | GO :ClassExpression | KO :CallExpression | qO :CallExpression | JO :CallExpression | YO :CallExpression | XO :CallExpression | ZO :CallExpression | QO :ArrayExpression | $O : | ek :new IT | tk :ClassExpression | nk :ArrowFunctionExpression | rk :new dr | ik :new An | ak :new N | ok :new N | sk :ArrayExpression | ck :ArrayExpression | lk :ArrayExpression | uk :ArrayExpression | dk :CallExpression | fk :CallExpression | pk :CallExpression | mk :ClassExpression | hk :ArrowFunctionExpression | gk :ClassExpression | _k :CallExpression | vk :ArrowFunctionExpression | yk :ClassExpression | bk :CallExpression | xk :CallExpression | Sk :ArrowFunctionExpression | Ck :ArrowFunctionExpression | wk :CallExpression | Tk :CallExpression | Ek :CallExpression | Dk :CallExpression | Ok :ArrowFunctionExpression | kk :ArrowFunctionExpression | Ak :CallExpression | jk :CallExpression | Mk :CallExpression | Nk :CallExpression | Pk :CallExpression | Fk :CallExpression | Ik :CallExpression | Lk :CallExpression | Rk :CallExpression | zk :CallExpression | Bk :CallExpression | Vk :CallExpression | Hk :CallExpression | Uk :CallExpression | Wk :CallExpression | Gk :CallExpression | Kk :CallExpression | qk :CallExpression | Jk :CallExpression | Yk :CallExpression | Xk :CallExpression | Zk :CallExpression | Qk :CallExpression | $k :CallExpression | eA :CallExpression | tA :CallExpression | nA :ArrowFunctionExpression | rA :CallExpression | iA :CallExpression | aA :CallExpression | oA :CallExpression | sA :CallExpression | cA :CallExpression | lA :CallExpression | uA :CallExpression | dA :CallExpression | fA :CallExpression | pA :CallExpression | mA :CallExpression | hA :ArrowFunctionExpression | gA :ArrowFunctionExpression | _A :ArrowFunctionExpression | vA :ArrowFunctionExpression | yA :ArrowFunctionExpression | bA :ArrowFunctionExpression | xA :ArrowFunctionExpression | SA :ArrowFunctionExpression | CA :ArrowFunctionExpression | wA :ArrowFunctionExpression | TA :ArrowFunctionExpression | EA :ArrowFunctionExpression | DA :ArrowFunctionExpression | OA :ArrowFunctionExpression | kA :ArrowFunctionExpression | AA :ArrowFunctionExpression | jA :ArrowFunctionExpression | MA :ArrowFunctionExpression | NA :ArrowFunctionExpression | PA :ArrowFunctionExpression | FA :ArrowFunctionExpression | IA :ArrowFunctionExpression | LA :ArrowFunctionExpression | RA :ArrowFunctionExpression | zA :ArrowFunctionExpression | BA :ArrowFunctionExpression | VA :ArrowFunctionExpression | HA :ArrowFunctionExpression | UA :ArrowFunctionExpression | WA :ArrowFunctionExpression | GA :ArrowFunctionExpression | KA :ArrowFunctionExpression | qA :ArrowFunctionExpression | JA :ArrowFunctionExpression | YA :ArrowFunctionExpression | XA :ArrowFunctionExpression | ZA :ArrowFunctionExpression | QA :ArrowFunctionExpression | $A :ArrowFunctionExpression | ej :ArrowFunctionExpression | tj :ArrowFunctionExpression | nj :ArrowFunctionExpression | rj :ArrowFunctionExpression | ij :ArrowFunctionExpression | aj :ArrowFunctionExpression | oj :ArrowFunctionExpression | sj :CallExpression | cj :CallExpression | B :CallExpression | lj :new BC | uj :ClassExpression | dj :Literal | fj :ClassExpression | pj :ClassExpression | mj :ClassExpression | hj :ClassExpression | gj :ClassExpression | _j :ClassExpression | vj :ClassExpression | yj :Literal | bj :ClassExpression | xj :ClassExpression | Sj :ClassExpression | Cj :ClassExpression | wj :ClassExpression | Tj :ClassExpression | Ej :ClassExpression | Dj :ClassExpression | Oj :ClassExpression | kj :ClassExpression | Aj :ClassExpression | jj :ClassExpression | Mj :ClassExpression | Nj :ClassExpression | Pj :ClassExpression | Fj :ClassExpression | Ij :ClassExpression | Lj :ClassExpression | Rj :ClassExpression | zj :Literal | Bj :new WeakMap | Vj :new WeakMap | Hj :new WeakMap | Uj :new Map | Wj :ArrowFunctionExpression | Gj :ArrowFunctionExpression | Kj :ClassExpression | qj :ClassExpression | Jj :ClassExpression
+637490	26	ExpressionStatement	Jj.isNodeFunctionInput=!0;
+637516	4607	var	Yj :ClassExpression | Xj :ClassExpression | Zj :ClassExpression | Qj :ClassExpression | $j :ClassExpression | eM :ClassExpression | tM :CallExpression | nM :ClassExpression | rM :new An | iM :new An | aM :Literal | oM :ClassExpression | sM :ClassExpression | cM :ClassExpression
+642123	21	ExpressionStatement	cM.isNodeFunction=!0;
+642144	26706	var	lM :Literal | uM :Literal | dM :TemplateLiteral | fM :ArrowFunctionExpression | pM :ClassExpression | mM :ClassExpression | hM :ArrayExpression | gM :ArrayExpression | _M :CallExpression | vM :ClassExpression | yM :new bi | bM :Literal | xM :ClassExpression | SM :ClassExpression | CM :ArrayExpression | wM :ClassExpression | TM :ClassExpression | EM :new LO | DM :ClassExpression | OM :ClassExpression | kM :new N | AM :new N | jM :new WeakMap | MM :ClassExpression
+668850	789	function(e,t,n)	NM
+669639	160	function(e,t)	PM
+669799	406	function(e,t,n)	FM
+670205	248	function(e)	IM
+670453	2091	function()	LM
+672544	399	function(e)	RM
+672943	538	function(e)	zM
+673481	1843	function(e,t)	BM
+675324	35198	var	VM :ClassExpression | HM :new pr | UM :new on | WM :new En | GM :new _a | KM :new ya | qM :new An | JM :new En | YM :ObjectExpression | XM :ClassExpression | ZM :ClassExpression
+710522	37	function(e)	QM
+710559	4683	var	$M :ClassExpression | eN :ClassExpression | tN :Literal | nN :ClassExpression | rN :ClassExpression
+715242	62	function(e,t,n)	iN
+715304	85	function(e,t,n)	aN
+715389	62048	var	oN :Literal | sN :ClassExpression | cN :ClassExpression | lN :Literal | uN :ClassExpression | dN :ClassExpression | fN :ClassExpression | pN :ClassExpression | mN :ObjectExpression | hN :ObjectExpression | gN :ObjectExpression | _N :ObjectExpression | vN :ObjectExpression | yN :ObjectExpression | bN :TemplateLiteral | xN :new Set | SN :ClassExpression | CN :Literal | wN :Literal | TN :ClassExpression | EN :Literal | DN :ClassExpression | ON :ClassExpression | kN : | AN : | jN :ClassExpression | MN :ClassExpression | NN :UnaryExpression | PN : | FN : | IN : | LN :ClassExpression
+777437	289	function(e)	RN
+777726	41384	var	zN :ClassExpression | BN :ClassExpression | VN :ObjectExpression | HN :ClassExpression | UN :ClassExpression | WN :ClassExpression | GN :ArrayExpression | KN :ClassExpression | qN :ObjectExpression | JN :ConditionalExpression | YN :ObjectExpression | XN :ObjectExpression | ZN :ObjectExpression | QN :ObjectExpression | $N :ObjectExpression | eP :ObjectExpression | V :ObjectExpression | tP :ObjectExpression | nP :ObjectExpression | rP :ObjectExpression | iP :ObjectExpression | aP :ObjectExpression | oP :ObjectExpression | sP :ObjectExpression | cP :ObjectExpression | lP :ObjectExpression | uP :ObjectExpression | dP :ObjectExpression | fP :ObjectExpression | pP :ObjectExpression | mP :ObjectExpression | hP :ObjectExpression | gP :ObjectExpression | _P :ClassExpression | vP :ClassExpression | yP :Literal | bP :ClassExpression | xP :ArrayExpression | SP :ClassExpression
+819110	55	function(e,t)	CP
+819165	10019	var	wP :ClassExpression | TP :ClassExpression | EP :ClassExpression | DP :ClassExpression | OP :ClassExpression | kP :ClassExpression | AP :ClassExpression | jP :ClassExpression | MP :ClassExpression | NP :ClassExpression | PP :ClassExpression | FP :new wP | IP :new TP | LP :new EP | RP :new DP | zP :new kP | BP :new AP | VP :new OP | HP :new MP | UP :new NP | WP :new PP | GP :ClassExpression | KP :ClassExpression | qP :ClassExpression | JP :ClassExpression | YP :ClassExpression | XP :ClassExpression | ZP :ClassExpression | QP :ClassExpression | $P :new TP | eF :new EP | tF :new KP | nF :new qP | rF :new JP | iF :new YP | aF :new XP | oF :new ZP | sF :new NP | cF :new QP | lF :ObjectExpression | uF :ArrayExpression
+829184	217	function(e,t,n,r,i,a,o,s,c,l)	dF
+829401	15127	var	fF :ClassExpression
+844528	4301	function(e,t)	pF
+848829	10504	var	mF :Literal | hF :Literal | gF :ObjectExpression | _F :ArrowFunctionExpression | vF :ClassExpression | yF :ClassExpression | bF :ObjectExpression | xF :ObjectExpression | SF :ObjectExpression | CF :ObjectExpression | wF :ObjectExpression | TF :ObjectExpression | EF :ObjectExpression | DF :ObjectExpression | OF :ObjectExpression | kF :new Set | AF :TemplateLiteral
+859333	123	ExpressionStatement	(typeof navigator<`u`&&/Firefox|Deno/g.test(navigator.userAgent))!==!0&&(AF+=`di
+859456	21425	var	jF :ClassExpression | MF :new TP | NF :new EP | PF :new Map
+880881	58	ExpressionStatement	typeof Float16Array<`u`&&PF.set(Float16Array,[`float16`]);
+880939	72822	var	FF :new Map | IF :new Map | LF :ClassExpression | RF :new wP | zF :new TP | BF :new PP | VF :ClassExpression | HF :ClassExpression | UF :ClassExpression | WF :ClassExpression | GF :ClassExpression | KF :new WF | qF :new GF | JF :new DP | YF :new AP | XF :ClassExpression | ZF :ClassExpression | QF :new TP | $F :new EP | eI :new ZF | tI :ClassExpression | nI :ClassExpression | rI :ClassExpression | iI :ClassExpression | aI :ObjectExpression | oI :ObjectExpression | sI :new TP | cI :new EP | lI :new nI | uI :new ZF | dI :new MP | fI :new iI | pI :new qP | mI :new qP | hI :new NP | gI :new PP | _I :new QP | vI :ClassExpression | yI :ClassExpression | bI :ClassExpression | xI :ClassExpression | SI :ClassExpression | CI :ClassExpression | wI :ClassExpression | TI :ClassExpression | EI :ObjectExpression | DI :ObjectExpression | OI :ObjectExpression | kI :new Oi | AI :new bi | jI :CallExpression | MI :new N | NI :BinaryExpression | PI :ObjectExpression | FI :Literal | II :ClassExpression
+953761	460	function(e)	LI
+954221	102	function(e)	RI
+954323	520	function(e)	zI
+954843	793	function(e)	BI
+955636	271	function(e)	VI
+955907	195	function(e)	HI
+956102	57	function(e)	UI
+956159	771	function(e)	WI
+956930	552	function(e)	GI
+957482	53	function(e)	KI
+957535	164	function(e)	qI
+957699	167	function(e)	JI
+957866	84	ExpressionStatement	B.BRDF_GGX,B.BRDF_Lambert,B.BRDF_Sheen,B.BasicPointShadowFilter,B.BasicShadowFil
+957950	15	var	YI :MemberExpression
+957965	56	ExpressionStatement	B.Const,B.Continue,B.DFGLUT,B.D_GGX,B.D_GGX_Anisotropic;
+958021	17	var	XI :MemberExpression
+958038	40	ExpressionStatement	B.EPSILON,B.EnvironmentBRDF,B.F_Schlick;
+958078	12	var	ZI :MemberExpression
+958090	21	ExpressionStatement	B.HALF_PI,B.INFINITY;
+958111	11	var	H :MemberExpression
+958122	46	ExpressionStatement	B.LTC_Evaluate,B.LTC_Evaluate_Volume,B.LTC_Uv;
+958168	14	var	QI :MemberExpression
+958182	301	ExpressionStatement	B.NodeAccess,B.NodeShaderStage,B.NodeType,B.NodeUpdateType,B.OnAfterObjectUpdate
+958483	16	var	$I :MemberExpression
+958499	167	ExpressionStatement	B.Schlick_to_F0,B.ShaderNode,B.Stack,B.Switch,B.TBNViewMatrix,B.TWO_PI,B.VSMShad
+958666	13	var	eL :MemberExpression
+958679	99	ExpressionStatement	B.acesFilmicToneMapping,B.acos,B.acosh,B.add,B.addMethodChaining,B.addNodeElemen
+958778	13	var	tL :MemberExpression
+958791	89	ExpressionStatement	B.alphaT,B.ambientOcclusion,B.and,B.anisotropy,B.anisotropyB,B.anisotropyT,B.any
+958880	14	var	nL :MemberExpression
+958894	17	ExpressionStatement	B.asinh,B.assign;
+958911	14	var	rL :MemberExpression
+958925	8	ExpressionStatement	B.atanh;
+958933	19	var	iL :MemberExpression
+958952	25	ExpressionStatement	B.atomicAnd,B.atomicFunc;
+958977	20	var	aL :MemberExpression
+958997	12	ExpressionStatement	B.atomicMax;
+959009	19	var	oL :MemberExpression
+959028	11	ExpressionStatement	B.atomicOr;
+959039	21	var	sL :MemberExpression
+959060	65	ExpressionStatement	B.atomicSub,B.atomicXor,B.attenuationColor,B.attenuationDistance;
+959125	19	var	cL :MemberExpression
+959144	367	ExpressionStatement	B.attributeArray,B.backgroundBlurriness,B.backgroundIntensity,B.backgroundRotati
+959511	16	var	lL :MemberExpression
+959527	147	ExpressionStatement	B.bufferAttribute,B.builtin,B.builtinAOContext,B.builtinGIContext,B.builtinShado
+959674	19	var	uL :MemberExpression
+959693	14	ExpressionStatement	B.cameraIndex;
+959707	20	var	dL :MemberExpression
+959727	21	ExpressionStatement	B.cameraNormalMatrix;
+959748	109	var	fL :MemberExpression | pL :MemberExpression | mL :MemberExpression | hL :MemberExpression
+959857	17	ExpressionStatement	B.cameraViewport;
+959874	27	var	gL :MemberExpression
+959901	50	ExpressionStatement	B.cbrt,B.cdl,B.ceil,B.checker,B.cineonToneMapping;
+959951	15	var	_L :MemberExpression
+959966	253	ExpressionStatement	B.clearcoat,B.clearcoatNormalView,B.clearcoatRoughness,B.clipSpace,B.clipping,B.
+960219	13	var	vL :MemberExpression
+960232	63	ExpressionStatement	B.cosh,B.countLeadingZeros,B.countOneBits,B.countTrailingZeros;
+960295	15	var	yL :MemberExpression
+960310	32	ExpressionStatement	B.cubeTexture,B.cubeTextureBase;
+960342	24	var	bL :MemberExpression | xL :MemberExpression
+960366	305	ExpressionStatement	B.dashSize,B.debug,B.decrement,B.decrementBefore,B.defaultBuildStages,B.defaultS
+960671	18	var	SL :MemberExpression
+960689	6	ExpressionStatement	B.div;
+960695	13	var	CL :MemberExpression
+960708	129	ExpressionStatement	B.dot4I8Packed,B.dot4U8Packed,B.drawIndex,B.dynamicBufferAttribute,B.element,B.e
+960837	23	var	wL :MemberExpression | TL :MemberExpression
+960860	86	ExpressionStatement	B.exponentialHeightFogFactor,B.expression,B.faceDirection,B.faceForward,B.facefo
+960946	14	var	U :MemberExpression
+960960	35	ExpressionStatement	B.floatBitsToInt,B.floatBitsToUint;
+960995	15	var	EL :MemberExpression
+961010	6	ExpressionStatement	B.fog;
+961016	15	var	DL :MemberExpression
+961031	23	ExpressionStatement	B.frameGroup,B.frameId;
+961054	33	var	OL :MemberExpression | kL :MemberExpression
+961087	251	ExpressionStatement	B.gain,B.gapSize,B.getConstNodeType,B.getCurrentStack,B.getDistanceAttenuation,B
+961338	39	var	AL :MemberExpression | jL :MemberExpression
+961377	80	ExpressionStatement	B.glsl,B.glslFn,B.grayscale,B.greaterThan,B.greaterThanEqual,B.hardwareClipping;
+961457	14	var	ML :MemberExpression
+961471	125	ExpressionStatement	B.highpModelNormalViewMatrix,B.highpModelViewMatrix,B.hue,B.increment,B.incremen
+961596	73	var	NL :MemberExpression | PL :MemberExpression | FL :MemberExpression
+961669	50	ExpressionStatement	B.instancedDynamicBufferAttribute,B.instancedMesh;
+961719	13	var	IL :MemberExpression
+961732	54	ExpressionStatement	B.intBitsToFloat,B.interleavedGradientNoise,B.inverse;
+961786	21	var	LL :MemberExpression
+961807	133	ExpressionStatement	B.inversesqrt,B.invocationLocalIndex,B.invocationSubgroupIndex,B.ior,B.iridescen
+961940	15	var	RL :MemberExpression
+961955	29	ExpressionStatement	B.ivec3,B.ivec4,B.js,B.label;
+961984	16	var	zL :MemberExpression
+962000	220	ExpressionStatement	B.lengthSq,B.lessThan,B.lessThanEqual,B.lightPosition,B.lightProjectionUV,B.ligh
+962220	17	var	BL :MemberExpression
+962237	6	ExpressionStatement	B.log;
+962243	14	var	VL :MemberExpression
+962257	1018	ExpressionStatement	B.logarithmicDepthToViewZ,B.luminance,B.mat2,B.mat3,B.mat4,B.matcapUV,B.material
+963275	12	var	W :MemberExpression
+963287	51	ExpressionStatement	B.maxMipLevel,B.mediumpModelViewMatrix,B.metalness;
+963338	21	var	HL :MemberExpression | G :MemberExpression
+963359	13	ExpressionStatement	B.mixElement;
+963372	13	var	UL :MemberExpression
+963385	140	ExpressionStatement	B.modelDirection,B.modelNormalMatrix,B.modelPosition,B.modelRadius,B.modelScale,
+963525	26	var	WL :MemberExpression
+963551	181	ExpressionStatement	B.modelWorldMatrixInverse,B.morphReference,B.mrt,B.mul,B.mx_aastep,B.mx_add,B.mx
+963732	35	var	GL :MemberExpression
+963767	766	ExpressionStatement	B.mx_fractal_noise_vec2,B.mx_fractal_noise_vec3,B.mx_fractal_noise_vec4,B.mx_fra
+964533	20	var	KL :MemberExpression
+964553	99	ExpressionStatement	B.nodeObjectIntent,B.nodeObjects,B.nodeProxy,B.nodeProxyConstructor,B.nodeProxyI
+964652	41	var	qL :MemberExpression | JL :MemberExpression
+964693	46	ExpressionStatement	B.normalMap,B.normalView,B.normalViewGeometry;
+964739	21	var	YL :MemberExpression
+964760	22	ExpressionStatement	B.normalWorldGeometry;
+964782	19	var	XL :MemberExpression
+964801	551	ExpressionStatement	B.not,B.notEqual,B.numWorkgroups,B.objectDirection,B.objectGroup,B.objectPositio
+965352	33	var	ZL :MemberExpression
+965385	52	ExpressionStatement	B.pmremTexture,B.pointShadow,B.pointUV,B.pointWidth;
+965437	45	var	QL :MemberExpression | $L :MemberExpression
+965482	19	ExpressionStatement	B.positionPrevious;
+965501	22	var	eR :MemberExpression
+965523	24	ExpressionStatement	B.positionViewDirection;
+965547	23	var	tR :MemberExpression
+965570	37	ExpressionStatement	B.positionWorldDirection,B.posterize;
+965607	13	var	nR :MemberExpression
+965620	195	ExpressionStatement	B.pow2,B.pow3,B.pow4,B.premultiplyAlpha,B.property,B.quadBroadcast,B.quadSwapDia
+965815	17	var	rR :MemberExpression
+965832	42	ExpressionStatement	B.reflectVector,B.reflectView,B.reflector;
+965874	17	var	iR :MemberExpression
+965891	87	ExpressionStatement	B.refractVector,B.refractView,B.reinhardToneMapping,B.remap,B.remapClamp,B.rende
+965978	22	var	aR :MemberExpression
+966000	91	ExpressionStatement	B.rendererReference,B.replaceDefaultUV,B.retroreflectivity,B.rotate,B.rotateUV,B
+966091	15	var	oR :MemberExpression
+966106	83	ExpressionStatement	B.rtt,B.sRGBTransferEOTF,B.sRGBTransferOETF,B.sample,B.sampler,B.samplerComparis
+966189	18	var	sR :MemberExpression
+966207	13	ExpressionStatement	B.saturation;
+966220	26	var	cR :MemberExpression
+966246	12	ExpressionStatement	B.screenDPR;
+966258	45	var	lR :MemberExpression | uR :MemberExpression | K :MemberExpression
+966303	171	ExpressionStatement	B.setCurrentStack,B.setName,B.shaderStages,B.shadow,B.shadowPositionWorld,B.shap
+966474	23	var	dR :MemberExpression | fR :MemberExpression
+966497	25	ExpressionStatement	B.sinc,B.sinh,B.skinning;
+966522	19	var	q :MemberExpression
+966541	110	ExpressionStatement	B.smoothstepElement,B.specularColor,B.specularColorBlended,B.specularF90,B.spher
+966651	14	var	pR :MemberExpression
+966665	8	ExpressionStatement	B.stack;
+966673	14	var	mR :MemberExpression
+966687	14	ExpressionStatement	B.stepElement;
+966701	17	var	hR :MemberExpression
+966718	34	ExpressionStatement	B.storageBarrier,B.storageElement;
+966752	24	var	gR :MemberExpression
+966776	524	ExpressionStatement	B.storageTexture3D,B.struct,B.sub,B.subBuild,B.subgroupAdd,B.subgroupAll,B.subgr
+967300	60	var	_R :MemberExpression | vR :MemberExpression | yR :MemberExpression | bR :MemberExpression
+967360	132	ExpressionStatement	B.texture3DLevel,B.texture3DLoad,B.textureBarrier,B.textureBicubic,B.textureBicu
+967492	22	var	xR :MemberExpression
+967514	372	ExpressionStatement	B.thickness,B.time,B.toneMapping,B.toneMappingExposure,B.toonOutlinePass,B.trans
+967886	13	var	J :MemberExpression
+967899	18	ExpressionStatement	B.uintBitsToFloat;
+967917	34	var	Y :MemberExpression | SR :MemberExpression
+967951	198	ExpressionStatement	B.uniformCubeTexture,B.uniformFlow,B.uniformGroup,B.uniformTexture,B.unpack4xI8,
+968149	24	var	CR :MemberExpression
+968173	32	ExpressionStatement	B.unpremultiplyAlpha,B.userData;
+968205	23	var	wR :MemberExpression | TR :MemberExpression
+968228	8	ExpressionStatement	B.uvec3;
+968236	28	var	ER :MemberExpression | DR :MemberExpression
+968264	18	ExpressionStatement	B.varyingProperty;
+968282	31	var	X :MemberExpression | Z :MemberExpression | Q :MemberExpression
+968313	44	ExpressionStatement	B.vectorComponents,B.velocity,B.vertexColor;
+968357	38	var	OR :MemberExpression | kR :MemberExpression
+968395	405	ExpressionStatement	B.vibrance,B.viewZToLogarithmicDepth,B.viewZToOrthographicDepth,B.viewZToPerspec
+968800	63	var	AR :MemberExpression | jR :MemberExpression | MR :MemberExpression
+968863	28	ExpressionStatement	B.workingToColorSpace,B.xor;
+968891	6856	var	NR :ObjectExpression | PR :ObjectExpression | FR :ObjectExpression | IR :ObjectExpression | LR :ObjectExpression | RR :ObjectExpression | zR :ObjectExpression | $ :ObjectExpression | BR :ObjectExpression
+975747	473	function(e)	VR
+976220	484	function(e,t,n,r)	HR
+976704	298	function(e,t,n,r,i=1,a=0)	UR
+977002	164	function(e,t,n)	WR
+977166	214	function(e,t,n)	GR
+977380	113	function(e,t,n,r=1)	KR
+977493	12	var	qR :Literal
+977505	26	function(e)	JR
+977531	48	function(e,t)	YR
+977579	55	function(e,t)	XR
+977634	96	function(e,t)	ZR
+977730	49	function(e,t)	QR
+977779	104	function(e,t)	$R
+977883	110	var	ez :ArrowFunctionExpression | tz :ArrowFunctionExpression
+977993	817	function(e,t,n)	nz
+978810	1453	function()	rz
+980263	2303	function(e)	iz
+982566	880	function(e=256)	az
+983446	836	function()	oz
+984282	156	var	sz :CallExpression | cz :ArrowFunctionExpression
+984438	334	function(e)	lz
+984772	379	function(e,t,n,r,i=!1)	uz
+985151	12	var	dz :Literal
+985163	440	function(e,t,n,r)	fz
+985603	328	function(e,t,n)	pz
+985931	144	function(e)	mz
+986075	1528	function(e=20,t=5.5)	hz
+987603	164	function(e,t,n)	gz
+987767	243	function(e,t,n,r)	_z
+988010	104	function(e,t,n,r,i)	vz
+988114	79	var	yz :ArrowFunctionExpression
+988193	283	function()	bz
+988476	143	function(e,t,n)	xz
+988619	69	var	Sz :ArrayExpression | Cz :ArrayExpression | wz :ArrayExpression | Tz :ArrayExpression
+988688	326	function(e,t,n)	Ez
+989014	138	var	Dz :Literal | Oz :Literal | kz :ArrayExpression | Az :ArrayExpression
+989152	962	function(e,t,n,r)	jz
+990114	251	function(e,t=null)	Mz
+990365	40	var	Nz :ArrowFunctionExpression
+990405	326	function(e,t,n,r=[0,0,0])	Pz
+990731	510	function(e,t,n,r=null)	Fz
+991241	5416	var	Iz :ClassExpression | Lz :ClassExpression | Rz :Literal | zz :Literal | Bz :Literal | Vz :Literal | Hz :Literal | Uz :Literal | Wz :ClassExpression
+996657	20	ExpressionStatement	new Uint8Array([0]);
+996677	47	var	Gz :ArrayExpression
+996724	50	function(e)	Kz
+996774	3236	function(e)	qz
+1000010	39764	var	Jz : | Yz : | Xz : | Zz :ObjectExpression | Qz :ClassExpression | $z :TemplateLiteral | eB :TemplateLiteral | tB :TemplateLiteral
+1039774	21	ExpressionStatement	({...hn.spaces[tt]});
+1039795	5195	var	nB :CallExpression | rB :CallExpression | iB :new WeakMap | aB :Literal | oB : | sB :ClassExpression
+1044990	5722	ExpressionStatement	sB.BasisFormat={ETC1S:0,UASTC:1,UASTC_HDR:2},sB.TranscoderFormat={ETC1:0,ETC2:1,
+1050712	597	var	cB :new Set | lB :new Set | uB :ObjectExpression | dB :ObjectExpression
+1051309	1573	function(e)	fB
+1052882	267	function(e)	pB
+1053149	965	function(e,t)	mB
+1054114	342	function(e)	hB
+1054456	96	function(e,t,n)	gB
+1054552	3367	var	_B :ClassExpression
+1057919	145	function()	vB
+1058064	103	function(e,t,n)	yB
+1058167	16695	var	bB :ObjectExpression | xB :ClassExpression | SB :ClassExpression | CB :ClassExpression | wB :ClassExpression | TB :ClassExpression | EB :ClassExpression | DB :ClassExpression | OB :ClassExpression | kB :ClassExpression | AB :ClassExpression | jB :ClassExpression | MB :ClassExpression | NB :ClassExpression | PB :ClassExpression | FB :ClassExpression | IB :ClassExpression | LB :ClassExpression | RB :ClassExpression | zB :TemplateLiteral | BB :Literal | VB :ObjectExpression | HB :ClassExpression | UB :ClassExpression | WB :ClassExpression | GB :ClassExpression | KB :ClassExpression | qB :new sn | JB :ClassExpression | YB :ObjectExpression | XB :ObjectExpression | ZB :ObjectExpression | QB :ObjectExpression | $B :ObjectExpression | eV :ObjectExpression | tV :ObjectExpression | nV :ObjectExpression | rV :ObjectExpression
+1074862	183	function(e)	iV
+1075045	163	function(e,t,n)	aV
+1075208	176	function(e,t)	oV
+1075384	823	function(e,t,n)	sV
+1076207	445	function(e,t)	cV
+1076652	278	function(e)	lV
+1076930	112	function(e)	uV
+1077042	235	function(e)	dV
+1077277	266	function(e)	fV
+1077543	18873	var	pV :new An | mV :ClassExpression
+1096416	1036	function(e,t,n)	hV
+1097452	616	function(e,t,n)	gV
+1098068	129	var	_V :TemplateLiteral | vV :TemplateLiteral | yV :ArrowFunctionExpression
+1098197	148	function(e,t,n,r,i,a)	bV
+1098345	156	function(e,t)	xV
+1098501	170	function(e,t,n)	SV
+1098671	64	var	CV :ObjectExpression | wV :TemplateLiteral
+1098735	121	function(e,t,n)	TV
+1098856	92	var	EV :TemplateLiteral | DV :ObjectExpression
+1098948	345	function(e,t,n=$[`${t}Set`],r=$[`${t}Res`])	OV
+1099293	288	function(e,t,n,r)	kV
+1099581	136	function(e,t,n)	AV
+1099717	184	function(e,t,n)	jV
+1099901	502	var	MV :new Set | NV :ArrowFunctionExpression | PV :ObjectExpression
+1100403	910	function(e,t=null)	FV
+1101313	95	function(e,t=4)	IV
+1101408	221	function(e)	LV
+1101629	408	function(e,t)	RV
+1102037	464	function(e)	zV
+1102501	3121	function(e,{onProgress:t=()=>{},texRes:n=Promise.resolve(null)}={})	BV
+1105622	154	var	VV :ArrowFunctionExpression
+1105776	465	function()	HV
+1106241	460	function()	UV
+1106701	270	function(e,t=_V)	WV
+1106971	432	function(e)	GV
+1107403	325	function(e)	KV
+1107728	219	var	qV :ArrowFunctionExpression | JV :ArrowFunctionExpression
+1107947	91	function(e)	YV
+1108038	895	function(e,t)	XV
+1108933	131	function(e)	ZV
+1109064	343	function(e,t,n,r,i,a,o)	QV
+1109407	174	function(e,t,n)	$V
+1109581	293	function(e,t,n)	eH
+1109874	624	function(e)	tH
+1110498	133	function({U:e})	nH
+1110631	179	function(e,t,n,r,i,{filter:a=f,wrap:o=s}={})	rH
+1110810	575	var	iH :ArrowFunctionExpression | aH :ArrowFunctionExpression | oH :ArrowFunctionExpression | sH :ArrowFunctionExpression | cH :ArrowFunctionExpression | lH :ArrowFunctionExpression
+1111385	153	function(e,t,n,r,i=s)	uH
+1111538	58	var	dH :ClassExpression
+1111596	10957	function(e,t,n={})	fH
+1122553	409	var	pH :BinaryExpression | mH :BinaryExpression | hH :ArrowFunctionExpression | gH :ArrowFunctionExpression | _H :ArrowFunctionExpression | vH :ArrowFunctionExpression | yH :Literal
+1122962	2212	function(e,t)	bH
+1125174	64	var	xH :Literal | SH :Literal | CH :ObjectExpression
+1125238	261	function(e,t,n,r=CH)	wH
+1125499	187	function(e,t,n=CH)	TH
+1125686	72	function(e)	EH
+1125758	346	var	DH :ArrayExpression | OH :ArrayExpression | kH :ObjectExpression | AH :ArrayExpression | jH :ArrayExpression | MH :ArrayExpression | NH :ArrowFunctionExpression | PH :ArrowFunctionExpression | FH :ArrowFunctionExpression | IH :ArrowFunctionExpression
+1126104	914	function(e,t=1,n=kH,r=OH)	LH
+1127018	243	function(e,t)	RH
+1127261	594	function(e,t)	zH
+1127855	331	var	BH :ArrowFunctionExpression | VH :ArrowFunctionExpression | HH :ArrowFunctionExpression | UH :Literal | WH :Literal | GH :Literal | KH :ArrowFunctionExpression | qH :ArrowFunctionExpression
+1128186	2232	function(e)	JH
+1130418	1446	var	YH :ArrayExpression | XH :ObjectExpression | ZH :ObjectExpression
+1131864	54	ExpressionStatement	ZH.high.strand=1,ZH.medium.strand=.6,ZH.low.strand=.3;
+1131918	48	ForOfStatement	for(let e of Object.values(ZH))e.grassTuftGap=1;
+1131966	123	ForOfStatement	for(let e of[`grassSheen`,`grassViewWidth`,`grassDuckBend`,`grassArch`,`grassTra
+1132089	215	var	QH :ConditionalExpression | $H :ObjectExpression
+1132304	130	IfStatement	if(QH===`mobile`){for(let e of YH)Object.assign(ZH[e],$H[e]);ZH.medium.off.inclu
+1132434	60	var	eU :CallExpression | tU :ObjectExpression
+1132494	384	ForOfStatement	for(let e of``.split(`,`).filter(Boolean)){let[t,n=``]=e.split(`:`).map(e=>e.tri
+1132878	51	ForOfStatement	for(let e of Object.values(ZH))Object.assign(e,tU);
+1132929	100	ExpressionStatement	Object.keys(tU).length&&console.info(`?q: leve sovrascritte in ogni livello ${JS
+1133029	101	var	nU :ObjectExpression | rU :ArrayExpression
+1133130	74	function(e)	iU
+1133204	2423	function({U:e,pipeline:t,perf:n,caustics:r,fish:i,insects:a,clouds:o=)	aU
+1135627	171	var	oU :Literal | sU :Literal | cU :Literal | lU :BinaryExpression | uU :Literal | dU :UnaryExpression | fU :Literal | pU :Literal | mU :ArrowFunctionExpression | hU :ArrowFunctionExpression
+1135798	1732	function(e,t)	gU
+1137530	258	function()	_U
+1137788	430	function(e,t)	vU
+1138218	199	var	yU :ArrowFunctionExpression | bU :ArrowFunctionExpression | xU :ArrowFunctionExpression
+1138417	17188	function(e,t,n,r,i,a)	SU
+1155605	116	function(e,t)	CU
+1155721	100	var	wU :Literal | TU :ArrowFunctionExpression | EU :ArrowFunctionExpression | DU :Literal | OU :Literal
+1155821	5133	function(e,t,n)	kU
+1160954	1548	var	AU :new N | jU :CallExpression | MU :Literal | NU :Literal | PU :Literal | FU :Literal | IU :Literal | LU :Literal | RU :Literal | zU :Literal | BU :ArrowFunctionExpression | VU :Literal | HU :Literal | UU :Literal | WU :ClassExpression
+1162502	371	function(e)	GU
+1162873	287	function(e,t,n)	KU
+1163160	804	function(e)	qU
+1163964	43	var	JU :new N | YU :UnaryExpression | XU :Literal | ZU :Literal
+1164007	1507	function(e)	QU
+1165514	1236	function(e)	$U
+1166750	4286	var	eW :ClassExpression | tW :Literal | nW :Literal | rW :Literal | iW :Literal | aW :Literal | oW :TemplateLiteral | sW :Literal | cW :Literal | lW :CallExpression | uW :ObjectExpression | dW :ObjectExpression | fW :ArrowFunctionExpression | pW :Literal | mW :Literal | hW :Literal | gW :Literal | _W :Literal | vW :Literal | yW :ArrayExpression
+1171036	52	function(e)	bW
+1171088	34	function(e)	xW
+1171122	57	function(e,t,n)	SW
+1171179	249	var	CW :ArrowFunctionExpression | wW :ArrowFunctionExpression | TW :ArrowFunctionExpression | EW :ArrowFunctionExpression | DW :ArrowFunctionExpression
+1171428	1463	function(e)	OW
+1172891	134	function(e,t)	kW
+1173025	1182	function(e,t,n,r,i)	AW
+1174207	1201	function(e,t,n,r,i)	jW
+1175408	527	function(e,t,n,r)	MW
+1175935	8097	var	NW :ClassExpression
+1184032	63	function(e)	PW
+1184095	382	function(e)	FW
+1184477	870	function(e,t,n=e.warnings)	IW
+1185347	329	function(e,t)	LW
+1185676	714	function(e,t)	RW
+1186390	12117	var	zW :ClassExpression | BW :Literal | VW :TemplateLiteral | HW :new Set | UW :new Set | WW :new Set | GW :ObjectExpression | KW :BinaryExpression | qW :Literal | JW :new Set | YW :Literal | XW :Literal | ZW :BinaryExpression | QW :BinaryExpression | $W :Literal | eG :TemplateLiteral | tG :Literal | nG :new Set | rG :Literal | iG :ArrowFunctionExpression | aG :ArrowFunctionExpression | oG :ClassExpression
+1198507	491	function(e,t)	sG
+1198998	586	function(e,t,n,r,i)	cG
+1199584	9	var	lG :Literal
+1199593	831	function(e,t,n,r)	uG
+1200424	1719	function(e,t,n,r,i,a={})	dG
+1202143	428	var	fG :Literal | pG :Literal | mG :Literal | hG :Literal | gG :Literal | _G :Literal | vG :Literal | yG :Literal | bG :Literal | xG :Literal | SG :Literal | CG :Literal | wG :Literal | TG :Literal | EG :Literal | DG :Literal | OG :Literal | kG :BinaryExpression | AG :BinaryExpression | jG :Literal | MG :Literal | NG :Literal | PG :Literal | FG :BinaryExpression | IG :Literal | LG :Literal | RG :Literal | zG :Literal | BG :Literal | VG :ArrowFunctionExpression | HG :ArrowFunctionExpression
+1202571	7	ExpressionStatement	new An;
+1202578	7868	var	UG :new An | WG :new N | GG :new N | KG :new N | qG :new N | JG :new N | YG :new N | XG :new N | ZG :new N | QG :new N | $G :new N | eK :new N | tK :new N | nK :new N | rK :new N | iK :new N | aK :new N | oK :new N | sK :new N | cK :new N | lK :new N | uK :new N | dK :new on | fK :new sn | pK :new sn | mK :new sn | hK :new sn | gK :new sn | _K :new sn | vK :new sn | yK :new sn | bK :new sn | xK :new sn | SK :new sn | CK :new sn | wK :ArrowFunctionExpression | TK :ArrowFunctionExpression | EK :ClassExpression | DK :Literal | OK :Literal | kK :Literal | AK :Literal | jK :Literal | MK :ArrayExpression | NK :Literal | PK :Literal | FK :Literal | IK :Literal | LK :Literal | RK :Literal | zK :Literal
+1210446	106	function(e,t,n)	BK
+1210552	266	var	VK :ArrowFunctionExpression | HK :ArrayExpression | UK :ArrowFunctionExpression | WK :Literal | GK :Literal | KK :ObjectExpression | qK :Literal | JK :Literal | YK :Literal | XK :Literal | ZK :Literal | QK :Literal | $K :ArrayExpression | eq :Literal | tq :ObjectExpression | nq :ObjectExpression
+1210818	94	function(e,t,n,r)	rq
+1210912	213	function(e,t,n,r,i,a,o,s,c)	iq
+1211125	232	function(e,t,n,r,i)	aq
+1211357	550	function(e,t,n,r,i,a)	oq
+1211907	2008	var	sq :ArrayExpression | cq :ArrayExpression | lq :new N | uq :ArrayExpression | dq :Literal | fq :Literal | pq :CallExpression | mq :ArrayExpression | hq :new N | gq :new N | _q :new N | vq :new N | yq :new N | bq :new N | xq :new N | Sq :new N | Cq :new sn | wq :new sn | Tq :new sn | Eq :new sn | Dq :new N | Oq :new on | kq :new N | Aq :new sn | jq :new sn | Mq :new N | Nq :new N | Pq :new N | Fq :new N | Iq :new N | Lq :new N | Rq :new N | zq :new N | Bq :new N | Vq :new N | Hq :new N | Uq :new N | Wq :new N | Gq :Literal | Kq :Literal | qq :Literal | Jq :Literal | Yq :Literal | Xq :Literal | Zq :BinaryExpression | Qq :BinaryExpression | $q :Literal | eJ :new Set | tJ :ClassExpression | nJ :Literal | rJ :Literal | iJ :Literal | aJ :Literal | oJ :Literal | sJ :new Set | cJ :Literal | lJ :BinaryExpression | uJ :CallExpression | dJ :ObjectExpression
+1213915	215	function(e,t,n,r,i)	fJ
+1214130	23526	var	pJ :ArrowFunctionExpression | mJ :ClassExpression | hJ :ClassExpression | gJ :ObjectExpression | _J :ArrayExpression | vJ :Literal
+1237656	374	function({sedimentEncoding:e,...t})	yJ
+1238030	404	function(e,t,n,r,i,a)	bJ
+1238434	196	var	xJ :Literal | SJ :Literal | CJ :Literal | wJ :Literal | TJ :Literal | EJ :Literal | DJ :Literal | OJ :Literal | kJ :Literal | AJ :Literal | jJ :Literal | MJ :Literal | NJ :Literal | PJ :Literal | FJ :Literal | IJ :Literal | LJ :Literal | RJ :ArrowFunctionExpression | zJ :ArrowFunctionExpression
+1238630	80	IfStatement	if(LR.N!==IR.N)throw Error(`schiuma e composite devono condividere la griglia`);
+1238710	51	var	BJ :Literal | VJ :Literal | HJ :UnaryExpression | UJ :Literal | WJ :Literal | GJ :Literal | KJ :Literal
+1238761	27668	function(e,t,n,r,i,a,o)	qJ
+1266429	154	var	JJ :MemberExpression | YJ :MemberExpression | XJ :BinaryExpression | ZJ :BinaryExpression | QJ :MemberExpression | $J :MemberExpression | eY :MemberExpression | tY :BinaryExpression | nY :Literal | rY :Literal | iY :Literal | aY :Literal | oY :Literal | sY :ArrowFunctionExpression
+1266583	11495	function(e,t,n,r=null)	cY
+1278078	138	var	lY :Literal | uY :Literal | dY :Literal | fY :Literal | pY :ArrowFunctionExpression
+1278216	10494	function(e,t,n,r,i=null)	mY
+1288710	70	var	hY :Literal | gY :Literal | _Y :Literal | vY :Literal | yY :Literal | bY :Literal | xY :Literal | SY :Literal | CY :Literal
+1288780	6911	function(e,t)	wY
+1295691	355	var	TY :Literal | EY :ArrowFunctionExpression | DY :Literal | OY :ArrowFunctionExpression | kY :ArrowFunctionExpression | AY :CallExpression | jY :ArrowFunctionExpression | MY :ArrowFunctionExpression | NY :ArrowFunctionExpression
+1296046	24356	function(e,t,n,r,i,a=null)	PY
+1320402	15	var	FY :new Map
+1320417	337	function(e)	IY
+1320754	142	function(e,t,n,r)	LY
+1320896	68	var	RY :ArrowFunctionExpression | zY :Literal | BY :ArrowFunctionExpression
+1320964	295	function(e,t,n,r,i=0)	VY
+1321259	4919	function(e,t,{nmax:n=512,name:r=`bloomFFT`,margin:i=0}={})	HY
+1326178	69	var	UY :BinaryExpression | WY :Literal | GY :ArrowFunctionExpression
+1326247	1572	function()	KY
+1327819	95	var	qY :ObjectExpression | JY :ObjectExpression | YY :Literal
+1327914	1189	function()	XY
+1329103	3682	function({U:e,lighting:t,depth:n,projInv:r,camWorld:i,clouds:a})	ZY
+1332785	168	function(e,t,n,r,i)	QY
+1332953	10	var	$Y :Literal
+1332963	90	function(e)	eX
+1333053	1577	function(e,t,n)	tX
+1334630	34	var	nX :MemberExpression
+1334664	141	ExpressionStatement	jF.prototype.getOutputType=function(e=0){let t=this.renderer.getRenderTarget()?.
+1334805	39080	function(e,t,n,r,{shadow:i,lighting:a,grassField:o,luts:c=null}={})	rX
+1373885	133	var	iX :Literal | aX :Literal | oX :Literal | sX :Literal | cX :Literal | lX :Literal | uX :Literal | dX :Literal | fX :BinaryExpression | pX :BinaryExpression | mX :CallExpression
+1374018	22845	function(e,t,n,r,i,a,o,s,c)	hX
+1396863	89	var	gX :Literal | _X :Literal | vX :Literal | yX :Literal | bX :Literal | xX :ArrowFunctionExpression | SX :BinaryExpression | CX :Literal
+1396952	4732	function(e,t,n,r=null)	wX
+1401684	753	function(e,t,n,r,i=0)	TX
+1402437	377	function(e)	EX
+1402814	164	var	DX :ArrowFunctionExpression | OX :Literal | kX :Literal | AX :Literal | jX :Literal | MX :Literal | NX :ObjectExpression | PX :BinaryExpression | FX :Literal
+1402978	8862	function(e,t,n,r=null,i=null)	IX
+1411840	92	var	LX :Literal | RX :Literal | zX :Literal | BX :Literal | VX :Literal | HX :Literal | UX :Literal | WX :Literal | GX :Literal | KX :Literal | qX :BinaryExpression
+1411932	151	function(e)	JX
+1412083	79	var	YX :ArrowFunctionExpression
+1412162	3071	function({ocean2d:e,windAt:t})	XX
+1415233	38	var	ZX :Literal | QX :Literal | $X :Literal | eZ :Literal | tZ :Literal
+1415271	2869	function(e,t,n,r,i,a)	nZ
+1418140	756	function(e)	rZ
+1418896	476	var	iZ :ObjectExpression | aZ :ArrowFunctionExpression | oZ :ArrowFunctionExpression
+1419372	1962	function(e)	sZ
+1421334	45	var	cZ :ArrowFunctionExpression
+1421379	7383	function(e,t,n={})	lZ
+1428762	67	function()	uZ
+1428829	296	function(e,{refine:t=!1}={})	dZ
+1429125	431	function(e,t)	fZ
+1429556	1600	function(e)	pZ
+1431156	177	function(e,t)	mZ
+1431333	483	var	hZ :Literal | gZ :ArrayExpression
+1431816	805	function()	_Z
+1432621	7568	function(e,t,n,r,i)	vZ
+1440189	53	var	yZ :Literal | bZ :Literal | xZ :Literal | SZ :Literal | CZ :Literal | wZ :Literal | TZ :Literal
+1440242	475	function()	EZ
+1440717	742	function(e,t)	DZ
+1441459	6277	function(e,t,n,r,i,a,o)	OZ
+1447736	24	var	kZ :TemplateLiteral
+1447760	181	function(e,t)	AZ
+1447941	4886	function(e=null)	jZ
+1452827	3299	function(e,t,n)	MZ
+1456126	51	var	NZ :new N | PZ :ObjectExpression | FZ :new WeakMap
+1456177	108	function(e,t,n)	IZ
+1456285	208	function()	LZ
+1456493	1427	function(e,t,n=()=>{},r=[],{wait:i=null,timeout:a=0}={})	RZ
+1457920	16	var	zZ :Literal | BZ :Literal
+1457936	1296	function(e)	VZ
+1459232	513	function(e)	HZ
+1459745	368	function(e)	UZ
+1460113	2069	function(e,t)	WZ
+1462182	641	function(e,t)	GZ
+1462823	1744	function(e,t,n,r,i,a)	KZ
+1464567	358	function(e,t,n,r)	qZ
+1464925	283	function()	JZ
+1465208	684	function()	YZ
+1465892	839	function(e)	XZ
+1466731	5066	function(e,t,n,r,i)	ZZ
+1471797	575	function(e,t)	QZ
+1472372	10	var	$Z :Literal
+1472382	1357	function()	eQ
+1473739	3262	function(e,t,n,r,i)	tQ
+1477001	9	var	nQ :Literal
+1477010	1354	function()	rQ
+1478364	5175	function(e,t,n,r)	iQ
+1483539	102	function()	aQ
+1483641	6069	function({R:e,sim:t,ocean2d:n,pipeline:r,objects:i})	oQ
+1489710	17	var	sQ :TemplateLiteral
+1489727	156	function(e)	cQ
+1489883	159	function(e)	lQ
+1490042	388	function(e,t,n,r,i)	uQ
+1490430	12	var	dQ :Literal
+1490442	642	function()	fQ
+1491084	12	var	pQ :Literal
+1491096	117	function()	mQ
+1491213	251	function(e,t,n=6)	hQ
+1491464	198	function(e,t,n=0,r=0,i=null)	gQ
+1491662	163	function(e,t,n,r,i=0,a=0,o=null)	_Q
+1491825	12	var	vQ :Literal
+1491837	290	function()	yQ
+1492127	12	var	bQ :Literal
+1492139	851	function()	xQ
+1492990	226	function(e,t,n,r=0,i=0,a=1)	SQ
+1493216	4922	var	CQ :ArrowFunctionExpression | wQ :ArrowFunctionExpression | TQ :ArrowFunctionExpression | EQ :ArrowFunctionExpression | DQ :ArrowFunctionExpression | OQ :ArrowFunctionExpression | kQ :ArrowFunctionExpression | AQ :ArrowFunctionExpression | jQ :ObjectExpression | MQ :ObjectExpression | NQ :Literal | PQ :TemplateLiteral | FQ :ArrowFunctionExpression | IQ :ArrowFunctionExpression
+1498138	96	function(e,t,n=0)	LQ
+1498234	646	function(e,t,n,r,i,a,o)	RQ
+1498880	150	function(e,t)	zQ
+1499030	466	function(e,t,n)	BQ
+1499496	687	function(e,t,n,r)	VQ
+1500183	622	function(e,t,n,r,i,a=1,o=!0)	HQ
+1500805	429	function(e,t,n,r,i,a={})	UQ
+1501234	470	function(e,t,n={})	WQ
+1501704	283	function(e,t,n=t)	GQ
+1501987	111	function(e,t)	KQ
+1502098	12	var	qQ :Literal
+1502110	1912	function()	JQ
+1504022	12	var	YQ :Literal
+1504034	579	function()	XQ
+1504613	12	var	ZQ :Literal
+1504625	330	function()	QQ
+1504955	335	function(e,t,n,r,i=.14,a=0,o=0,s=null)	$Q
+1505290	12	var	e$ :Literal
+1505302	370	function()	t$
+1505672	868	function(e,t,n,r)	n$
+1506540	12	var	r$ :Literal
+1506552	457	function()	i$
+1507009	12	var	a$ :Literal
+1507021	627	function()	o$
+1507648	52	var	s$ :Literal | c$ :ArrowFunctionExpression
+1507700	964	function(e,t,n,r,i,a,o)	l$
+1508664	41	var	u$ :Identifier | d$ :ArrayExpression | f$ :ArrayExpression
+1508705	516	function(e,t,n)	p$
+1509221	150	function(e,t)	m$
+1509371	159	function(e,t,n,r,i,a,o=.04,s=0)	h$
+1509530	215	function(e,t,n)	g$
+1509745	19	var	_$ :new WeakMap
+1509764	182	function(e,t,n)	v$
+1509946	177	function(e,t=!1)	y$
+1510123	117	var	b$ :ArrayExpression
+1510240	697	function(e,t)	x$
+1510937	97	var	S$ :ArrowFunctionExpression | C$ :ArrowFunctionExpression
+1511034	85	function(e,t)	w$
+1511119	830	function(e,t,n)	T$
+1511949	317	function(e,t,n,r)	E$
+1512266	270	function(e,t,n,r,{spillAmp:i=Math.max(1.5,n*.9)}={})	D$
+1512536	11	var	O$ :Literal
+1512547	2351	function(e,{paths:t,cuts:n,rim:r},i)	k$
+1514898	2656	function(e,{cuts:t},n)	A$
+1517554	535	function(e,{scribble:t=!0,passes:n=2}={})	j$
+1518089	963	function(e,t,n,r=1,i=u$)	M$
+1519052	326	function(e,t,n,r,i,a,o,s,c,l=1)	N$
+1519378	338	function(e,t,n,r,i,a,o,s,c,l,u=0)	P$
+1519716	222	var	F$ :ArrowFunctionExpression | I$ :ArrowFunctionExpression
+1519938	829	function(e,t,n,r,i,a,o,s)	L$
+1520767	240	function(e,t,n,r,i,a,o)	R$
+1521007	10	var	z$ :Literal
+1521017	1338	function(e,t,n,r=.7,i=0)	B$
+1522355	886	function(e,t,n=0)	V$
+1523241	841	function(e,t,n,r=0)	H$
+1524082	634	function(e,t,n,r=0)	U$
+1524716	1176	function(e,t,n,r,i,a=0)	W$
+1525892	1025	function(e,t,n,r=0)	G$
+1526917	1255	function(e,t,n,r=0)	K$
+1528172	2755	function(e,t,n=0,r=!1)	q$
+1530927	960	function(e,t,n,r=0)	J$
+1531887	807	function(e,t,n=0)	Y$
+1532694	444	function(e,t,n,r,i,a=.12,o=.012)	X$
+1533138	133	function(e,t,n)	Z$
+1533271	70	var	Q$ :TemplateLiteral | $$ :ArrowFunctionExpression
+1533341	822	function(e,t,n,r)	e1
+1534163	458	function(e,t)	t1
+1534621	207	var	n1 :ObjectExpression
+1534828	135	function(e,t)	r1
+1534963	998	function(e,{text:t,color:n,doodle:r},i,a,o=!1)	i1
+1535961	940	var	a1 :ObjectExpression | o1 :ArrowFunctionExpression
+1536901	445	function(e,t)	s1
+1537346	348	function(e,t,n)	c1
+1537694	241	function(e,t,n,r,i=1)	l1
+1537935	385	function(e,t,n,r=1,i=null)	u1
+1538320	1871	function(e,t,n)	d1
+1540191	153	function()	f1
+1540344	68	var	p1 :ArrowFunctionExpression | m1 :ArrowFunctionExpression
+1540412	95	function(e,t,n,r)	h1
+1540507	674	function(e)	g1
+1541181	556	function(e)	_1
+1541737	1662	function(e,{touch:t=!1,ms:n=9e3}={})	v1
+1543399	2374	function(e,t)	y1
+1545773	209	var	b1 :ArrowFunctionExpression
+1545982	369	function()	x1
+1546351	2879	var	S1 :TemplateLiteral | C1 :TemplateLiteral | w1 :TemplateLiteral | T1 :TemplateLiteral | E1 :ArrowFunctionExpression | D1 :ArrowFunctionExpression | O1 :ArrowFunctionExpression | k1 :ArrowFunctionExpression
+1549230	3130	function(e,t,n=260)	A1
+1552360	792	var	j1 :ArrayExpression | M1 :ArrayExpression | N1 :ArrowFunctionExpression | P1 :ArrayExpression | F1 :ObjectExpression | I1 :ArrowFunctionExpression | L1 :ArrayExpression | R1 :Literal | z1 :Literal | B1 :Literal | V1 :Literal | H1 :ObjectExpression | U1 :ArrowFunctionExpression | W1 :ArrowFunctionExpression
+1553152	16455	function(e,{panel:t=null,reduced:n=!1}={})	G1
+1569607	593	var	K1 :ArrayExpression | q1 :ArrowFunctionExpression
+1570200	182	function(e,t,n,r={},i=t)	J1
+1570382	248	var	Y1 :TemplateLiteral | X1 :ObjectExpression | Z1 :ArrowFunctionExpression | Q1 :new MessageChannel | $1 :ArrowFunctionExpression
+1570630	5131	function()	e0
+1575761	195	var	t0 :ObjectExpression | n0 :ArrayExpression
+1575956	219	function(e)	r0
+1576175	613	function({onError:e=()=>{},onLost:t=()=>{}}={})	i0
+1576788	144	function(e)	a0
+1576932	207	var	o0 :ArrayExpression | s0 :Literal | c0 :Literal | l0 :Literal | u0 :Literal
+1577139	111	function(e,t,n,r,i,a,o,s)	d0
+1577250	970	function(e,t,n,r)	f0
+1578220	549	function(e,t,n,r,i,a,o,s,c,l)	p0
+1578769	273	function(e,t,n,r)	m0
+1579042	363	function(e,t,n,r,i)	h0
+1579405	1044	function(e=4242)	g0
+1580449	1275	var	_0 :TemplateLiteral | v0 :FunctionExpression | y0 :ObjectExpression | b0 :FunctionExpression | x0 :CallExpression | S0 :LogicalExpression
+1581724	42	ExpressionStatement	document.getElementById(`hud`).hidden=!S0;
+1581766	146	var	C0 :UnaryExpression | w0 :TemplateLiteral | T0 :CallExpression
+1581912	140	function(e,t=!1)	E0
+1582052	299	function(e,t)	D0
+1582351	50	function()	O0
+1582401	12	var	k0 :CallExpression
+1582413	337	function()	A0
+1582750	12	var	j0 :Literal
+1582762	518	function(e)	M0
+1583280	169	function(e=new N)	N0
+1583449	18190	function()	P0
+1601639	66	ExpressionStatement	x1(),P0().catch(e=>{console.error(e),E0(String(e?.stack||e),!0)});
+1601705	39	ExportNamedDeclaration	export{e as i,nU as n,qH as r,RZ as t};

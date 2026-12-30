@@ -1,0 +1,149 @@
+{
+ "url": "https://ah-nah-trah.emmelleppi.me/",
+ "at": "2026-12-30T22:49:11.967Z",
+ "results": [
+  {
+   "stage": "collect",
+   "ok": true,
+   "status": "done",
+   "pages": 1,
+   "files": 2,
+   "blocked": 0,
+   "pending": 0,
+   "note": ""
+  },
+  {
+   "stage": "assets",
+   "ok": true,
+   "status": "done",
+   "candidates": 13,
+   "saved": 13,
+   "notFound": 0,
+   "tooBig": 0
+  },
+  {
+   "stage": "sourcemaps",
+   "ok": true,
+   "skipped": true,
+   "note": "no public source maps"
+  },
+  {
+   "stage": "detect",
+   "ok": true,
+   "signals": [
+    {
+     "kind": "library",
+     "name": "three.js",
+     "why": "REVISION / __THREE__"
+    }
+   ],
+   "bundler": "vite/rollup (ESM)",
+   "shape": "single hoisted bundle",
+   "jsFiles": 8,
+   "firstPartyJs": 8,
+   "webgl": true,
+   "webgpu": false,
+   "wasm": true,
+   "generator": ""
+  },
+  {
+   "stage": "split",
+   "ok": true,
+   "status": "done",
+   "modules": 95,
+   "shaders": 32,
+   "runtimeShaders": 4,
+   "wgslStatic": 25,
+   "classes": 477,
+   "note": ""
+  },
+  {
+   "stage": "tokens",
+   "ok": true,
+   "tokens": 20,
+   "siteVars": 0,
+   "breakpoints": [
+    "desktop",
+    "mobile"
+   ]
+  },
+  {
+   "stage": "webgpu",
+   "ok": true,
+   "status": "partial",
+   "mode": "static-only",
+   "wgsl": 25,
+   "note": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only"
+  },
+  {
+   "stage": "wasm",
+   "ok": true,
+   "status": "done",
+   "binaries": 1,
+   "wat": 1,
+   "runtimeInstances": 0,
+   "hints": "C/C++ (Emscripten)",
+   "note": ""
+  },
+  {
+   "stage": "workers",
+   "ok": true,
+   "skipped": true,
+   "note": "no workers, service workers or worklets"
+  },
+  {
+   "stage": "audio",
+   "ok": true,
+   "skipped": true,
+   "note": "no Web Audio contexts created"
+  },
+  {
+   "stage": "canvas",
+   "ok": true,
+   "ops": 10677,
+   "offscreen": 0
+  },
+  {
+   "stage": "dom",
+   "ok": true,
+   "customElements": 0,
+   "shadowRoots": 0,
+   "iframes": 1
+  },
+  {
+   "stage": "site",
+   "ok": true,
+   "status": "done",
+   "note": "dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "build": "npm run build",
+   "output": "dist"
+  },
+  {
+   "stage": "report",
+   "ok": true,
+   "status": "done",
+   "counts": {
+    "pages": 1,
+    "shippedFiles": 15,
+    "shippedBytes": 2415906,
+    "modules": 95,
+    "appModules": 94,
+    "vendorModules": 1,
+    "classes": 477,
+    "glslStatic": 7,
+    "wgslStatic": 25,
+    "runtimeGlsl": 4,
+    "runtimeWgsl": 0,
+    "tokens": 20,
+    "originalFromMaps": 0
+   }
+  },
+  {
+   "stage": "publish",
+   "ok": true,
+   "status": "done",
+   "repo": "https://github.com/shifatmasud/ah-nah-trah-emmelleppi-me-dea",
+   "visibility": "private"
+  }
+ ]
+}

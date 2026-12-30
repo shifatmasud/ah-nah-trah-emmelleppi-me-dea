@@ -1,0 +1,2 @@
+// bytes 5593-5735 of https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js
+(e,t,n){return o(e,t,n,{attack:.03,decay:.12,rate:350,grain:.0012,amp:1,bands:[[`bandpass`,3e3*(.85+.3*n()),3,1],[`bandpass`,1500,2,.4]]}),.2}

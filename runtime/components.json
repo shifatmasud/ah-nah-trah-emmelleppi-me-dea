@@ -1,0 +1,11 @@
+{
+ "customElements": [],
+ "shadowRootsMax": 0,
+ "iframes": [
+  {
+   "page": "home",
+   "src": "",
+   "title": "Powered by Netlify"
+  }
+ ]
+}

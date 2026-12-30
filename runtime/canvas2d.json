@@ -1,0 +1,15 @@
+{
+ "opsPerPageMax": {
+  "putImageData": 5,
+  "drawImage": 8,
+  "stroke": 8631,
+  "fill": 1648,
+  "fillRect": 325,
+  "createPattern": 23,
+  "clip": 7,
+  "createRadialGradient": 22,
+  "createLinearGradient": 7,
+  "strokeRect": 1
+ },
+ "offscreenTransfers": 0
+}

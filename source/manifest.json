@@ -1,0 +1,184 @@
+{
+ "origin": "https://ah-nah-trah.emmelleppi.me",
+ "url": "https://ah-nah-trah.emmelleppi.me/",
+ "collectedAt": "2026-12-30T22:48:14.668Z",
+ "pages": {
+  "https://ah-nah-trah.emmelleppi.me/": {
+   "tag": "home",
+   "path": "source/pages/home.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "age": "0",
+    "cache-control": "public,max-age=0,must-revalidate",
+    "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+    "content-encoding": "br",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Wed, 30 Dec 2026 22:48:15 GMT",
+    "etag": "W/\"41c5e5eaa9b7ab55d53a7e2475322491-ssl\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Netlify",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-nf-request-id": "01MB4J7J6WWJDAKETG5ECG4YGA"
+   }
+  }
+ },
+ "files": {
+  "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/.netlify/scripts/hud__q1lm5fb4",
+   "type": "script",
+   "ct": "application/javascript; charset=utf-8",
+   "bytes": 36372,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "type": "script",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 1601806,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ah-nah-trah.emmelleppi.me/favicon-32.png": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon-32.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 3235,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/favicon.ico": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon.ico",
+   "type": "asset",
+   "ct": "image/vnd.microsoft.icon",
+   "bytes": 10962,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/icon-192.png": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/icon-192.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 19019,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/apple-touch-icon.png": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/apple-touch-icon.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 17191,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 57529,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-VXdx5NbI.wasm": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-VXdx5NbI.wasm",
+   "type": "asset",
+   "ct": "application/wasm",
+   "bytes": 527333,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/og.jpg": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/og.jpg",
+   "type": "asset",
+   "ct": "image/jpeg",
+   "bytes": 102133,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 4659,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/lut/luts.json": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/luts.json",
+   "type": "asset",
+   "ct": "application/json",
+   "bytes": 790,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 6447,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 6276,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 12201,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 9953,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  }
+ },
+ "skipped": [],
+ "thirdParty": [],
+ "blocked": [],
+ "pending": [],
+ "linksSeen": 0,
+ "pendingNext": []
+}

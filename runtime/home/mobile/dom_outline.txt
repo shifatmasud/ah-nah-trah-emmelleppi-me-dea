@@ -1,0 +1,54 @@
+body (11)
+  noscript
+  div#hud (1)
+    div#hud-text
+  div#sound (2)
+    button (1)
+    input
+  div#loader.plain.failed (1)
+    div.panel.boarded (6)
+      h1 (2)
+        span.sr
+        canvas
+      form (2)
+        fieldset.tiers (4)
+          legend (2)
+            span.sr
+            canvas
+          label (2)
+            input
+            span (2)
+              span.sr
+              canvas
+          label (2)
+            input
+            span (2)
+              span.sr
+              canvas
+          label (2)
+            input
+            span (2)
+              span.sr
+              canvas
+        button (2)
+          span.sr
+          canvas
+      p.status (2)
+        span.sr
+        canvas
+      p#loader-live.sr
+      p.credits (3)
+        span.credits-text (2)
+          span.sr
+          canvas
+        a (1)
+        a (1)
+      p.duck-credit (2)
+        a
+        a
+  button#info
+  div#info-box
+  div#error
+  div#gpu-error
+  iframe#nl-badge-frame
+  canvas

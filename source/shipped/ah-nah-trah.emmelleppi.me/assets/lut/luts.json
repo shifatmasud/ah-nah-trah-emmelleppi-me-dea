@@ -1,0 +1,57 @@
+[
+	{
+		"name": "BlueHour",
+		"title": "BlueHour",
+		"size": 33
+	},
+	{
+		"name": "ColdChrome",
+		"title": "ColdChrome",
+		"size": 33
+	},
+	{
+		"name": "CrispAutumn",
+		"title": "CrispAutumn",
+		"size": 33
+	},
+	{
+		"name": "DarkAndSomber",
+		"title": "DarkAndSomber",
+		"size": 33
+	},
+	{
+		"name": "HardBoost",
+		"title": "Landscape",
+		"size": 33
+	},
+	{
+		"name": "LongBeachMorning",
+		"title": "Long Beach Morning",
+		"size": 33
+	},
+	{
+		"name": "MagicHour",
+		"title": "MagicHour",
+		"size": 33
+	},
+	{
+		"name": "NaturalBoost",
+		"title": "NaturalBoost",
+		"size": 33
+	},
+	{
+		"name": "OrangeAndBlue",
+		"title": "OrangeAndBlue",
+		"size": 33
+	},
+	{
+		"name": "SoftBlackAndWhite",
+		"title": "SoftBlackAndWhite",
+		"size": 33
+	},
+	{
+		"name": "Waves",
+		"title": "Waves",
+		"size": 33
+	}
+]

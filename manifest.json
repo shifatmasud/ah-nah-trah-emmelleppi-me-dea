@@ -1,0 +1,1201 @@
+{
+ "schema": "dea.manifest/v1",
+ "dea": {
+  "version": "0.1.0",
+  "commit": "7d7b015"
+ },
+ "site": {
+  "url": "https://ah-nah-trah.emmelleppi.me/",
+  "slug": "ah-nah-trah-emmelleppi-me",
+  "title": "ah nah trah · a duck's adventure to see the sea · Three.js WebGPU",
+  "pages": [
+   "https://ah-nah-trah.emmelleppi.me/"
+  ]
+ },
+ "decodedAt": "2026-12-30T22:49:11.974Z",
+ "source": "live",
+ "status": "done",
+ "stack": {
+  "frameworks": [
+   "three.js"
+  ],
+  "bundler": "vite/rollup (ESM)",
+  "shape": "single hoisted bundle",
+  "webgl": true,
+  "webgpu": false,
+  "wasm": true
+ },
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done"
+  },
+  {
+   "stage": "assets",
+   "status": "done"
+  },
+  {
+   "stage": "sourcemaps",
+   "status": "skipped",
+   "reason": "no public source maps"
+  },
+  {
+   "stage": "detect",
+   "status": "done"
+  },
+  {
+   "stage": "split",
+   "status": "done"
+  },
+  {
+   "stage": "tokens",
+   "status": "done"
+  },
+  {
+   "stage": "webgpu",
+   "status": "partial",
+   "reason": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only"
+  },
+  {
+   "stage": "wasm",
+   "status": "done"
+  },
+  {
+   "stage": "workers",
+   "status": "skipped",
+   "reason": "no workers, service workers or worklets"
+  },
+  {
+   "stage": "audio",
+   "status": "skipped",
+   "reason": "no Web Audio contexts created"
+  },
+  {
+   "stage": "canvas",
+   "status": "done"
+  },
+  {
+   "stage": "dom",
+   "status": "done"
+  },
+  {
+   "stage": "site",
+   "status": "done",
+   "reason": "dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+  },
+  {
+   "stage": "report",
+   "status": "done"
+  },
+  {
+   "stage": "publish",
+   "status": "done"
+  }
+ ],
+ "counts": {
+  "pages": 1,
+  "shippedFiles": 15,
+  "shippedBytes": 2415906,
+  "modules": 95,
+  "appModules": 94,
+  "vendorModules": 1,
+  "classes": 477,
+  "glslStatic": 7,
+  "wgslStatic": 25,
+  "runtimeGlsl": 4,
+  "runtimeWgsl": 0,
+  "tokens": 20,
+  "originalFromMaps": 0
+ },
+ "entry": {
+  "1_manifest": "manifest.json",
+  "2_report": "report.json",
+  "3_module_map": "modules/index.json",
+  "4_graph": "modules/graph.json",
+  "5_tokens": "tokens/tokens.json",
+  "6_shaders": "shaders/INDEX.tsv",
+  "7_raw": "source/manifest.json"
+ },
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 20,
+   "purpose": "Ignores dist/ and node_modules/."
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 2635,
+   "purpose": "How to read this repo."
+  },
+  {
+   "path": "dea.run.json",
+   "bytes": 2734,
+   "purpose": "Raw stage results of the last run."
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 2302,
+   "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
+  },
+  {
+   "path": "modules/_analysis/toplevel.tsv",
+   "bytes": 84646,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/_pretty/basis_transcoder-o4Hde_L7.pretty.js",
+   "bytes": 82561,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/bench-D6Yba8-K.pretty.js",
+   "bytes": 18470,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/bloomKernel.worker-Cb1BET8z.pretty.js",
+   "bytes": 8309,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/boot.worker-D4X7Dhb9.pretty.js",
+   "bytes": 11623,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/duckSfx.worker-BFila2q6.pretty.js",
+   "bytes": 11127,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/hud.pretty.js",
+   "bytes": 36205,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part1.js",
+   "bytes": 262122,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part10.js",
+   "bytes": 43227,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part2.js",
+   "bytes": 262142,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part3.js",
+   "bytes": 262122,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part4.js",
+   "bytes": 262044,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part5.js",
+   "bytes": 262094,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part6.js",
+   "bytes": 262121,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part7.js",
+   "bytes": 262102,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part8.js",
+   "bytes": 262130,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/index-BcxRKVxj.pretty.part9.js",
+   "bytes": 262062,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/report-DLd-97k6.pretty.js",
+   "bytes": 13107,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/app/001_three_core_part1.js",
+   "bytes": 13182,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/002_Ac.js",
+   "bytes": 25162,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/003_bl.js",
+   "bytes": 31108,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/004_z.js",
+   "bytes": 25297,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/005_nm.js",
+   "bytes": 194,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/006_rm.js",
+   "bytes": 3288,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/007_lm.js",
+   "bytes": 67733,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/008_Rv.js",
+   "bytes": 22933,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/009_Vy.js",
+   "bytes": 25006,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/010_hb.js",
+   "bytes": 49546,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/011_hS.js",
+   "bytes": 3558,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/012_ES.js",
+   "bytes": 31556,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/013_mC.js",
+   "bytes": 21479,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/014_AC.js",
+   "bytes": 24546,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/015_nw.js",
+   "bytes": 26824,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/016_LT.js",
+   "bytes": 37192,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/017_gD.js",
+   "bytes": 145599,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/018_gD_part18.js",
+   "bytes": 46809,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/019_NM.js",
+   "bytes": 59717,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/020_QM.js",
+   "bytes": 97366,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/021_RN.js",
+   "bytes": 60912,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/022_CP.js",
+   "bytes": 15183,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/023_fF.js",
+   "bytes": 21216,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/024_pF.js",
+   "bytes": 160998,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/025_LI.js",
+   "bytes": 28141,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/026_VR.js",
+   "bytes": 34803,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/027_Kz.js",
+   "bytes": 52370,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/028_Kz_part28.js",
+   "bytes": 14776,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/029__B.js",
+   "bytes": 30118,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/030_iV.js",
+   "bytes": 34400,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/031_hV.js",
+   "bytes": 21327,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/032_dH.js",
+   "bytes": 164,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/033_fH.js",
+   "bytes": 23406,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/034_JH.js",
+   "bytes": 15135,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/035_SU.js",
+   "bytes": 27728,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/036_CU.js",
+   "bytes": 379,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/037_kU.js",
+   "bytes": 27144,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/038_kW.js",
+   "bytes": 3976,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/039_NW.js",
+   "bytes": 34448,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/040_sG.js",
+   "bytes": 62247,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/041_yJ.js",
+   "bytes": 1662,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/042_qJ.js",
+   "bytes": 44550,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/043_cY.js",
+   "bytes": 21016,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/044_mY.js",
+   "bytes": 16410,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/045_wY.js",
+   "bytes": 11504,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/046_PY.js",
+   "bytes": 37888,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/047_IY.js",
+   "bytes": 1314,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/048_HY.js",
+   "bytes": 22561,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/049_rX.js",
+   "bytes": 60084,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/050_hX.js",
+   "bytes": 35671,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/051_wX.js",
+   "bytes": 9675,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/052_IX.js",
+   "bytes": 26610,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/053_sZ.js",
+   "bytes": 3379,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/054_lZ.js",
+   "bytes": 17838,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/055_vZ.js",
+   "bytes": 14017,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/056_OZ.js",
+   "bytes": 10766,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/057_jZ.js",
+   "bytes": 26092,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/058_qZ.js",
+   "bytes": 3212,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/059_ZZ.js",
+   "bytes": 18267,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/060_iQ.js",
+   "bytes": 8017,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/061_oQ.js",
+   "bytes": 27418,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/062_HQ.js",
+   "bytes": 27198,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/063_jS.js",
+   "bytes": 28627,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/064_t1.js",
+   "bytes": 27738,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/065_G1.js",
+   "bytes": 27161,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/066_J1.js",
+   "bytes": 663,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/067_e0.js",
+   "bytes": 20167,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/068_P0.js",
+   "bytes": 26087,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/basis_transcoder-o4Hde_L7/_analysis/toplevel.tsv",
+   "bytes": 134,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/basis_transcoder-o4Hde_L7/app/000_prelude.js",
+   "bytes": 82483,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/basis_transcoder-o4Hde_L7/app/001_prelude_part1.js",
+   "bytes": 262,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/bench-D6Yba8-K/_analysis/toplevel.tsv",
+   "bytes": 694,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/bench-D6Yba8-K/app/000_prelude.js",
+   "bytes": 6157,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/bench-D6Yba8-K/app/001_S.js",
+   "bytes": 11815,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/bench-D6Yba8-K/app/002_C.js",
+   "bytes": 741,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/bloomKernel.worker-Cb1BET8z/_analysis/toplevel.tsv",
+   "bytes": 445,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/bloomKernel.worker-Cb1BET8z/app/000_prelude.js",
+   "bytes": 7872,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/boot.worker-D4X7Dhb9/_analysis/toplevel.tsv",
+   "bytes": 510,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/boot.worker-D4X7Dhb9/app/000_prelude.js",
+   "bytes": 1752,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/boot.worker-D4X7Dhb9/app/001_a.js",
+   "bytes": 9354,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/class_inventory.md",
+   "bytes": 147676,
+   "purpose": "Every class with fields and methods."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/_analysis/toplevel.tsv",
+   "bytes": 769,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/000_msand.js",
+   "bytes": 387,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/001_mwetsand.js",
+   "bytes": 395,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/002_mgrass.js",
+   "bytes": 300,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/003_mrock.js",
+   "bytes": 405,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/004_mwade.js",
+   "bytes": 407,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/005_mpaddle.js",
+   "bytes": 252,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/006_msplashSmall.js",
+   "bytes": 423,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/007_msplash.js",
+   "bytes": 427,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/008_mland.js",
+   "bytes": 350,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/009_mflap.js",
+   "bytes": 378,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/duckSfx.worker-BFila2q6/app/010_mdrips.js",
+   "bytes": 232,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/graph.json",
+   "bytes": 49106,
+   "purpose": "Module graph: entry points, imports, exports, shader owners."
+  },
+  {
+   "path": "modules/hud/_analysis/toplevel.tsv",
+   "bytes": 3256,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/hud/app/000_prelude.js",
+   "bytes": 10495,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/hud/app/001_CHEVRON_SVG.js",
+   "bytes": 4142,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/hud/app/002_publicDoc.js",
+   "bytes": 7021,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/hud/app/003_ownerPrivateDoc.js",
+   "bytes": 11949,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/hud/app/004_clipFor.js",
+   "bytes": 2309,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/index.json",
+   "bytes": 25895,
+   "purpose": "One line per module: purpose, size, files."
+  },
+  {
+   "path": "modules/INDEX.tsv",
+   "bytes": 9071,
+   "purpose": "Module index (TSV)."
+  },
+  {
+   "path": "modules/report-DLd-97k6/_analysis/toplevel.tsv",
+   "bytes": 295,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/report-DLd-97k6/app/000_prelude.js",
+   "bytes": 316,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/report-DLd-97k6/app/001_a.js",
+   "bytes": 12950,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/split.json",
+   "bytes": 169,
+   "purpose": "Split stats."
+  },
+  {
+   "path": "modules/vendor/000_lib_three__three_core.part1.js",
+   "bytes": 262130,
+   "purpose": "Third-party module (prettified)."
+  },
+  {
+   "path": "modules/vendor/000_lib_three__three_core.part2.js",
+   "bytes": 143429,
+   "purpose": "Third-party module (prettified)."
+  },
+  {
+   "path": "package.json",
+   "bytes": 433,
+   "purpose": "Static site project: npm run dev / build / preview."
+  },
+  {
+   "path": "README.md",
+   "bytes": 1143,
+   "purpose": "Privacy note and Deploy steps."
+  },
+  {
+   "path": "report.json",
+   "bytes": 3585,
+   "purpose": "Machine-readable report: stages, stack, runtime, counts."
+  },
+  {
+   "path": "report.md",
+   "bytes": 3671,
+   "purpose": "Human report."
+  },
+  {
+   "path": "runtime/canvas2d.json",
+   "bytes": 257,
+   "purpose": "Tech summary."
+  },
+  {
+   "path": "runtime/components.json",
+   "bytes": 139,
+   "purpose": "Tech summary."
+  },
+  {
+   "path": "runtime/detect.json",
+   "bytes": 276,
+   "purpose": "Framework / bundler detection."
+  },
+  {
+   "path": "runtime/home/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/home/desktop/compiled_shaders.json",
+   "bytes": 2834,
+   "purpose": "Raw runtime shader capture."
+  },
+  {
+   "path": "runtime/home/desktop/dom_outline.txt",
+   "bytes": 974,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/home/desktop/iframe_0.html",
+   "bytes": 11155,
+   "purpose": "Same-origin iframe document."
+  },
+  {
+   "path": "runtime/home/desktop/rendered.html",
+   "bytes": 187635,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/home/desktop/report.json",
+   "bytes": 6104,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/home/desktop/styles.json",
+   "bytes": 22511,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/home/desktop/tech.json",
+   "bytes": 997,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/home/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/home/mobile/compiled_shaders.json",
+   "bytes": 2834,
+   "purpose": "Raw runtime shader capture."
+  },
+  {
+   "path": "runtime/home/mobile/dom_outline.txt",
+   "bytes": 974,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/home/mobile/iframe_0.html",
+   "bytes": 11171,
+   "purpose": "Same-origin iframe document."
+  },
+  {
+   "path": "runtime/home/mobile/rendered.html",
+   "bytes": 195660,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/home/mobile/report.json",
+   "bytes": 5805,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/home/mobile/styles.json",
+   "bytes": 18336,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/home/mobile/tech.json",
+   "bytes": 978,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/webgpu.json",
+   "bytes": 994,
+   "purpose": "Tech summary."
+  },
+  {
+   "path": "scripts/build.mjs",
+   "bytes": 6764,
+   "purpose": "Builds dist/: the snapshot as a static site with local paths."
+  },
+  {
+   "path": "scripts/preview.mjs",
+   "bytes": 2101,
+   "purpose": "Serves dist/ locally."
+  },
+  {
+   "path": "serve-local.mjs",
+   "bytes": 3271,
+   "purpose": "Fallback local preview of the raw snapshot (127.0.0.1 only)."
+  },
+  {
+   "path": "shaders/INDEX.tsv",
+   "bytes": 3354,
+   "purpose": "Shader index with uniforms/bindings."
+  },
+  {
+   "path": "shaders/runtime/home/001.vert.glsl",
+   "bytes": 594,
+   "purpose": "Shader the browser compiled at runtime."
+  },
+  {
+   "path": "shaders/runtime/home/002.frag.glsl",
+   "bytes": 1559,
+   "purpose": "Shader the browser compiled at runtime."
+  },
+  {
+   "path": "shaders/runtime/home/003.vert.glsl",
+   "bytes": 144,
+   "purpose": "Shader the browser compiled at runtime."
+  },
+  {
+   "path": "shaders/runtime/home/004.frag.glsl",
+   "bytes": 403,
+   "purpose": "Shader the browser compiled at runtime."
+  },
+  {
+   "path": "shaders/static/glsl/_getGLSLFragmentCode.chunk.glsl",
+   "bytes": 287,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/_getGLSLVertexCode.chunk.glsl",
+   "bytes": 355,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/bN.chunk.glsl",
+   "bytes": 599,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/C1.frag.glsl",
+   "bytes": 1652,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/S1.vert.glsl",
+   "bytes": 687,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/T1.frag.glsl",
+   "bytes": 496,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/glsl/w1.vert.glsl",
+   "bytes": 237,
+   "purpose": "GLSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/_getWGSLComputeCode.compute.wgsl",
+   "bytes": 536,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/_getWGSLFragmentCode.frag.wgsl",
+   "bytes": 250,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/_getWGSLStructBinding.chunk.wgsl",
+   "bytes": 163,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/_getWGSLVertexCode.vert.wgsl",
+   "bytes": 339,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.biquadraticTexture.chunk.wgsl",
+   "bytes": 807,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.biquadraticTextureArray.chunk.wgsl",
+   "bytes": 860,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.clampWrapping_float.chunk.wgsl",
+   "bytes": 176,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.equals_bool.chunk.wgsl",
+   "bytes": 159,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.equals_bvec2.chunk.wgsl",
+   "bytes": 198,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.equals_bvec3.chunk.wgsl",
+   "bytes": 210,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.equals_bvec4.chunk.wgsl",
+   "bytes": 222,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.inverse_mat2.chunk.wgsl",
+   "bytes": 320,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.inverse_mat3.chunk.wgsl",
+   "bytes": 745,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.inverse_mat4.chunk.wgsl",
+   "bytes": 1650,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.mirrorWrapping_float.chunk.wgsl",
+   "bytes": 223,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.mod_float.chunk.wgsl",
+   "bytes": 170,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.mod_vec2.chunk.wgsl",
+   "bytes": 175,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.mod_vec3.chunk.wgsl",
+   "bytes": 175,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.mod_vec4.chunk.wgsl",
+   "bytes": 175,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.repeatWrapping_float.chunk.wgsl",
+   "bytes": 167,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/DF.tsl_xor.chunk.wgsl",
+   "bytes": 170,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/getUniforms_2.chunk.wgsl",
+   "bytes": 157,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/getUniforms_3.chunk.wgsl",
+   "bytes": 156,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/getUniforms.chunk.wgsl",
+   "bytes": 168,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "shaders/static/wgsl/HP.code.wgsl",
+   "bytes": 1919,
+   "purpose": "WGSL shader found in the code."
+  },
+  {
+   "path": "source/manifest.json",
+   "bytes": 5774,
+   "purpose": "URL -> file map of everything collected."
+  },
+  {
+   "path": "source/maps.json",
+   "bytes": 2,
+   "purpose": "Source maps found."
+  },
+  {
+   "path": "source/pages/home.html",
+   "bytes": 29244,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/.netlify/scripts/hud__q1lm5fb4",
+   "bytes": 36372,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/*.png",
+   "bytes": 0,
+   "purpose": "3 screenshots"
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "bytes": 57529,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-VXdx5NbI.wasm",
+   "bytes": 527333,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "bytes": 12201,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
+   "bytes": 4659,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "bytes": 6447,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "bytes": 6276,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "bytes": 1601806,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/luts.json",
+   "bytes": 790,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "bytes": 9953,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon.ico",
+   "bytes": 10962,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/og.jpg",
+   "bytes": 102133,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "tokens/tokens.css",
+   "bytes": 950,
+   "purpose": "Design tokens as CSS variables."
+  },
+  {
+   "path": "tokens/tokens.flat.json",
+   "bytes": 1653,
+   "purpose": "Design tokens, flat."
+  },
+  {
+   "path": "tokens/tokens.json",
+   "bytes": 2060,
+   "purpose": "Design tokens, dot notation, per breakpoint."
+  },
+  {
+   "path": "vercel.json",
+   "bytes": 314,
+   "purpose": "Vercel import settings (build npm run build, output dist)."
+  },
+  {
+   "path": "wasm/basis_transcoder-VXdx5NbI.wat",
+   "bytes": 4830064,
+   "purpose": "WebAssembly disassembly (WAT)."
+  },
+  {
+   "path": "wasm/wasm.json",
+   "bytes": 3764,
+   "purpose": "WebAssembly binaries: imports, exports, memory, glue, language hints."
+  }
+ ]
+}

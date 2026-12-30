@@ -1,0 +1,55 @@
+{
+ "pages": [
+  {
+   "page": "home",
+   "viewport": "desktop",
+   "requested": true,
+   "adapter": null,
+   "device": null,
+   "error": "no adapter",
+   "wgsl": 0,
+   "renderPipelines": 0,
+   "computePipelines": 0,
+   "bindGroups": 0,
+   "bindGroupLayouts": 0,
+   "buffers": 0,
+   "bufferBytes": 0,
+   "textures": [],
+   "samplers": 0,
+   "renderPasses": 0,
+   "computePasses": 0,
+   "draws": 0,
+   "dispatches": 0,
+   "submits": 0,
+   "canvasFormats": []
+  },
+  {
+   "page": "home",
+   "viewport": "mobile",
+   "requested": true,
+   "adapter": null,
+   "device": null,
+   "error": "no adapter",
+   "wgsl": 0,
+   "renderPipelines": 0,
+   "computePipelines": 0,
+   "bindGroups": 0,
+   "bindGroupLayouts": 0,
+   "buffers": 0,
+   "bufferBytes": 0,
+   "textures": [],
+   "samplers": 0,
+   "renderPasses": 0,
+   "computePasses": 0,
+   "draws": 0,
+   "dispatches": 0,
+   "submits": 0,
+   "canvasFormats": []
+  }
+ ],
+ "runnerAdapter": [
+  "adapter available"
+ ],
+ "staticWgsl": 25,
+ "runtimeWgsl": 0
+}

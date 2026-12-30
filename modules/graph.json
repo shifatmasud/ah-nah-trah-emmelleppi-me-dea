@@ -1,0 +1,2931 @@
+{
+ "version": 1,
+ "entryPoints": [
+  {
+   "page": "home",
+   "script": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "module": true
+  },
+  {
+   "page": "home",
+   "script": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "module": false
+  }
+ ],
+ "files": [
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 5
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 69
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 2
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 1
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 2
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "format": "module-table",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 11
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "format": "top-level",
+   "imports": [
+    "./index-BcxRKVxj.js"
+   ],
+   "dynamicImports": [],
+   "modules": 3
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "format": "top-level",
+   "imports": [
+    "./bench-D6Yba8-K.js"
+   ],
+   "dynamicImports": [],
+   "modules": 2
+  }
+ ],
+ "nodes": [
+  {
+   "id": "hud/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "vendor": null,
+   "exports": [
+    "variant",
+    "APP_HOST",
+    "SITE_ID",
+    "HIDEABLE",
+    "UTM_SOURCE",
+    "HUD_VARIANT",
+    "writeState",
+    "hideValue",
+    "startMinimized",
+    "hudLink",
+    "promptLink",
+    "LOGO",
+    "AI_SVG",
+    "SHARE_SVG",
+    "TOOLS_SVG",
+    "LOCK_SVG",
+    "LAUNCH_SVG"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "hud/app/001_CHEVRON_SVG.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "vendor": null,
+   "exports": [
+    "CHEVRON_SVG",
+    "CLOSE_SVG",
+    "ARROW_UP_SVG",
+    "INSET",
+    "VW",
+    "VH",
+    "rootClass",
+    "BASE_CSS",
+    "MEASURE_JS"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "hud/app/002_publicDoc.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "vendor": null,
+   "exports": [
+    "publicDoc"
+   ],
+   "imports": [
+    "hud/app/001_CHEVRON_SVG.js",
+    "hud/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "hud/app/003_ownerPrivateDoc.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "vendor": null,
+   "exports": [
+    "frame",
+    "CLOSED",
+    "BLEED"
+   ],
+   "imports": [
+    "hud/app/000_prelude.js",
+    "hud/app/001_CHEVRON_SVG.js",
+    "hud/app/002_publicDoc.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "hud/app/004_clipFor.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "hud/app/003_ownerPrivateDoc.js",
+    "hud/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "vendor/000_lib_three__three_core.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": "three",
+   "exports": [
+    "__vite__mapDeps",
+    "e",
+    "t",
+    "n",
+    "r",
+    "i",
+    "a",
+    "o",
+    "s",
+    "c",
+    "l",
+    "u",
+    "d",
+    "f",
+    "p",
+    "m",
+    "h",
+    "g",
+    "_",
+    "v",
+    "y",
+    "b",
+    "x",
+    "S",
+    "C",
+    "w",
+    "T",
+    "E",
+    "D",
+    "O",
+    "k",
+    "A",
+    "j",
+    "ee",
+    "M",
+    "te",
+    "ne",
+    "re",
+    "ie",
+    "ae",
+    "oe",
+    "se",
+    "ce",
+    "le",
+    "ue",
+    "de",
+    "fe",
+    "pe",
+    "me",
+    "he",
+    "ge",
+    "_e",
+    "ve",
+    "ye",
+    "be",
+    "xe",
+    "Se",
+    "Ce",
+    "we",
+    "Te",
+    "Ee",
+    "De",
+    "Oe",
+    "ke",
+    "Ae",
+    "je",
+    "Me",
+    "Ne",
+    "Pe",
+    "Fe",
+    "Ie",
+    "Le",
+    "Re",
+    "ze",
+    "Be",
+    "Ve",
+    "He",
+    "Ue",
+    "We",
+    "Ge"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "app/001_three_core_part1.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "Dc",
+    "kc"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/002_Ac.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "Ac",
+    "Mc",
+    "Nc",
+    "Pc",
+    "Lc",
+    "Rc",
+    "zc",
+    "Bc",
+    "Vc",
+    "Hc",
+    "Uc",
+    "Wc",
+    "Gc",
+    "Jc",
+    "Yc",
+    "Xc",
+    "Zc",
+    "Qc",
+    "$c",
+    "el",
+    "tl",
+    "nl",
+    "al",
+    "ol",
+    "sl",
+    "cl",
+    "ll",
+    "dl",
+    "fl",
+    "pl",
+    "ml",
+    "gl",
+    "_l",
+    "vl",
+    "yl"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/001_three_core_part1.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/003_bl.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "bl",
+    "Yl",
+    "Xl",
+    "Zl",
+    "Ql",
+    "$l",
+    "eu",
+    "tu",
+    "nu",
+    "ru",
+    "iu",
+    "au",
+    "P",
+    "cu",
+    "lu",
+    "uu",
+    "du",
+    "fu",
+    "pu",
+    "F",
+    "I",
+    "L",
+    "mu",
+    "hu",
+    "gu",
+    "_u",
+    "vu",
+    "R",
+    "yu",
+    "bu",
+    "xu",
+    "Su",
+    "Cu",
+    "wu",
+    "Tu",
+    "Eu",
+    "Du",
+    "Ou",
+    "ku",
+    "Au",
+    "ju",
+    "Mu",
+    "Nu",
+    "Pu",
+    "Fu",
+    "Iu",
+    "Lu",
+    "Ru",
+    "zu",
+    "Bu",
+    "Vu",
+    "Hu",
+    "Uu",
+    "Wu",
+    "Gu",
+    "Ku",
+    "qu",
+    "Ju",
+    "Yu",
+    "Xu",
+    "Zu",
+    "Qu",
+    "$u",
+    "ed",
+    "td",
+    "nd",
+    "rd",
+    "id",
+    "ad",
+    "od",
+    "sd",
+    "cd",
+    "ld",
+    "ud",
+    "dd",
+    "fd",
+    "md",
+    "hd",
+    "gd",
+    "_d"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/002_Ac.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/004_z.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "z",
+    "$d",
+    "ef",
+    "tf",
+    "nf",
+    "rf",
+    "af",
+    "of",
+    "sf",
+    "cf",
+    "lf",
+    "uf",
+    "df",
+    "ff",
+    "pf",
+    "mf",
+    "hf",
+    "gf",
+    "_f",
+    "vf",
+    "yf",
+    "bf",
+    "xf",
+    "Sf",
+    "Cf",
+    "wf",
+    "Tf",
+    "Ef",
+    "Df",
+    "Of",
+    "kf",
+    "Af",
+    "jf",
+    "Mf",
+    "Nf",
+    "Pf",
+    "Ff",
+    "If",
+    "Lf",
+    "Rf",
+    "zf",
+    "Bf",
+    "Vf",
+    "Hf",
+    "Uf",
+    "Wf",
+    "Gf",
+    "Kf",
+    "qf",
+    "Jf",
+    "Yf",
+    "Xf",
+    "Zf",
+    "Qf",
+    "$f",
+    "ep",
+    "tp",
+    "np",
+    "rp",
+    "ip",
+    "ap",
+    "op",
+    "sp",
+    "cp",
+    "lp",
+    "up",
+    "dp",
+    "fp",
+    "pp",
+    "mp",
+    "hp",
+    "gp",
+    "_p",
+    "vp",
+    "yp",
+    "bp",
+    "xp",
+    "Sp",
+    "Cp",
+    "wp"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/002_Ac.js",
+    "app/003_bl.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/005_nm.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "nm"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/004_z.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/006_rm.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "am",
+    "om",
+    "sm",
+    "cm"
+   ],
+   "imports": [
+    "app/002_Ac.js",
+    "vendor/000_lib_three__three_core.js",
+    "app/005_nm.js",
+    "app/004_z.js",
+    "app/003_bl.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/007_lm.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "um",
+    "dm",
+    "fm",
+    "pm",
+    "mm",
+    "hm",
+    "_m",
+    "vm",
+    "bm",
+    "xm",
+    "Sm",
+    "Cm",
+    "wm",
+    "Tm",
+    "Em",
+    "Dm",
+    "Om",
+    "km",
+    "Am",
+    "Mm",
+    "Pm",
+    "Fm",
+    "Lm",
+    "Rm",
+    "zm",
+    "Bm",
+    "Vm",
+    "Hm",
+    "Um",
+    "Wm",
+    "Km",
+    "Jm",
+    "Ym",
+    "Xm",
+    "Zm",
+    "Qm",
+    "$m",
+    "th",
+    "ih",
+    "ah",
+    "lh",
+    "uh",
+    "dh",
+    "fh",
+    "ph",
+    "mh",
+    "hh",
+    "gh",
+    "jh",
+    "Mh",
+    "Nh",
+    "Ph",
+    "Fh",
+    "Ih",
+    "Lh",
+    "Rh",
+    "zh",
+    "Bh",
+    "Uh",
+    "Wh",
+    "Gh",
+    "Kh",
+    "qh",
+    "Jh",
+    "Zh",
+    "Qh",
+    "$h",
+    "eg",
+    "tg",
+    "ng",
+    "rg",
+    "ig",
+    "ag",
+    "og",
+    "sg",
+    "cg",
+    "lg",
+    "ug",
+    "dg",
+    "fg"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/002_Ac.js",
+    "app/004_z.js",
+    "app/003_bl.js",
+    "app/006_rm.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/008_Rv.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "Bv",
+    "Vv",
+    "Hv",
+    "Jv",
+    "Yv",
+    "Xv",
+    "iy",
+    "ay",
+    "sy",
+    "cy",
+    "ly",
+    "hy",
+    "gy",
+    "_y",
+    "vy",
+    "yy",
+    "xy",
+    "Sy",
+    "Cy",
+    "Ty",
+    "Dy",
+    "ky",
+    "Ay",
+    "jy",
+    "My",
+    "Ny",
+    "Py",
+    "Fy",
+    "Iy",
+    "Ry",
+    "zy",
+    "By"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/007_lm.js",
+    "app/006_rm.js",
+    "app/003_bl.js",
+    "app/002_Ac.js",
+    "app/004_z.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/009_Vy.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "Hy",
+    "Uy",
+    "Wy",
+    "Xy",
+    "Zy",
+    "$y",
+    "tb",
+    "lb",
+    "ub",
+    "db",
+    "fb",
+    "pb",
+    "mb"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/002_Ac.js",
+    "app/003_bl.js",
+    "app/007_lm.js",
+    "app/008_Rv.js",
+    "app/004_z.js",
+    "app/001_three_core_part1.js",
+    "app/010_hb.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/010_hb.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "hb",
+    "gb",
+    "_b",
+    "vb",
+    "xb",
+    "wb",
+    "Tb",
+    "Eb",
+    "Mb",
+    "Pb",
+    "Fb",
+    "Ib",
+    "Lb",
+    "Rb",
+    "zb",
+    "Vb",
+    "Hb",
+    "Gb",
+    "Kb",
+    "qb",
+    "Xb",
+    "Zb",
+    "ex",
+    "tx",
+    "fx",
+    "px",
+    "kx",
+    "Kx",
+    "Jx",
+    "Qx",
+    "$x",
+    "eS",
+    "tS",
+    "nS",
+    "uS",
+    "dS",
+    "fS",
+    "pS",
+    "mS"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/009_Vy.js",
+    "app/003_bl.js",
+    "app/008_Rv.js",
+    "app/004_z.js",
+    "app/007_lm.js",
+    "app/011_hS.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/011_hS.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "hS",
+    "gS",
+    "vS",
+    "yS",
+    "bS",
+    "xS",
+    "CS",
+    "wS"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/010_hb.js",
+    "app/009_Vy.js",
+    "app/007_lm.js",
+    "app/003_bl.js",
+    "app/012_ES.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/012_ES.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "DS",
+    "OS",
+    "kS",
+    "IS",
+    "RS",
+    "HS",
+    "US",
+    "GS",
+    "KS",
+    "JS",
+    "ZS",
+    "tC",
+    "nC",
+    "rC",
+    "lC",
+    "uC",
+    "dC",
+    "fC",
+    "pC"
+   ],
+   "imports": [
+    "app/002_Ac.js",
+    "vendor/000_lib_three__three_core.js",
+    "app/007_lm.js",
+    "app/003_bl.js",
+    "app/011_hS.js",
+    "app/010_hb.js",
+    "app/008_Rv.js",
+    "app/004_z.js",
+    "app/009_Vy.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/013_mC.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "_C",
+    "vC",
+    "wC",
+    "TC",
+    "EC",
+    "DC",
+    "OC",
+    "kC"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/012_ES.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/014_AC.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "NC",
+    "IC",
+    "LC",
+    "zC",
+    "BC",
+    "HC",
+    "UC",
+    "WC",
+    "GC",
+    "KC",
+    "XC",
+    "ZC",
+    "QC",
+    "ew",
+    "tw"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/013_mC.js",
+    "app/012_ES.js",
+    "app/002_Ac.js",
+    "app/004_z.js",
+    "app/003_bl.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/015_nw.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "nw",
+    "rw",
+    "aw",
+    "ow",
+    "sw",
+    "cw",
+    "lw",
+    "fw",
+    "pw",
+    "mw",
+    "hw",
+    "gw",
+    "_w",
+    "vw",
+    "yw",
+    "xw",
+    "Sw",
+    "Cw",
+    "ww",
+    "Tw",
+    "Iw",
+    "Lw",
+    "Rw",
+    "zw",
+    "Bw",
+    "Vw",
+    "Hw",
+    "Uw",
+    "Gw",
+    "Kw",
+    "qw",
+    "Jw",
+    "Yw",
+    "Qw",
+    "eT",
+    "tT",
+    "nT",
+    "rT",
+    "iT",
+    "aT",
+    "oT",
+    "sT",
+    "cT",
+    "lT",
+    "uT",
+    "dT",
+    "fT",
+    "pT",
+    "mT",
+    "hT",
+    "MT",
+    "IT"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/003_bl.js",
+    "app/014_AC.js",
+    "app/002_Ac.js",
+    "app/004_z.js",
+    "app/008_Rv.js",
+    "app/012_ES.js",
+    "app/007_lm.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/016_LT.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "UT",
+    "WT",
+    "qT",
+    "JT",
+    "YT",
+    "XT",
+    "ZT",
+    "QT",
+    "$T",
+    "eE",
+    "nE",
+    "iE",
+    "aE",
+    "oE",
+    "sE",
+    "lE",
+    "uE",
+    "dE",
+    "pE",
+    "mE",
+    "hE",
+    "_E",
+    "vE",
+    "yE",
+    "bE",
+    "SE",
+    "DE",
+    "OE",
+    "kE",
+    "AE",
+    "jE",
+    "ME",
+    "NE",
+    "PE",
+    "FE",
+    "IE",
+    "LE",
+    "RE",
+    "zE",
+    "VE",
+    "KE",
+    "qE",
+    "JE",
+    "XE",
+    "ZE",
+    "QE",
+    "$E",
+    "tD",
+    "aD",
+    "oD",
+    "sD",
+    "cD",
+    "lD",
+    "uD",
+    "dD",
+    "fD",
+    "mD",
+    "hD"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/007_lm.js",
+    "app/015_nw.js",
+    "app/009_Vy.js",
+    "app/002_Ac.js",
+    "app/004_z.js",
+    "app/003_bl.js",
+    "app/008_Rv.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/017_gD.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "_D",
+    "vD",
+    "bD",
+    "wO",
+    "TO",
+    "EO",
+    "OO",
+    "kO",
+    "LO",
+    "gk",
+    "_k",
+    "yk",
+    "cj",
+    "B",
+    "uj",
+    "pj",
+    "Kj",
+    "qj",
+    "Jj"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/007_lm.js",
+    "app/003_bl.js",
+    "app/004_z.js",
+    "app/002_Ac.js",
+    "app/006_rm.js",
+    "app/012_ES.js",
+    "app/009_Vy.js",
+    "app/016_LT.js",
+    "app/008_Rv.js",
+    "app/015_nw.js",
+    "app/010_hb.js",
+    "app/014_AC.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/018_gD_part18.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "Yj",
+    "Xj",
+    "Zj",
+    "Qj",
+    "$j",
+    "eM",
+    "nM",
+    "oM",
+    "sM",
+    "cM",
+    "mM",
+    "vM",
+    "xM",
+    "wM",
+    "TM",
+    "DM",
+    "OM",
+    "kM",
+    "AM",
+    "MM"
+   ],
+   "imports": [
+    "app/017_gD.js",
+    "vendor/000_lib_three__three_core.js",
+    "app/003_bl.js",
+    "app/004_z.js",
+    "app/007_lm.js",
+    "app/002_Ac.js",
+    "app/012_ES.js",
+    "app/009_Vy.js",
+    "app/010_hb.js",
+    "app/019_NM.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/019_NM.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "NM",
+    "PM",
+    "FM",
+    "IM",
+    "LM",
+    "RM",
+    "zM",
+    "BM",
+    "XM",
+    "ZM"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/018_gD_part18.js",
+    "app/013_mC.js",
+    "app/004_z.js",
+    "app/007_lm.js",
+    "app/014_AC.js",
+    "app/012_ES.js",
+    "app/017_gD.js",
+    "app/015_nw.js",
+    "app/009_Vy.js",
+    "app/003_bl.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/020_QM.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "$M",
+    "nN",
+    "sN",
+    "cN",
+    "dN",
+    "fN",
+    "pN",
+    "SN",
+    "TN",
+    "ON",
+    "jN",
+    "MN",
+    "LN"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/012_ES.js",
+    "app/019_NM.js",
+    "app/016_LT.js",
+    "app/017_gD.js",
+    "app/018_gD_part18.js",
+    "app/007_lm.js",
+    "app/002_Ac.js",
+    "app/014_AC.js",
+    "app/021_RN.js"
+   ],
+   "shaders": [
+    "static/glsl/bN.chunk.glsl",
+    "static/glsl/_getGLSLVertexCode.chunk.glsl",
+    "static/glsl/_getGLSLFragmentCode.chunk.glsl"
+   ]
+  },
+  {
+   "id": "app/021_RN.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "RN",
+    "UN",
+    "KN",
+    "qN",
+    "JN",
+    "YN",
+    "XN",
+    "ZN",
+    "QN",
+    "$N",
+    "eP",
+    "V",
+    "tP",
+    "nP",
+    "rP",
+    "iP",
+    "aP",
+    "oP",
+    "sP",
+    "cP",
+    "lP",
+    "uP",
+    "dP",
+    "fP",
+    "pP",
+    "mP",
+    "hP",
+    "gP",
+    "_P",
+    "bP",
+    "xP",
+    "SP"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/020_QM.js",
+    "app/014_AC.js",
+    "app/002_Ac.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/022_CP.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "CP",
+    "wP",
+    "TP",
+    "EP",
+    "DP",
+    "OP",
+    "kP",
+    "AP",
+    "MP",
+    "NP",
+    "PP",
+    "GP",
+    "qP",
+    "QP",
+    "$P",
+    "eF",
+    "tF",
+    "nF",
+    "rF",
+    "iF",
+    "aF",
+    "oF",
+    "sF",
+    "cF",
+    "lF",
+    "uF",
+    "dF"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/021_RN.js",
+    "app/012_ES.js"
+   ],
+   "shaders": [
+    "static/wgsl/HP.code.wgsl"
+   ]
+  },
+  {
+   "id": "app/023_fF.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "fF"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/022_CP.js",
+    "app/021_RN.js",
+    "app/024_pF.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/024_pF.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "pF",
+    "jF",
+    "SI",
+    "CI",
+    "wI",
+    "TI",
+    "DI",
+    "OI",
+    "PI",
+    "II"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/021_RN.js",
+    "app/017_gD.js",
+    "app/018_gD_part18.js",
+    "app/002_Ac.js",
+    "app/016_LT.js",
+    "app/004_z.js",
+    "app/007_lm.js",
+    "app/020_QM.js",
+    "app/022_CP.js",
+    "app/023_fF.js",
+    "app/010_hb.js",
+    "app/012_ES.js",
+    "app/009_Vy.js",
+    "app/019_NM.js",
+    "app/003_bl.js",
+    "app/015_nw.js",
+    "app/025_LI.js"
+   ],
+   "shaders": [
+    "static/wgsl/DF.tsl_xor.chunk.wgsl",
+    "static/wgsl/DF.mod_float.chunk.wgsl",
+    "static/wgsl/DF.mod_vec2.chunk.wgsl",
+    "static/wgsl/DF.mod_vec3.chunk.wgsl",
+    "static/wgsl/DF.mod_vec4.chunk.wgsl",
+    "static/wgsl/DF.equals_bool.chunk.wgsl",
+    "static/wgsl/DF.equals_bvec2.chunk.wgsl",
+    "static/wgsl/DF.equals_bvec3.chunk.wgsl",
+    "static/wgsl/DF.equals_bvec4.chunk.wgsl",
+    "static/wgsl/DF.repeatWrapping_float.chunk.wgsl",
+    "static/wgsl/DF.mirrorWrapping_float.chunk.wgsl",
+    "static/wgsl/DF.clampWrapping_float.chunk.wgsl",
+    "static/wgsl/DF.inverse_mat2.chunk.wgsl",
+    "static/wgsl/DF.inverse_mat3.chunk.wgsl",
+    "static/wgsl/DF.inverse_mat4.chunk.wgsl",
+    "static/wgsl/DF.biquadraticTexture.chunk.wgsl",
+    "static/wgsl/DF.biquadraticTextureArray.chunk.wgsl",
+    "static/wgsl/getUniforms.chunk.wgsl",
+    "static/wgsl/getUniforms_2.chunk.wgsl",
+    "static/wgsl/getUniforms_3.chunk.wgsl",
+    "static/wgsl/_getWGSLVertexCode.vert.wgsl",
+    "static/wgsl/_getWGSLFragmentCode.frag.wgsl",
+    "static/wgsl/_getWGSLComputeCode.compute.wgsl",
+    "static/wgsl/_getWGSLStructBinding.chunk.wgsl"
+   ]
+  },
+  {
+   "id": "app/025_LI.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "LI",
+    "RI",
+    "zI",
+    "BI",
+    "VI",
+    "HI",
+    "UI",
+    "WI",
+    "GI",
+    "KI",
+    "qI",
+    "JI",
+    "YI",
+    "XI",
+    "ZI",
+    "H",
+    "QI",
+    "$I",
+    "eL",
+    "tL",
+    "nL",
+    "rL",
+    "iL",
+    "aL",
+    "oL",
+    "sL",
+    "cL",
+    "lL",
+    "uL",
+    "dL",
+    "fL",
+    "pL",
+    "mL",
+    "hL",
+    "gL",
+    "_L",
+    "vL",
+    "yL",
+    "bL",
+    "xL",
+    "SL",
+    "CL",
+    "wL",
+    "TL",
+    "U",
+    "EL",
+    "DL",
+    "OL",
+    "kL",
+    "AL",
+    "jL",
+    "ML",
+    "NL",
+    "PL",
+    "FL",
+    "IL",
+    "LL",
+    "RL",
+    "zL",
+    "BL",
+    "VL",
+    "W",
+    "HL",
+    "G",
+    "UL",
+    "WL",
+    "GL",
+    "KL",
+    "qL",
+    "JL",
+    "YL",
+    "XL",
+    "ZL",
+    "QL",
+    "$L",
+    "eR",
+    "tR",
+    "nR",
+    "rR",
+    "iR"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/024_pF.js",
+    "app/017_gD.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/026_VR.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "KR",
+    "JR",
+    "YR",
+    "XR",
+    "ZR",
+    "QR",
+    "$R",
+    "tz",
+    "rz",
+    "az",
+    "oz",
+    "cz",
+    "lz",
+    "uz",
+    "hz",
+    "bz",
+    "Mz",
+    "Fz",
+    "Iz",
+    "Lz",
+    "Rz",
+    "zz",
+    "Bz",
+    "Vz",
+    "Hz",
+    "Uz",
+    "Wz",
+    "Gz"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/027_Kz.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "qz",
+    "Qz",
+    "eB",
+    "tB",
+    "oB",
+    "sB"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/026_VR.js",
+    "app/028_Kz_part28.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/028_Kz_part28.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "fB",
+    "pB",
+    "mB",
+    "hB"
+   ],
+   "imports": [
+    "app/027_Kz.js",
+    "vendor/000_lib_three__three_core.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/029__B.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "_B",
+    "vB",
+    "bB",
+    "KB",
+    "JB",
+    "YB",
+    "XB",
+    "ZB",
+    "QB",
+    "$B",
+    "eV",
+    "tV",
+    "nV",
+    "rV"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/030_iV.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/030_iV.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "oV",
+    "sV",
+    "dV",
+    "mV"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/029__B.js",
+    "app/031_hV.js",
+    "app/028_Kz_part28.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/031_hV.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "gV",
+    "LV",
+    "BV",
+    "GV",
+    "tH",
+    "nH",
+    "rH",
+    "iH",
+    "aH",
+    "oH",
+    "sH",
+    "cH",
+    "lH",
+    "uH"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/030_iV.js",
+    "app/029__B.js",
+    "app/025_LI.js",
+    "app/027_Kz.js",
+    "app/026_VR.js",
+    "app/024_pF.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/032_dH.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "dH"
+   ],
+   "imports": [
+    "app/016_LT.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/033_fH.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "fH",
+    "hH",
+    "gH",
+    "vH",
+    "yH",
+    "bH",
+    "xH",
+    "EH",
+    "LH",
+    "zH",
+    "BH",
+    "VH",
+    "HH",
+    "UH",
+    "WH",
+    "GH",
+    "KH",
+    "qH"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/031_hV.js",
+    "app/026_VR.js",
+    "app/032_dH.js",
+    "app/016_LT.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/034_JH.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "JH",
+    "YH",
+    "XH",
+    "ZH",
+    "QH",
+    "nU",
+    "iU",
+    "aU",
+    "sU",
+    "cU",
+    "lU",
+    "uU",
+    "dU",
+    "fU",
+    "pU",
+    "hU",
+    "gU",
+    "_U",
+    "vU",
+    "yU",
+    "bU",
+    "xU"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/033_fH.js",
+    "app/025_LI.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/035_SU.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "SU"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/034_JH.js",
+    "app/033_fH.js",
+    "app/024_pF.js",
+    "app/026_VR.js",
+    "app/009_Vy.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/036_CU.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "CU",
+    "wU",
+    "TU",
+    "EU",
+    "DU",
+    "OU"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/026_VR.js",
+    "app/025_LI.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/037_kU.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "kU",
+    "eW",
+    "tW",
+    "nW",
+    "rW",
+    "oW",
+    "sW",
+    "cW",
+    "lW",
+    "dW",
+    "fW",
+    "pW",
+    "mW",
+    "hW",
+    "gW",
+    "_W",
+    "vW",
+    "yW",
+    "bW",
+    "xW",
+    "SW",
+    "CW",
+    "wW",
+    "TW",
+    "EW",
+    "DW",
+    "OW"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/036_CU.js",
+    "app/009_Vy.js",
+    "app/015_nw.js",
+    "app/026_VR.js",
+    "app/038_kW.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/038_kW.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "AW",
+    "jW",
+    "MW"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/037_kU.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/039_NW.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "IW",
+    "LW",
+    "RW",
+    "BW",
+    "VW",
+    "KW",
+    "YW",
+    "XW",
+    "ZW",
+    "QW",
+    "$W",
+    "iG",
+    "oG"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/037_kU.js",
+    "app/040_sG.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/040_sG.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "sG",
+    "cG",
+    "uG",
+    "dG",
+    "hJ",
+    "gJ",
+    "_J",
+    "vJ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/039_NW.js",
+    "app/026_VR.js",
+    "app/025_LI.js",
+    "app/037_kU.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/041_yJ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "yJ",
+    "bJ",
+    "xJ",
+    "SJ",
+    "CJ",
+    "wJ",
+    "TJ",
+    "EJ",
+    "DJ",
+    "OJ",
+    "kJ",
+    "AJ",
+    "jJ",
+    "MJ",
+    "NJ",
+    "PJ",
+    "FJ",
+    "IJ",
+    "LJ",
+    "RJ",
+    "zJ",
+    "BJ",
+    "VJ",
+    "HJ",
+    "UJ",
+    "WJ",
+    "GJ",
+    "KJ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/040_sG.js",
+    "app/031_hV.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/042_qJ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "qJ",
+    "JJ",
+    "YJ",
+    "XJ",
+    "ZJ",
+    "QJ",
+    "$J",
+    "tY",
+    "nY",
+    "rY",
+    "iY",
+    "aY",
+    "oY",
+    "sY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/041_yJ.js",
+    "app/040_sG.js",
+    "app/031_hV.js",
+    "app/016_LT.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/043_cY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "cY",
+    "lY",
+    "uY",
+    "dY",
+    "fY",
+    "pY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/042_qJ.js",
+    "app/040_sG.js",
+    "app/025_LI.js",
+    "app/016_LT.js",
+    "app/024_pF.js",
+    "app/041_yJ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/044_mY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "mY",
+    "hY",
+    "gY",
+    "_Y",
+    "vY",
+    "yY",
+    "bY",
+    "xY",
+    "SY",
+    "CY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/034_JH.js",
+    "app/043_cY.js",
+    "app/033_fH.js",
+    "app/009_Vy.js",
+    "app/015_nw.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/045_wY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "wY",
+    "TY",
+    "EY",
+    "DY",
+    "OY",
+    "kY",
+    "jY",
+    "MY",
+    "NY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/044_mY.js",
+    "app/033_fH.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/046_PY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "PY",
+    "FY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/045_wY.js",
+    "app/026_VR.js",
+    "app/009_Vy.js",
+    "app/041_yJ.js",
+    "app/033_fH.js",
+    "app/036_CU.js",
+    "app/034_JH.js",
+    "app/044_mY.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/047_IY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "LY",
+    "RY",
+    "zY",
+    "BY",
+    "VY"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/046_PY.js",
+    "app/025_LI.js",
+    "app/016_LT.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/048_HY.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "HY",
+    "KY",
+    "ZY",
+    "QY",
+    "eX",
+    "tX"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/047_IY.js",
+    "app/025_LI.js",
+    "app/024_pF.js",
+    "app/009_Vy.js",
+    "app/015_nw.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/049_rX.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "rX",
+    "iX",
+    "oX",
+    "sX",
+    "cX",
+    "lX",
+    "uX",
+    "dX",
+    "fX",
+    "pX",
+    "mX"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/009_Vy.js",
+    "app/015_nw.js",
+    "app/048_HY.js",
+    "app/047_IY.js",
+    "app/034_JH.js",
+    "app/031_hV.js",
+    "app/024_pF.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/050_hX.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "hX",
+    "gX",
+    "_X",
+    "vX",
+    "yX",
+    "bX",
+    "xX",
+    "SX",
+    "CX"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/045_wY.js",
+    "app/025_LI.js",
+    "app/049_rX.js",
+    "app/009_Vy.js",
+    "app/031_hV.js",
+    "app/044_mY.js",
+    "app/033_fH.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/051_wX.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "wX",
+    "DX",
+    "OX",
+    "kX",
+    "AX",
+    "jX",
+    "MX",
+    "NX",
+    "PX",
+    "FX"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/050_hX.js",
+    "app/009_Vy.js",
+    "app/031_hV.js",
+    "app/015_nw.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/052_IX.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "IX",
+    "nZ",
+    "rZ",
+    "iZ",
+    "aZ",
+    "oZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/051_wX.js",
+    "app/009_Vy.js",
+    "app/034_JH.js",
+    "app/033_fH.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/053_sZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "sZ",
+    "cZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/052_IX.js",
+    "app/025_LI.js",
+    "app/016_LT.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/054_lZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "lZ",
+    "dZ",
+    "pZ",
+    "mZ",
+    "hZ",
+    "gZ",
+    "_Z"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/052_IX.js",
+    "app/025_LI.js",
+    "app/053_sZ.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/055_vZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "vZ",
+    "yZ",
+    "bZ",
+    "xZ",
+    "SZ",
+    "CZ",
+    "wZ",
+    "TZ",
+    "EZ",
+    "DZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/054_lZ.js",
+    "app/009_Vy.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/056_OZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "OZ",
+    "kZ",
+    "AZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/055_vZ.js",
+    "app/026_VR.js",
+    "app/009_Vy.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/057_jZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "jZ",
+    "LZ",
+    "RZ",
+    "VZ",
+    "HZ",
+    "UZ",
+    "GZ",
+    "KZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/056_OZ.js",
+    "app/026_VR.js",
+    "app/016_LT.js",
+    "app/009_Vy.js",
+    "app/058_qZ.js",
+    "app/034_JH.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/058_qZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "qZ",
+    "JZ",
+    "YZ",
+    "XZ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/009_Vy.js",
+    "app/025_LI.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/059_ZZ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "ZZ",
+    "tQ",
+    "nQ",
+    "rQ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js",
+    "app/026_VR.js",
+    "app/016_LT.js",
+    "app/009_Vy.js",
+    "app/058_qZ.js",
+    "app/057_jZ.js",
+    "app/034_JH.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/060_iQ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "iQ",
+    "aQ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/059_ZZ.js",
+    "app/025_LI.js",
+    "app/009_Vy.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/061_oQ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "oQ",
+    "sQ",
+    "cQ",
+    "fQ",
+    "mQ",
+    "gQ",
+    "_Q",
+    "SQ",
+    "LQ",
+    "RQ",
+    "VQ"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/025_LI.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/062_HQ.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "UQ",
+    "WQ",
+    "JQ",
+    "$Q",
+    "o$",
+    "c$",
+    "l$",
+    "u$",
+    "d$",
+    "f$",
+    "p$",
+    "m$",
+    "h$",
+    "g$",
+    "v$",
+    "y$",
+    "S$",
+    "C$",
+    "w$",
+    "D$",
+    "k$",
+    "A$"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/061_oQ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/063_jS.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "j$",
+    "M$",
+    "P$",
+    "B$",
+    "V$",
+    "H$",
+    "U$",
+    "W$",
+    "G$",
+    "K$",
+    "q$",
+    "J$",
+    "Y$",
+    "X$",
+    "Z$",
+    "Q$",
+    "e1"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/061_oQ.js",
+    "app/062_HQ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/064_t1.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "o1",
+    "s1",
+    "c1",
+    "l1",
+    "u1",
+    "f1",
+    "g1",
+    "_1",
+    "v1",
+    "y1",
+    "x1",
+    "S1",
+    "C1",
+    "w1",
+    "T1",
+    "E1",
+    "D1",
+    "O1",
+    "k1",
+    "A1",
+    "M1",
+    "P1",
+    "F1",
+    "I1",
+    "L1",
+    "R1",
+    "z1",
+    "B1",
+    "V1",
+    "H1",
+    "U1",
+    "W1"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/062_HQ.js",
+    "app/061_oQ.js",
+    "app/063_jS.js"
+   ],
+   "shaders": [
+    "static/glsl/S1.vert.glsl",
+    "static/glsl/C1.frag.glsl",
+    "static/glsl/w1.vert.glsl",
+    "static/glsl/T1.frag.glsl"
+   ]
+  },
+  {
+   "id": "app/065_G1.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "G1",
+    "q1"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/064_t1.js",
+    "app/062_HQ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/066_J1.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "J1",
+    "Y1",
+    "X1",
+    "Z1",
+    "$1"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/062_HQ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/067_e0.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [
+    "n0",
+    "i0",
+    "b0",
+    "x0",
+    "S0",
+    "C0",
+    "w0",
+    "T0",
+    "E0",
+    "D0",
+    "k0",
+    "A0",
+    "j0",
+    "M0",
+    "N0"
+   ],
+   "imports": [
+    "vendor/000_lib_three__three_core.js",
+    "app/064_t1.js",
+    "app/066_J1.js",
+    "app/063_jS.js",
+    "app/062_HQ.js",
+    "app/065_G1.js",
+    "app/057_jZ.js",
+    "app/034_JH.js",
+    "app/025_LI.js",
+    "app/026_VR.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "app/068_P0.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "app/067_e0.js",
+    "vendor/000_lib_three__three_core.js",
+    "app/033_fH.js",
+    "app/025_LI.js",
+    "app/034_JH.js",
+    "app/024_pF.js",
+    "app/031_hV.js",
+    "app/026_VR.js",
+    "app/057_jZ.js",
+    "app/058_qZ.js",
+    "app/044_mY.js",
+    "app/041_yJ.js",
+    "app/043_cY.js",
+    "app/042_qJ.js",
+    "app/054_lZ.js",
+    "app/051_wX.js",
+    "app/037_kU.js",
+    "app/046_PY.js",
+    "app/049_rX.js",
+    "app/050_hX.js",
+    "app/052_IX.js",
+    "app/060_iQ.js",
+    "app/055_vZ.js",
+    "app/035_SU.js",
+    "app/040_sG.js",
+    "app/064_t1.js",
+    "app/056_OZ.js",
+    "app/059_ZZ.js",
+    "app/048_HY.js",
+    "app/061_oQ.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "basis_transcoder-o4Hde_L7/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "vendor": null,
+   "exports": [
+    "BASIS"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "basis_transcoder-o4Hde_L7/app/001_prelude_part1.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "basis_transcoder-o4Hde_L7/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "bloomKernel.worker-Cb1BET8z/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "boot.worker-D4X7Dhb9/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "vendor": null,
+   "exports": [
+    "e",
+    "t",
+    "n",
+    "r",
+    "i"
+   ],
+   "imports": [
+    "boot.worker-D4X7Dhb9/app/001_a.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "boot.worker-D4X7Dhb9/app/001_a.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "vendor": null,
+   "exports": [
+    "a",
+    "o",
+    "s",
+    "c",
+    "l",
+    "u",
+    "d",
+    "f",
+    "p"
+   ],
+   "imports": [
+    "boot.worker-D4X7Dhb9/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/000_msand.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/001_mwetsand.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/002_mgrass.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/003_mrock.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/004_mwade.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/005_mpaddle.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/006_msplashSmall.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/007_msplash.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/008_mland.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/009_mflap.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "duckSfx.worker-BFila2q6/app/010_mdrips.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "bench-D6Yba8-K/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "vendor": null,
+   "exports": [
+    "r",
+    "i",
+    "a",
+    "o",
+    "s",
+    "c",
+    "l",
+    "u",
+    "d",
+    "f",
+    "p",
+    "m",
+    "h",
+    "g",
+    "_",
+    "v",
+    "y",
+    "b",
+    "x"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "bench-D6Yba8-K/app/001_S.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "bench-D6Yba8-K/app/000_prelude.js",
+    "bench-D6Yba8-K/app/002_C.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "bench-D6Yba8-K/app/002_C.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "vendor": null,
+   "exports": [
+    "C"
+   ],
+   "imports": [
+    "bench-D6Yba8-K/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "report-DLd-97k6/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "vendor": null,
+   "exports": [
+    "r",
+    "i"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "report-DLd-97k6/app/001_a.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "report-DLd-97k6/app/000_prelude.js"
+   ],
+   "shaders": []
+  }
+ ],
+ "shaderOwners": [
+  {
+   "shader": "static/glsl/bN.chunk.glsl",
+   "owner": "app/020_QM.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/glsl/_getGLSLVertexCode.chunk.glsl",
+   "owner": "app/020_QM.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/glsl/_getGLSLFragmentCode.chunk.glsl",
+   "owner": "app/020_QM.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/HP.code.wgsl",
+   "owner": "app/022_CP.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.tsl_xor.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.mod_float.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.mod_vec2.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.mod_vec3.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.mod_vec4.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.equals_bool.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.equals_bvec2.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.equals_bvec3.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.equals_bvec4.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.repeatWrapping_float.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.mirrorWrapping_float.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.clampWrapping_float.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.inverse_mat2.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.inverse_mat3.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.inverse_mat4.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.biquadraticTexture.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/DF.biquadraticTextureArray.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/getUniforms.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/getUniforms_2.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/getUniforms_3.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/_getWGSLVertexCode.vert.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/_getWGSLFragmentCode.frag.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/_getWGSLComputeCode.compute.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/wgsl/_getWGSLStructBinding.chunk.wgsl",
+   "owner": "app/024_pF.js",
+   "uniforms": []
+  },
+  {
+   "shader": "static/glsl/S1.vert.glsl",
+   "owner": "app/064_t1.js",
+   "uniforms": [
+    "uRes",
+    "uUv",
+    "uRot"
+   ]
+  },
+  {
+   "shader": "static/glsl/C1.frag.glsl",
+   "owner": "app/064_t1.js",
+   "uniforms": [
+    "uTex",
+    "uMode",
+    "uColor",
+    "uBias",
+    "uPx",
+    "uSpot"
+   ]
+  },
+  {
+   "shader": "static/glsl/w1.vert.glsl",
+   "owner": "app/064_t1.js",
+   "uniforms": [
+    "uRes"
+   ]
+  },
+  {
+   "shader": "static/glsl/T1.frag.glsl",
+   "owner": "app/064_t1.js",
+   "uniforms": [
+    "uColor",
+    "uLight",
+    "uPx"
+   ]
+  }
+ ]
+}

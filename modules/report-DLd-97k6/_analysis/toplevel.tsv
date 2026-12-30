@@ -1,0 +1,4 @@
+0	65	ImportDeclaration	import{BENCH_AT as e,BLOCK as t,t as n}from"./bench-D6Yba8-K.js";
+65	128	var	r :ArrowFunctionExpression | i :ArrowFunctionExpression
+193	9659	function({container:a,renderer:o,resume:s,bench:c,perf:l,quality:u,ti)	a
+9852	26	ExportNamedDeclaration	export{a as createReport};

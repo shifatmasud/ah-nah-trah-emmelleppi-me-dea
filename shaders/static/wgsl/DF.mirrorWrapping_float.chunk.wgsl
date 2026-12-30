@@ -1,0 +1,2 @@
+// extracted from https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js at byte 852843
+fn tsl_mirrorWrapping_float( coord: f32 ) -> f32 { let mirrored = fract( coord * 0.5 ) * 2.0; return 1.0 - abs( 1.0 - mirrored ); }

@@ -1,0 +1,14 @@
+12	306	var	e :ObjectExpression
+318	148	function(e)	t
+466	314	function(e,t,n,r)	n
+780	113	var	r :ArrowFunctionExpression | i :ArrowFunctionExpression
+893	238	function(e,t,r,{t0:a=0,attack:o,decay:s,amp:c,filters:l})	a
+1131	350	function(e,t,r,{t0:a=0,attack:o,decay:s,rate:c,amp:l,grain:u=.0015,ba)	o
+1481	266	function(e,t,n,r,i,a=.05)	s
+1747	178	function(e,t,n,{t0:r=0,n:i,rMin:a,rMax:o,spread:c,amp:l})	c
+1925	231	function(e,t,{t0:n=0,f0:r,f1:a,attack:o,decay:s,amp:c})	l
+2156	238	function(e,t,{t0:n=0,f0:r,f1:a,rise:o,attack:s,decay:c,amp:l})	u
+2394	298	function(e,t,n,{t0:r,n:i,spread:o,amp:c})	d
+2692	3045	var	f :ObjectExpression
+5737	343	function(r,i,a)	p
+6080	191	ExpressionStatement	self.onmessage=t=>{let{rate:n}=t.data;for(let[t,{variants:r}]of Object.entries(e

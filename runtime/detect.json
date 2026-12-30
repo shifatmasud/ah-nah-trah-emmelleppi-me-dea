@@ -1,0 +1,17 @@
+{
+ "signals": [
+  {
+   "kind": "library",
+   "name": "three.js",
+   "why": "REVISION / __THREE__"
+  }
+ ],
+ "bundler": "vite/rollup (ESM)",
+ "shape": "single hoisted bundle",
+ "jsFiles": 8,
+ "firstPartyJs": 8,
+ "webgl": true,
+ "webgpu": false,
+ "wasm": true,
+ "generator": ""
+}

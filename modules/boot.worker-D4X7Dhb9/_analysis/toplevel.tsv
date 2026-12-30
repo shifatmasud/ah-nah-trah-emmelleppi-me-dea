@@ -1,0 +1,14 @@
+12	46	var	e :ObjectExpression | t :Literal
+58	439	function(e,t,n,r)	n
+497	325	function(e,t,r)	r
+822	143	function(e)	i
+965	1522	function(n=20,a=5.5)	a
+2487	143	function(e)	o
+2630	180	var	s :ArrayExpression
+2810	110	function(e,t,n,r,i,a,o,s)	c
+2920	977	function(e,t,n,r)	l
+3897	539	function(e,t,n,r,i,a,o,s,c,l)	u
+4436	272	function(e,t,n,r)	d
+4708	362	function(e,t,n,r,i)	f
+5070	1101	function(t=4242)	p
+6171	271	ExpressionStatement	self.onmessage=e=>{let t=e.data;if(t.type===`detail`){let e=a(...t.wind??[]);sel

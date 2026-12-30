@@ -1,0 +1,325 @@
+{
+ "url": "https://ah-nah-trah.emmelleppi.me/",
+ "viewport": "desktop",
+ "vp": {
+  "width": 1440,
+  "height": 900
+ },
+ "elapsed": 22671,
+ "gotoErr": "",
+ "pageHeight": 900,
+ "afterLoad": {
+  "frames": 569,
+  "draws": 0,
+  "programs": 2
+ },
+ "dom": {
+  "title": "ah nah trah · a duck's adventure to see the sea · Three.js WebGPU",
+  "lang": "en",
+  "htmlClass": "",
+  "canvas": [
+   {
+    "id": "",
+    "w": 236,
+    "h": 52,
+    "cssW": 236,
+    "cssH": 52
+   },
+   {
+    "id": "",
+    "w": 86,
+    "h": 38,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 76,
+    "h": 27,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 74,
+    "h": 47,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 83,
+    "h": 47,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 112,
+    "h": 57,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 304,
+    "h": 89,
+    "cssW": 294,
+    "cssH": 86
+   },
+   {
+    "id": "",
+    "w": 188,
+    "h": 69,
+    "cssW": 188,
+    "cssH": 69
+   },
+   {
+    "id": "",
+    "w": 2160,
+    "h": 1350,
+    "cssW": 1440,
+    "cssH": 900
+   }
+  ],
+  "videos": 0,
+  "images": 0,
+  "iframes": [
+   ""
+  ],
+  "scrollY": 0,
+  "elements": 108,
+  "globals": [
+   "__THREE__"
+  ],
+  "root": {
+   "nextData": false,
+   "nuxt": false,
+   "astroIsland": 0,
+   "reactRoot": false,
+   "framer": false,
+   "webflow": false,
+   "wix": false,
+   "svelte": false,
+   "vue": false
+  },
+  "generator": "",
+  "links": []
+ },
+ "gl": {
+  "contexts": [
+   {
+    "type": "webgl2",
+    "attrs": {
+     "alpha": true,
+     "premultipliedAlpha": true,
+     "antialias": true,
+     "depth": false,
+     "stencil": false,
+     "powerPreference": "low-power"
+    },
+    "w": 300,
+    "h": 150
+   },
+   {
+    "type": "webgl2",
+    "attrs": {
+     "antialias": false,
+     "alpha": true,
+     "depth": false,
+     "stencil": false
+    },
+    "w": 2160,
+    "h": 1350
+   }
+  ],
+  "programs": 2,
+  "shaderCount": 4,
+  "draws": 0,
+  "frames": 1206,
+  "dpfTail": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "textures": 0,
+  "fbos": 0,
+  "ext": [
+   "EXT_color_buffer_float",
+   "WEBGL_clip_cull_distance",
+   "OES_texture_float_linear",
+   "EXT_color_buffer_half_float",
+   "WEBGL_multisampled_render_to_texture",
+   "WEBGL_render_shared_exponent",
+   "WEBGL_multi_draw",
+   "OVR_multiview2",
+   "EXT_clip_control",
+   "EXT_disjoint_timer_query_webgl2",
+   "KHR_parallel_shader_compile",
+   "OES_draw_buffers_indexed",
+   "WEBGL_lose_context"
+  ],
+  "canvas2d": 25
+ },
+ "perf": {
+  "nav": {
+   "dcl": 2554,
+   "load": 2554,
+   "transfer": 8085
+  },
+  "res": [
+   {
+    "n": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
+    "it": "script",
+    "sz": 476304,
+    "dec": 1601806,
+    "st": 290,
+    "dur": 273
+   },
+   {
+    "n": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
+    "it": "script",
+    "sz": 11237,
+    "dec": 36372,
+    "st": 290,
+    "dur": 36
+   },
+   {
+    "n": "https://ah-nah-trah.emmelleppi.me/",
+    "it": "fetch",
+    "sz": 300,
+    "dec": 29244,
+    "st": 11722,
+    "dur": 152
+   }
+  ]
+ },
+ "responses": [
+  {
+   "t": 291,
+   "status": 200,
+   "type": "document",
+   "method": "GET",
+   "len": 0,
+   "ct": "text/html; charset=UTF-8",
+   "url": "https://ah-nah-trah.emmelleppi.me/"
+  },
+  {
+   "t": 384,
+   "status": 200,
+   "type": "script",
+   "method": "GET",
+   "len": 10937,
+   "ct": "application/javascript; charset=utf-8",
+   "url": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public"
+  },
+  {
+   "t": 587,
+   "status": 200,
+   "type": "script",
+   "method": "GET",
+   "len": 0,
+   "ct": "application/javascript; charset=UTF-8",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js"
+  },
+  {
+   "t": 2052,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 0,
+   "ct": "image/png",
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAAAXNSR0IArs4c6QAAIABJREFUeF50vYnOJFt2nXci58x/quHW7W5ZkCDA8HNJomjR7ImE4ecQ2RLllsFuitDwBhZF0xJFCxJHw4QHwDAMGCLspsi+Q1X9Y45hfGvtFRFF0wVcNu+NysyIE+fsYe211+5+4+//fH+9XbXFfNb2h3P78PjcPjy8tOf9sfV9326vNu3uZtu2q2U7nS/t4+NLe//w0l72xzabde31za69vt227XrZzudzu386tPunfXs5nFrf+nZ3tW2vbrZts5y30+XSHp8P7eFp3w7Hc2td315db/X5zWLWjqdL+/DA7z+355dD67rW3txdtW99/rpd7VZt/8S1p7p+bJf+0u6uNu319bat1/N2vrT28eFF93g4Xdqsa+31zbZdbVdts/b982xc5/7ms1l7++q6vbvbtevdqp"
+  },
+  {
+   "t": 2053,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 0,
+   "ct": "image/png",
+   "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAACpVJREFUWEfNV3l0VPUZvW/fZiaTTCBhWIIUNIQkbEFRsEVFVKpwsFQLBxC01aNQPaJ4tNYKCkda9RQBQVAsiBiUglbBpT1ItCKQhSVQiGGLmpVss8+bt7a/36QBDuDyny+Hk+G9yfzud+/97vcNg5/IxfxEcOBHARk7evQ410nNJuADGUqQYbkhLe3RoOu6uLYkv/bziv+UOg5fVnnwYNmPLfAHARldUjIu4OX/GIkbxbph9HABuI4LAoD+Iz/kt+PCcR04DuA4ziLAKas5UfeDQH0nkBHFQz51Xec6v1c120MRgRyQPtCB0wVi5PAiuK6DyqrDZwF1PYPrYnRxXnXph3uHfh9DlwRSVDDovoBPW+zPys4G48K1HYBhMHBgHm6deAPi8STGXFMC27EBF3BsG4cO12"
+  },
+  {
+   "t": 2655,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 225119,
+   "ct": "image/png",
+   "url": "blob:https://ah-nah-trah.emmelleppi.me/daf940ce-1c8a-4cdb-a723-ca0881de5d60"
+  },
+  {
+   "t": 11879,
+   "status": 304,
+   "type": "fetch",
+   "method": "GET",
+   "len": 0,
+   "ct": "",
+   "url": "https://ah-nah-trah.emmelleppi.me/"
+  }
+ ],
+ "console": [
+  "info: WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status",
+  "warn: Unknown feature level",
+  "warn: THREE.WebGPURenderer: WebGPU is not available, running under WebGL2 backend.",
+  "info: WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status"
+ ]
+}
