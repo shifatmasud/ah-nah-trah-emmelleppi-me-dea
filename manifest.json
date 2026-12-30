@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "7d7b015"
+  "commit": "0bae7c6"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-30T22:49:11.974Z",
+ "decodedAt": "2026-12-30T23:52:21.296Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -23,7 +23,7 @@
   "shape": "single hoisted bundle",
   "webgl": true,
   "webgpu": false,
-  "wasm": true
+  "wasm": false
  },
  "stages": [
   {
@@ -58,7 +58,8 @@
   },
   {
    "stage": "wasm",
-   "status": "done"
+   "status": "skipped",
+   "reason": "no WebAssembly found"
   },
   {
    "stage": "workers",
@@ -81,7 +82,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -94,12 +95,12 @@
  ],
  "counts": {
   "pages": 1,
-  "shippedFiles": 15,
-  "shippedBytes": 2415906,
-  "modules": 95,
-  "appModules": 94,
+  "shippedFiles": 41,
+  "shippedBytes": 5631781,
+  "modules": 93,
+  "appModules": 92,
   "vendorModules": 1,
-  "classes": 477,
+  "classes": 474,
   "glslStatic": 7,
   "wgslStatic": 25,
   "runtimeGlsl": 4,
@@ -124,28 +125,23 @@
   },
   {
    "path": "AGENTS.md",
-   "bytes": 2635,
+   "bytes": 2537,
    "purpose": "How to read this repo."
   },
   {
    "path": "dea.run.json",
-   "bytes": 2734,
+   "bytes": 2698,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2302,
+   "bytes": 2343,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
    "path": "modules/_analysis/toplevel.tsv",
    "bytes": 84646,
    "purpose": "Top-level declarations with byte offsets."
-  },
-  {
-   "path": "modules/_pretty/basis_transcoder-o4Hde_L7.pretty.js",
-   "bytes": 82561,
-   "purpose": "Whole shipped file, prettified (split at the size cap)."
   },
   {
    "path": "modules/_pretty/bench-D6Yba8-K.pretty.js",
@@ -568,21 +564,6 @@
    "purpose": "App module (prettified)."
   },
   {
-   "path": "modules/basis_transcoder-o4Hde_L7/_analysis/toplevel.tsv",
-   "bytes": 134,
-   "purpose": "Top-level declarations with byte offsets."
-  },
-  {
-   "path": "modules/basis_transcoder-o4Hde_L7/app/000_prelude.js",
-   "bytes": 82483,
-   "purpose": "App module (prettified)."
-  },
-  {
-   "path": "modules/basis_transcoder-o4Hde_L7/app/001_prelude_part1.js",
-   "bytes": 262,
-   "purpose": "App module (prettified)."
-  },
-  {
    "path": "modules/bench-D6Yba8-K/_analysis/toplevel.tsv",
    "bytes": 694,
    "purpose": "Top-level declarations with byte offsets."
@@ -629,7 +610,7 @@
   },
   {
    "path": "modules/class_inventory.md",
-   "bytes": 147676,
+   "bytes": 146976,
    "purpose": "Every class with fields and methods."
   },
   {
@@ -694,7 +675,7 @@
   },
   {
    "path": "modules/graph.json",
-   "bytes": 49106,
+   "bytes": 48403,
    "purpose": "Module graph: entry points, imports, exports, shader owners."
   },
   {
@@ -729,12 +710,12 @@
   },
   {
    "path": "modules/index.json",
-   "bytes": 25895,
+   "bytes": 25172,
    "purpose": "One line per module: purpose, size, files."
   },
   {
    "path": "modules/INDEX.tsv",
-   "bytes": 9071,
+   "bytes": 8815,
    "purpose": "Module index (TSV)."
   },
   {
@@ -779,12 +760,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3585,
+   "bytes": 3566,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3671,
+   "bytes": 3652,
    "purpose": "Human report."
   },
   {
@@ -799,7 +780,7 @@
   },
   {
    "path": "runtime/detect.json",
-   "bytes": 276,
+   "bytes": 277,
    "purpose": "Framework / bundler detection."
   },
   {
@@ -1089,7 +1070,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 5774,
+   "bytes": 18993,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1113,13 +1094,118 @@
    "purpose": "3 screenshots"
   },
   {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
-   "bytes": 57529,
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/audio.json",
+   "bytes": 602,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-VXdx5NbI.wasm",
-   "bytes": 527333,
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/bark.mp3",
+   "bytes": 3922,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_double.mp3",
+   "bytes": 8195,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_happy.mp3",
+   "bytes": 11016,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_longing.mp3",
+   "bytes": 10076,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_meow.mp3",
+   "bytes": 8508,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_mew.mp3",
+   "bytes": 10703,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/chicken.mp3",
+   "bytes": 9135,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/dog_bark.mp3",
+   "bytes": 3806,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/dog_tiny.mp3",
+   "bytes": 3493,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/duck_honk.mp3",
+   "bytes": 4120,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/horn.mp3",
+   "bytes": 7256,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/meow.mp3",
+   "bytes": 5391,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/music.m4a",
+   "bytes": 2007477,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_1.mp3",
+   "bytes": 3180,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_2.mp3",
+   "bytes": 3180,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_3.mp3",
+   "bytes": 3493,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_4.mp3",
+   "bytes": 3493,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_5.mp3",
+   "bytes": 3180,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_6.mp3",
+   "bytes": 3179,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_1.m4a",
+   "bytes": 513508,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_2.m4a",
+   "bytes": 513458,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/toy_squeak.mp3",
+   "bytes": 4863,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1143,6 +1229,11 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/fauna.webp",
+   "bytes": 61962,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
    "bytes": 1601806,
    "purpose": "Shipped file, byte for byte (raw)."
@@ -1153,8 +1244,28 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/noise/bluenoise64.bin",
+   "bytes": 16384,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
    "bytes": 9953,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/strand.webp",
+   "bytes": 46286,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/pebbles.ktx2",
+   "bytes": 529800,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/sets.json",
+   "bytes": 1071,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1186,16 +1297,6 @@
    "path": "vercel.json",
    "bytes": 314,
    "purpose": "Vercel import settings (build npm run build, output dist)."
-  },
-  {
-   "path": "wasm/basis_transcoder-VXdx5NbI.wat",
-   "bytes": 4830064,
-   "purpose": "WebAssembly disassembly (WAT)."
-  },
-  {
-   "path": "wasm/wasm.json",
-   "bytes": 3764,
-   "purpose": "WebAssembly binaries: imports, exports, memory, glue, language hints."
   }
  ]
 }

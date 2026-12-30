@@ -5,11 +5,11 @@
   "width": 1440,
   "height": 900
  },
- "elapsed": 22671,
+ "elapsed": 23434,
  "gotoErr": "",
  "pageHeight": 900,
  "afterLoad": {
-  "frames": 569,
+  "frames": 572,
   "draws": 0,
   "programs": 2
  },
@@ -136,7 +136,7 @@
   "programs": 2,
   "shaderCount": 4,
   "draws": 0,
-  "frames": 1206,
+  "frames": 1247,
   "dpfTail": [
    0,
    0,
@@ -220,40 +220,40 @@
  },
  "perf": {
   "nav": {
-   "dcl": 2554,
-   "load": 2554,
-   "transfer": 8085
+   "dcl": 2637,
+   "load": 2637,
+   "transfer": 8094
   },
   "res": [
    {
     "n": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
     "it": "script",
-    "sz": 476304,
+    "sz": 476638,
     "dec": 1601806,
-    "st": 290,
-    "dur": 273
+    "st": 323,
+    "dur": 314
    },
    {
     "n": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public",
     "it": "script",
-    "sz": 11237,
+    "sz": 11281,
     "dec": 36372,
-    "st": 290,
-    "dur": 36
+    "st": 324,
+    "dur": 81
    },
    {
     "n": "https://ah-nah-trah.emmelleppi.me/",
     "it": "fetch",
     "sz": 300,
     "dec": 29244,
-    "st": 11722,
-    "dur": 152
+    "st": 11819,
+    "dur": 159
    }
   ]
  },
  "responses": [
   {
-   "t": 291,
+   "t": 327,
    "status": 200,
    "type": "document",
    "method": "GET",
@@ -262,16 +262,16 @@
    "url": "https://ah-nah-trah.emmelleppi.me/"
   },
   {
-   "t": 384,
+   "t": 413,
    "status": 200,
    "type": "script",
    "method": "GET",
-   "len": 10937,
+   "len": 10981,
    "ct": "application/javascript; charset=utf-8",
    "url": "https://ah-nah-trah.emmelleppi.me/.netlify/scripts/hud?variant=public"
   },
   {
-   "t": 587,
+   "t": 665,
    "status": 200,
    "type": "script",
    "method": "GET",
@@ -280,7 +280,7 @@
    "url": "https://ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js"
   },
   {
-   "t": 2052,
+   "t": 2128,
    "status": 200,
    "type": "image",
    "method": "GET",
@@ -289,7 +289,7 @@
    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAAAXNSR0IArs4c6QAAIABJREFUeF50vYnOJFt2nXci58x/quHW7W5ZkCDA8HNJomjR7ImE4ecQ2RLllsFuitDwBhZF0xJFCxJHw4QHwDAMGCLspsi+Q1X9Y45hfGvtFRFF0wVcNu+NysyIE+fsYe211+5+4+//fH+9XbXFfNb2h3P78PjcPjy8tOf9sfV9326vNu3uZtu2q2U7nS/t4+NLe//w0l72xzabde31za69vt227XrZzudzu386tPunfXs5nFrf+nZ3tW2vbrZts5y30+XSHp8P7eFp3w7Hc2td315db/X5zWLWjqdL+/DA7z+355dD67rW3txdtW99/rpd7VZt/8S1p7p+bJf+0u6uNu319bat1/N2vrT28eFF93g4Xdqsa+31zbZdbVdts/b982xc5/7ms1l7++q6vbvbtevdqp"
   },
   {
-   "t": 2053,
+   "t": 2129,
    "status": 200,
    "type": "image",
    "method": "GET",
@@ -298,16 +298,16 @@
    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAACpVJREFUWEfNV3l0VPUZvW/fZiaTTCBhWIIUNIQkbEFRsEVFVKpwsFQLBxC01aNQPaJ4tNYKCkda9RQBQVAsiBiUglbBpT1ItCKQhSVQiGGLmpVss8+bt7a/36QBDuDyny+Hk+G9yfzud+/97vcNg5/IxfxEcOBHARk7evQ410nNJuADGUqQYbkhLe3RoOu6uLYkv/bziv+UOg5fVnnwYNmPLfAHARldUjIu4OX/GIkbxbph9HABuI4LAoD+Iz/kt+PCcR04DuA4ziLAKas5UfeDQH0nkBHFQz51Xec6v1c120MRgRyQPtCB0wVi5PAiuK6DyqrDZwF1PYPrYnRxXnXph3uHfh9DlwRSVDDovoBPW+zPys4G48K1HYBhMHBgHm6deAPi8STGXFMC27EBF3BsG4cO12"
   },
   {
-   "t": 2655,
+   "t": 2741,
    "status": 200,
    "type": "image",
    "method": "GET",
    "len": 225119,
    "ct": "image/png",
-   "url": "blob:https://ah-nah-trah.emmelleppi.me/daf940ce-1c8a-4cdb-a723-ca0881de5d60"
+   "url": "blob:https://ah-nah-trah.emmelleppi.me/ca81d180-e4b9-4ad4-9824-d90a9af6d5cb"
   },
   {
-   "t": 11879,
+   "t": 11989,
    "status": 304,
    "type": "fetch",
    "method": "GET",

@@ -28,13 +28,6 @@
    "modules": 69
   },
   {
-   "file": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
-   "format": "top-level",
-   "imports": [],
-   "dynamicImports": [],
-   "modules": 2
-  },
-  {
    "file": "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
    "format": "top-level",
    "imports": [],
@@ -42,18 +35,18 @@
    "modules": 1
   },
   {
-   "file": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
-   "format": "top-level",
-   "imports": [],
-   "dynamicImports": [],
-   "modules": 2
-  },
-  {
    "file": "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
    "format": "module-table",
    "imports": [],
    "dynamicImports": [],
    "modules": 11
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "format": "top-level",
+   "imports": [],
+   "dynamicImports": [],
+   "modules": 2
   },
   {
    "file": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
@@ -2525,67 +2518,11 @@
    "shaders": []
   },
   {
-   "id": "basis_transcoder-o4Hde_L7/app/000_prelude.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
-   "vendor": null,
-   "exports": [
-    "BASIS"
-   ],
-   "imports": [],
-   "shaders": []
-  },
-  {
-   "id": "basis_transcoder-o4Hde_L7/app/001_prelude_part1.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
-   "vendor": null,
-   "exports": [],
-   "imports": [
-    "basis_transcoder-o4Hde_L7/app/000_prelude.js"
-   ],
-   "shaders": []
-  },
-  {
    "id": "bloomKernel.worker-Cb1BET8z/app/000_prelude.js",
    "source": "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
    "vendor": null,
    "exports": [],
    "imports": [],
-   "shaders": []
-  },
-  {
-   "id": "boot.worker-D4X7Dhb9/app/000_prelude.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
-   "vendor": null,
-   "exports": [
-    "e",
-    "t",
-    "n",
-    "r",
-    "i"
-   ],
-   "imports": [
-    "boot.worker-D4X7Dhb9/app/001_a.js"
-   ],
-   "shaders": []
-  },
-  {
-   "id": "boot.worker-D4X7Dhb9/app/001_a.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
-   "vendor": null,
-   "exports": [
-    "a",
-    "o",
-    "s",
-    "c",
-    "l",
-    "u",
-    "d",
-    "f",
-    "p"
-   ],
-   "imports": [
-    "boot.worker-D4X7Dhb9/app/000_prelude.js"
-   ],
    "shaders": []
   },
   {
@@ -2674,6 +2611,42 @@
    "vendor": null,
    "exports": [],
    "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "boot.worker-D4X7Dhb9/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "vendor": null,
+   "exports": [
+    "e",
+    "t",
+    "n",
+    "r",
+    "i"
+   ],
+   "imports": [
+    "boot.worker-D4X7Dhb9/app/001_a.js"
+   ],
+   "shaders": []
+  },
+  {
+   "id": "boot.worker-D4X7Dhb9/app/001_a.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "vendor": null,
+   "exports": [
+    "a",
+    "o",
+    "s",
+    "c",
+    "l",
+    "u",
+    "d",
+    "f",
+    "p"
+   ],
+   "imports": [
+    "boot.worker-D4X7Dhb9/app/000_prelude.js"
+   ],
    "shaders": []
   },
   {

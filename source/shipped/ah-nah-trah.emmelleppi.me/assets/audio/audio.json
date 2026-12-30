@@ -1,0 +1,38 @@
+{
+	"quack": [
+		"quack_1.mp3",
+		"quack_2.mp3",
+		"quack_3.mp3",
+		"quack_4.mp3",
+		"quack_5.mp3",
+		"quack_6.mp3"
+	],
+	"gag": [
+		"horn.mp3",
+		"meow.mp3",
+		"bark.mp3",
+		"toy_squeak.mp3",
+		"dog_tiny.mp3",
+		"dog_bark.mp3",
+		"duck_honk.mp3",
+		"cat_meow.mp3",
+		"cat_happy.mp3",
+		"cat_longing.mp3",
+		"cat_double.mp3",
+		"cat_mew.mp3",
+		"chicken.mp3"
+	],
+	"music": "music.m4a",
+	"sea": {
+		"sea_small_waves_1": {
+			"file": "sea_small_waves_1.m4a",
+			"loopStart": 1,
+			"loopEnd": 41
+		},
+		"sea_small_waves_2": {
+			"file": "sea_small_waves_2.m4a",
+			"loopStart": 1,
+			"loopEnd": 41
+		}
+	}
+}

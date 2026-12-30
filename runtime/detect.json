@@ -8,10 +8,10 @@
  ],
  "bundler": "vite/rollup (ESM)",
  "shape": "single hoisted bundle",
- "jsFiles": 8,
- "firstPartyJs": 8,
+ "jsFiles": 7,
+ "firstPartyJs": 7,
  "webgl": true,
  "webgpu": false,
- "wasm": true,
+ "wasm": false,
  "generator": ""
 }

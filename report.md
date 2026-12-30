@@ -1,8 +1,8 @@
 # ah-nah-trah.emmelleppi.me decoded by DEA
 
 Source: https://ah-nah-trah.emmelleppi.me/  
-Collected: 2026-12-30T22:48:14.668Z  
-DEA run: 2026-12-30T22:49:11.966Z
+Collected: 2026-12-30T23:51:21.164Z  
+DEA run: 2026-12-30T23:52:21.288Z
 
 Client-side code only, as any visitor's browser receives it. No server code, no logins, nothing behind auth. Private study copy: do not publish or deploy.
 
@@ -11,43 +11,43 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 | Stage | Status | Details |
 |---|---|---|
 | collect | done | pages: 1, files: 2, blocked: 0, pending: 0 |
-| assets | done | candidates: 13, saved: 13, notFound: 0, tooBig: 0 |
+| assets | done | candidates: 76, saved: 39, notFound: 37, tooBig: 0, invalid: 0, missed: 39 |
 | sourcemaps | skipped | no public source maps |
-| detect | done | signals: [object Object], bundler: vite/rollup (ESM), shape: single hoisted bundle, jsFiles: 8, firstPartyJs: 8, webgl: true, webgpu: false, wasm: true, generator:  |
-| split | done | modules: 95, shaders: 32, runtimeShaders: 4, wgslStatic: 25, classes: 477 |
+| detect | done | signals: [object Object], bundler: vite/rollup (ESM), shape: single hoisted bundle, jsFiles: 7, firstPartyJs: 7, webgl: true, webgpu: false, wasm: false, generator:  |
+| split | done | modules: 93, shaders: 32, runtimeShaders: 4, wgslStatic: 25, classes: 474 |
 | tokens | done | tokens: 20, siteVars: 0, breakpoints: desktop, mobile |
 | webgpu | partial | no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only. mode: static-only, wgsl: 25 |
-| wasm | done | binaries: 1, wat: 1, runtimeInstances: 0, hints: C/C++ (Emscripten) |
+| wasm | skipped | no WebAssembly found |
 | workers | skipped | no workers, service workers or worklets |
 | audio | skipped | no Web Audio contexts created |
 | canvas | done | ops: 10677, offscreen: 0 |
 | dom | done | customElements: 0, shadowRoots: 0, iframes: 1 |
-| site | done | dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
+| site | done | dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
 | report | done | counts: [object Object] |
 | publish | done | repo: https://github.com/shifatmasud/ah-nah-trah-emmelleppi-me-dea, visibility: private |
 
 ## What the site is built with
 
 - **three.js** (library): REVISION / __THREE__
-- Bundler / format: vite/rollup (ESM); shape: single hoisted bundle; first-party JS files: 8
-- WebGL: yes; WebGPU: no (**static-only**: no WebGPU adapter on the runner; WGSL pulled from the JS); WebAssembly: yes
+- Bundler / format: vite/rollup (ESM); shape: single hoisted bundle; first-party JS files: 7
+- WebGL: yes; WebGPU: no (**static-only**: no WebGPU adapter on the runner; WGSL pulled from the JS); WebAssembly: no
 
 ## Collected
 
 - Pages: 1 (https://ah-nah-trah.emmelleppi.me/)
-- Shipped files: 15, 2.42 MB (JS 8, CSS 0)
-- Assets (images, fonts, media, models): 13, 0.78 MB
+- Shipped files: 41, 5.63 MB (JS 7, CSS 0)
+- Assets (images, fonts, media, models): 39, 3.99 MB
 
 ## Runtime per page
 
 | Page | Viewport | Title | Graphics contexts | Programs | Draw calls | Frames | Compiled shaders | Requests |
 |---|---|---|---|---|---|---|---|---|
-| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1206 | 4 | 7 |
-| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1183 | 4 | 6 |
+| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1247 | 4 | 7 |
+| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1190 | 4 | 6 |
 
 ## Code
 
-- Modules: 95 (see modules/INDEX.tsv). Classes found: 477.
+- Modules: 93 (see modules/INDEX.tsv). Classes found: 474.
 - Shaders from the code: 7 GLSL, 25 WGSL. Compiled at runtime: 4 GLSL, 0 WGSL.
 
 ## Layout

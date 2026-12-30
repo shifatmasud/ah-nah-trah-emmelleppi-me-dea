@@ -1,2 +1,0 @@
-1	57355	var	BASIS :CallExpression
-57357	171	IfStatement	if (typeof exports === 'object' && typeof module === 'object') module.exports 

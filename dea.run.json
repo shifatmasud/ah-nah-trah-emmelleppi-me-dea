@@ -1,6 +1,6 @@
 {
  "url": "https://ah-nah-trah.emmelleppi.me/",
- "at": "2026-12-30T22:49:11.967Z",
+ "at": "2026-12-30T23:52:21.289Z",
  "results": [
   {
    "stage": "collect",
@@ -16,10 +16,12 @@
    "stage": "assets",
    "ok": true,
    "status": "done",
-   "candidates": 13,
-   "saved": 13,
-   "notFound": 0,
-   "tooBig": 0
+   "candidates": 76,
+   "saved": 39,
+   "notFound": 37,
+   "tooBig": 0,
+   "invalid": 0,
+   "missed": 39
   },
   {
    "stage": "sourcemaps",
@@ -39,22 +41,22 @@
    ],
    "bundler": "vite/rollup (ESM)",
    "shape": "single hoisted bundle",
-   "jsFiles": 8,
-   "firstPartyJs": 8,
+   "jsFiles": 7,
+   "firstPartyJs": 7,
    "webgl": true,
    "webgpu": false,
-   "wasm": true,
+   "wasm": false,
    "generator": ""
   },
   {
    "stage": "split",
    "ok": true,
    "status": "done",
-   "modules": 95,
+   "modules": 93,
    "shaders": 32,
    "runtimeShaders": 4,
    "wgslStatic": 25,
-   "classes": 477,
+   "classes": 474,
    "note": ""
   },
   {
@@ -78,12 +80,8 @@
   {
    "stage": "wasm",
    "ok": true,
-   "status": "done",
-   "binaries": 1,
-   "wat": 1,
-   "runtimeInstances": 0,
-   "hints": "C/C++ (Emscripten)",
-   "note": ""
+   "skipped": true,
+   "note": "no WebAssembly found"
   },
   {
    "stage": "workers",
@@ -114,7 +112,7 @@
    "stage": "site",
    "ok": true,
    "status": "done",
-   "note": "dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "note": "dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "build": "npm run build",
    "output": "dist"
   },
@@ -124,12 +122,12 @@
    "status": "done",
    "counts": {
     "pages": 1,
-    "shippedFiles": 15,
-    "shippedBytes": 2415906,
-    "modules": 95,
-    "appModules": 94,
+    "shippedFiles": 41,
+    "shippedBytes": 5631781,
+    "modules": 93,
+    "appModules": 92,
     "vendorModules": 1,
-    "classes": 477,
+    "classes": 474,
     "glslStatic": 7,
     "wgslStatic": 25,
     "runtimeGlsl": 4,

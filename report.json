@@ -18,10 +18,12 @@
    "stage": "assets",
    "status": "done",
    "stats": {
-    "candidates": 13,
-    "saved": 13,
-    "notFound": 0,
-    "tooBig": 0
+    "candidates": 76,
+    "saved": 39,
+    "notFound": 37,
+    "tooBig": 0,
+    "invalid": 0,
+    "missed": 39
    }
   },
   {
@@ -43,11 +45,11 @@
     ],
     "bundler": "vite/rollup (ESM)",
     "shape": "single hoisted bundle",
-    "jsFiles": 8,
-    "firstPartyJs": 8,
+    "jsFiles": 7,
+    "firstPartyJs": 7,
     "webgl": true,
     "webgpu": false,
-    "wasm": true,
+    "wasm": false,
     "generator": ""
    }
   },
@@ -55,11 +57,11 @@
    "stage": "split",
    "status": "done",
    "stats": {
-    "modules": 95,
+    "modules": 93,
     "shaders": 32,
     "runtimeShaders": 4,
     "wgslStatic": 25,
-    "classes": 477
+    "classes": 474
    }
   },
   {
@@ -85,13 +87,9 @@
   },
   {
    "stage": "wasm",
-   "status": "done",
-   "stats": {
-    "binaries": 1,
-    "wat": 1,
-    "runtimeInstances": 0,
-    "hints": "C/C++ (Emscripten)"
-   }
+   "status": "skipped",
+   "reason": "no WebAssembly found",
+   "stats": {}
   },
   {
    "stage": "workers",
@@ -125,7 +123,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 16 files, 2.4 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "reason": "dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "stats": {
     "build": "npm run build",
     "output": "dist"
@@ -137,12 +135,12 @@
    "stats": {
     "counts": {
      "pages": 1,
-     "shippedFiles": 15,
-     "shippedBytes": 2415906,
-     "modules": 95,
-     "appModules": 94,
+     "shippedFiles": 41,
+     "shippedBytes": 5631781,
+     "modules": 93,
+     "appModules": 92,
      "vendorModules": 1,
-     "classes": 477,
+     "classes": 474,
      "glslStatic": 7,
      "wgslStatic": 25,
      "runtimeGlsl": 4,
@@ -173,16 +171,16 @@
   "shape": "single hoisted bundle",
   "webgl": true,
   "webgpu": false,
-  "wasm": true
+  "wasm": false
  },
  "counts": {
   "pages": 1,
-  "shippedFiles": 15,
-  "shippedBytes": 2415906,
-  "modules": 95,
-  "appModules": 94,
+  "shippedFiles": 41,
+  "shippedBytes": 5631781,
+  "modules": 93,
+  "appModules": 92,
   "vendorModules": 1,
-  "classes": 477,
+  "classes": 474,
   "glslStatic": 7,
   "wgslStatic": 25,
   "runtimeGlsl": 4,
