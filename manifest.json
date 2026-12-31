@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "1968f5d"
+  "commit": "721c4f8"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-31T01:06:30.872Z",
+ "decodedAt": "2026-12-31T01:13:32.789Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -82,7 +82,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 98 files, 114.1 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 113 files, 117.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -95,8 +95,8 @@
  ],
  "counts": {
   "pages": 1,
-  "shippedFiles": 97,
-  "shippedBytes": 114102434,
+  "shippedFiles": 112,
+  "shippedBytes": 116939586,
   "modules": 93,
   "appModules": 92,
   "vendorModules": 1,
@@ -130,12 +130,12 @@
   },
   {
    "path": "dea.run.json",
-   "bytes": 2762,
+   "bytes": 2765,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2339,
+   "bytes": 2341,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
@@ -760,12 +760,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3635,
+   "bytes": 3639,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3703,
+   "bytes": 3707,
    "purpose": "Human report."
   },
   {
@@ -810,7 +810,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6103,
+   "bytes": 6105,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -850,7 +850,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5802,
+   "bytes": 5800,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1070,7 +1070,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 37241,
+   "bytes": 42408,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1224,6 +1224,16 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duck/duck.bin.deflate",
+   "bytes": 703689,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duck/duck.gltf",
+   "bytes": 375162,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
    "bytes": 6276,
    "purpose": "Shipped file, byte for byte (raw)."
@@ -1309,6 +1319,11 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/BlueHour.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/coast-sdf.bin",
    "bytes": 208021,
    "purpose": "Shipped file, byte for byte (raw)."
@@ -1319,8 +1334,43 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ColdChrome.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/CrispAutumn.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/DarkAndSomber.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/HardBoost.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/LongBeachMorning.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/luts.json",
    "bytes": 790,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/MagicHour.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/NaturalBoost.bin",
+   "bytes": 143748,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1331,6 +1381,21 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.json",
    "bytes": 873,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/OrangeAndBlue.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/SoftBlackAndWhite.bin",
+   "bytes": 143748,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/Waves.bin",
+   "bytes": 143748,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1546,6 +1611,16 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/sets.json",
    "bytes": 1071,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/sediment.bin",
+   "bytes": 157325,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/terrain.json",
+   "bytes": 19748,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {

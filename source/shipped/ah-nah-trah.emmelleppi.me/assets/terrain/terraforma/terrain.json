@@ -1,0 +1,982 @@
+{
+	"generator": {
+		"name": "Terraforma",
+		"version": "0.1.0",
+		"seed": 64,
+		"params": {
+			"shape": {
+				"type": "rect",
+				"width": 64,
+				"depth": 64,
+				"radius": 32
+			},
+			"resolution": 1024,
+			"heightScale": 17.5,
+			"seaLevel": 0.62,
+			"terrain": {
+				"algorithm": "beach",
+				"seed": 64,
+				"scale": 0.55,
+				"octaves": 8,
+				"lacunarity": 2,
+				"gain": 0.5,
+				"offset": 0.3,
+				"ridgeSharpness": 2,
+				"derivativeDamping": 0.45,
+				"cellMode": "f2f1",
+				"duneDirection": 30,
+				"duneAsymmetry": 0.7,
+				"warp": 0.15,
+				"warpScale": 1,
+				"offsetX": 0,
+				"offsetY": 0,
+				"exponent": 1,
+				"invert": false,
+				"falloff": 0,
+				"falloffStart": 0.35,
+				"falloffCurve": 1,
+				"terraces": 0,
+				"terraceSharpness": 0.5,
+				"smooth": 12,
+				"beach": {
+					"direction": 93,
+					"shore": 0.5,
+					"curvature": -0.38,
+					"irregularity": 2,
+					"beachWidth": 10,
+					"beachSlope": 3.6,
+					"seabedSlope": 7,
+					"berm": 0,
+					"backHeight": 1.1,
+					"duneWidth": 2.3,
+					"dunes": 0.09,
+					"duneScale": 44.6,
+					"ripples": 0.057,
+					"rockAmount": 0.05,
+					"rockSize": 1.1,
+					"rockHeight": 0.9,
+					"rockSpread": 0.25,
+					"rockShore": 0.3,
+					"bottom": 11.5,
+					"shelfDepth": 3.7,
+					"dropSlope": 18,
+					"edgeMargin": 7,
+					"bar": 0.94,
+					"barDistance": 7.6,
+					"barDepth": 1.45,
+					"barWidth": 0.3,
+					"troughDepth": 1.15,
+					"rip": 0.52,
+					"ripPosition": 0.140625,
+					"ripWidth": 6,
+					"ripRise": 10,
+					"sandDepth": 2.35,
+					"profile": "break",
+					"floorDepth": 12.85,
+					"floorNoise": 1.41,
+					"shelfTop": 2,
+					"shelfInner": 11,
+					"nearshorePower": 1,
+					"breakAt": -22.3,
+					"breakTilt": 0.03,
+					"breakWave": 3.3,
+					"breakWavelength": 40,
+					"dropWidth": 9.3,
+					"megaripples": 0.09,
+					"megarippleWavelength": 12.3,
+					"ripDepth": 5.35,
+					"bay": 7.5,
+					"bayX": -18.05,
+					"bayWidth": 18.2,
+					"maxHeight": 4.5,
+					"plateauHeight": 1.9,
+					"plateauWidth": 5,
+					"duneToe": 13.85,
+					"duneToeTilt": 0.045,
+					"duneCrests": 0.67,
+					"duneCrestWavelength": 19,
+					"features": [
+						{
+							"type": "ridge",
+							"x": -17.2,
+							"z": 13.65,
+							"x2": -13.8,
+							"z2": -9.5,
+							"width": 6.25,
+							"heightStart": 0,
+							"heightEnd": 0,
+							"roughness": 0.25
+						},
+						{
+							"type": "stack",
+							"x": -22.8,
+							"z": -10,
+							"radius": 1.8,
+							"top": 0.35
+						},
+						{
+							"type": "islet",
+							"x": 14,
+							"z": -12.5,
+							"radius": 3,
+							"top": 3
+						},
+						{
+							"type": "reef",
+							"x": -2.5,
+							"z": -15.5,
+							"length": 7,
+							"width": 4.5,
+							"angle": 0,
+							"top": -0.7
+						},
+						{
+							"type": "boulder",
+							"x": 6.5,
+							"z": 5.2,
+							"radius": 0.9,
+							"height": 0.85
+						},
+						{
+							"type": "boulder",
+							"x": 8.6,
+							"z": 4.8,
+							"radius": 0.75,
+							"height": 0.7
+						},
+						{
+							"type": "boulder",
+							"x": 10.2,
+							"z": 7.2,
+							"radius": 0.55,
+							"height": 0.5
+						},
+						{
+							"type": "boulder",
+							"x": -7.5,
+							"z": -5.3,
+							"radius": 1.05,
+							"height": 1
+						},
+						{
+							"type": "boulder",
+							"x": -9.4,
+							"z": -3.3,
+							"radius": 0.6,
+							"height": 0.55
+						}
+					]
+				}
+			},
+			"coast": {
+				"seaSide": "-z",
+				"fillPits": true
+			},
+			"erosion": {
+				"fluvial": {
+					"enabled": false,
+					"resolution": 512,
+					"iterations": 60,
+					"strength": 0.5,
+					"uplift": 0.5,
+					"exponent": 0.45,
+					"diffusion": 0.15,
+					"detail": 0.7
+				},
+				"hydraulic": {
+					"enabled": false,
+					"method": "gpu",
+					"iterations": 300,
+					"rain": 0.5,
+					"evaporation": 0.02,
+					"capacity": 0.4,
+					"erosion": 0.5,
+					"deposition": 0.5,
+					"thermal": 0.35,
+					"talus": 36,
+					"density": 0.35,
+					"radius": 3,
+					"inertia": 0.05,
+					"lifetime": 30,
+					"dropCapacity": 4,
+					"dropErosion": 0.3,
+					"dropDeposition": 0.3,
+					"dropEvaporation": 0.012
+				},
+				"thermal": {
+					"enabled": false,
+					"iterations": 20,
+					"talus": 38,
+					"strength": 0.5
+				},
+				"runnels": {
+					"enabled": true,
+					"density": 0.07,
+					"from": 0.15,
+					"to": 1.95,
+					"strength": 0.12
+				}
+			},
+			"sun": {
+				"azimuth": 200,
+				"elevation": 48
+			},
+			"analysis": {
+				"aoRadius": 5,
+				"aoStrength": 1.1,
+				"shadowSoftness": 0.12,
+				"curvatureRadius": 0.39,
+				"curvatureGain": 8,
+				"flowGain": 1,
+				"underwaterDepth": 11,
+				"exposureDepth": 0.1,
+				"wetBand": 0.4,
+				"grassMinHeight": 1
+			},
+			"masks": {
+				"sand": {
+					"enabled": true,
+					"export": true,
+					"strength": 1,
+					"fill": true,
+					"heightMin": -1,
+					"heightMax": 1,
+					"heightFade": 0.05,
+					"slopeMin": 0,
+					"slopeMax": 90,
+					"slopeFade": 6,
+					"noise": 0.2
+				},
+				"grass": {
+					"enabled": true,
+					"export": true,
+					"strength": 1,
+					"fill": false,
+					"heightMin": 0.29,
+					"heightMax": 1,
+					"heightFade": 0.05,
+					"slopeMin": 0,
+					"slopeMax": 32,
+					"slopeFade": 5,
+					"noise": 0.4
+				},
+				"mountain": {
+					"enabled": false,
+					"export": true,
+					"strength": 1,
+					"fill": false,
+					"heightMin": 0.55,
+					"heightMax": 1,
+					"heightFade": 0.1,
+					"slopeMin": 0,
+					"slopeMax": 90,
+					"slopeFade": 6,
+					"noise": 0.8
+				},
+				"rock": {
+					"enabled": true,
+					"export": true,
+					"strength": 1,
+					"fill": false,
+					"heightMin": -0.5384615384615384,
+					"heightMax": 1,
+					"heightFade": 0.03,
+					"slopeMin": 35,
+					"slopeMax": 90,
+					"slopeFade": 3,
+					"noise": 0.25
+				},
+				"snow": {
+					"enabled": false,
+					"export": true,
+					"strength": 1,
+					"fill": false,
+					"heightMin": 0.6,
+					"heightMax": 1,
+					"heightFade": 0.05,
+					"slopeMin": 0,
+					"slopeMax": 40,
+					"slopeFade": 6,
+					"noise": 0.7
+				}
+			},
+			"mesh": {
+				"mode": "grid",
+				"gridRes": 256,
+				"maxError": 0.14,
+				"maxTriangles": 1000000,
+				"decimate": false,
+				"decimateRatio": 0.5,
+				"lockBorder": true,
+				"base": true,
+				"baseDepth": 4.5
+			}
+		}
+	},
+	"formatVersion": 3,
+	"units": "metres",
+	"axes": {
+		"up": "+Y",
+		"note": "Right-handed. The footprint is centred on the origin in XZ."
+	},
+	"datum": "water",
+	"seed": 64,
+	"footprint": {
+		"type": "rect",
+		"width": 64,
+		"depth": 64
+	},
+	"heightRange": 17.5,
+	"bounds": {
+		"min": [
+			-32,
+			-10.85,
+			-32
+		],
+		"max": [
+			32,
+			3.7184,
+			32
+		]
+	},
+	"water": {
+		"enabled": true,
+		"level": 0,
+		"fullDepth": 11,
+		"note": "The water surface is not part of the mesh: add a plane at y = level.",
+		"shallowColor": "#3fb7b0",
+		"deepColor": "#0f4f66"
+	},
+	"coast": {
+		"seaSide": "-z",
+		"datum": "water",
+		"waterLevel": 0,
+		"rangeBottom": -10.85,
+		"bottom": -10.85,
+		"top": 3.73,
+		"seawardEdge": {
+			"minDepth": 9.623,
+			"maxDepth": 10.85
+		},
+		"shorelineLength": 130.55,
+		"beachSlope": 0.2115,
+		"beachSlopeRatio": "1:4.7",
+		"shelfDepth": 3.7,
+		"shelfSlope": 0.1938,
+		"shelfSlopeRatio": "1:5.2",
+		"dropSlope": 1.1129,
+		"dropSlopeRatio": "1:0.9",
+		"bar": {
+			"crestDepth": 1.58,
+			"troughDepth": 1.578,
+			"relief": -0.002,
+			"lines": 577
+		},
+		"rip": null,
+		"features": [
+			{
+				"type": "ridge start",
+				"x": -17.2,
+				"z": 13.65,
+				"top": 2.377,
+				"at": [
+					-16.637,
+					16.712
+				]
+			},
+			{
+				"type": "ridge tip",
+				"x": -13.8,
+				"z": -9.5,
+				"top": 0.832,
+				"at": [
+					-14.175,
+					-7.938
+				]
+			},
+			{
+				"type": "stack",
+				"x": -22.8,
+				"z": -10,
+				"top": 1.196,
+				"at": [
+					-22.913,
+					-9.8
+				]
+			},
+			{
+				"type": "islet",
+				"x": 14,
+				"z": -12.5,
+				"top": 3.73,
+				"at": [
+					13.625,
+					-11.875
+				]
+			},
+			{
+				"type": "reef",
+				"x": -2.5,
+				"z": -15.5,
+				"top": 0.009,
+				"at": [
+					-1.25,
+					-15.188
+				]
+			},
+			{
+				"type": "boulder",
+				"x": 6.5,
+				"z": 5.2,
+				"top": 2.464,
+				"at": [
+					6.475,
+					5.3
+				]
+			},
+			{
+				"type": "boulder",
+				"x": 8.6,
+				"z": 4.8,
+				"top": 2.245,
+				"at": [
+					8.6,
+					4.862
+				]
+			},
+			{
+				"type": "boulder",
+				"x": 10.2,
+				"z": 7.2,
+				"top": 2.201,
+				"at": [
+					10.212,
+					7.275
+				]
+			},
+			{
+				"type": "boulder",
+				"x": -7.5,
+				"z": -5.3,
+				"top": 1.391,
+				"at": [
+					-7.237,
+					-5.162
+				]
+			},
+			{
+				"type": "boulder",
+				"x": -9.4,
+				"z": -3.3,
+				"top": 0.778,
+				"at": [
+					-9.313,
+					-3.212
+				]
+			}
+		],
+		"sediment": {
+			"unit": "m",
+			"beach": {
+				"min": 0,
+				"p5": 0.405,
+				"p25": 0.66,
+				"p50": 0.734,
+				"p75": 0.942,
+				"p95": 0.988,
+				"max": 1.05
+			},
+			"land": {
+				"min": 0,
+				"p5": 0.801,
+				"p25": 1.043,
+				"p50": 1.5,
+				"p75": 1.899,
+				"p95": 2.681,
+				"max": 2.755
+			},
+			"deepSeabed": {
+				"min": 0,
+				"p5": 0.316,
+				"p25": 0.412,
+				"p50": 0.56,
+				"p75": 0.684,
+				"p95": 0.764,
+				"max": 0.856
+			},
+			"note": "beach: 0 … 1.2 m above the water; land: higher; deep seabed: below -8 m; rock excluded."
+		},
+		"walls": {
+			"left": {
+				"x": -32,
+				"profile": [
+					{
+						"z": -32,
+						"y": -9.623
+					},
+					{
+						"z": -28,
+						"y": -4.086
+					},
+					{
+						"z": -24,
+						"y": -2.825
+					},
+					{
+						"z": -20,
+						"y": -2.544
+					},
+					{
+						"z": -16,
+						"y": -2.248
+					},
+					{
+						"z": -12,
+						"y": -1.675
+					},
+					{
+						"z": -8,
+						"y": -1.403
+					},
+					{
+						"z": -4,
+						"y": -0.953
+					},
+					{
+						"z": 0,
+						"y": -0.413
+					},
+					{
+						"z": 4,
+						"y": 0.111
+					},
+					{
+						"z": 8,
+						"y": 0.639
+					},
+					{
+						"z": 12,
+						"y": 2.424
+					},
+					{
+						"z": 16,
+						"y": 2.772
+					},
+					{
+						"z": 20,
+						"y": 3.144
+					},
+					{
+						"z": 24,
+						"y": 3.236
+					},
+					{
+						"z": 28,
+						"y": 3.001
+					},
+					{
+						"z": 32,
+						"y": 2.662
+					}
+				]
+			},
+			"right": {
+				"x": 32,
+				"profile": [
+					{
+						"z": -32,
+						"y": -10.85
+					},
+					{
+						"z": -28,
+						"y": -10.641
+					},
+					{
+						"z": -24,
+						"y": -6.098
+					},
+					{
+						"z": -20,
+						"y": -3.044
+					},
+					{
+						"z": -16,
+						"y": -2.582
+					},
+					{
+						"z": -12,
+						"y": -1.95
+					},
+					{
+						"z": -8,
+						"y": -1.504
+					},
+					{
+						"z": -4,
+						"y": -0.735
+					},
+					{
+						"z": 0,
+						"y": 0.125
+					},
+					{
+						"z": 4,
+						"y": 0.779
+					},
+					{
+						"z": 8,
+						"y": 1.321
+					},
+					{
+						"z": 12,
+						"y": 1.899
+					},
+					{
+						"z": 16,
+						"y": 2.458
+					},
+					{
+						"z": 20,
+						"y": 2.482
+					},
+					{
+						"z": 24,
+						"y": 2.93
+					},
+					{
+						"z": 28,
+						"y": 3.194
+					},
+					{
+						"z": 32,
+						"y": 3.15
+					}
+				]
+			},
+			"maxDifferenceAboveWater": 0.682
+		},
+		"inlandPits": [],
+		"pitsFilled": true,
+		"note": "Depths are metres of water. Slopes are averaged over the cross-shore lines (perpendicular to the sea side), each one the height difference over the horizontal distance between the first crossings of the two depths coming from the sea; lines crossing rock are left out: beach between −1 and +1 m, shelf from −shelfDepth to −1 m, drop-off from 0.5 m above the floor to −shelfDepth."
+	},
+	"sun": {
+		"azimuth": 200,
+		"elevation": 48,
+		"direction": [
+			-0.2289,
+			0.7431,
+			-0.6288
+		],
+		"note": "Unit vector pointing towards the sun; the shadow layer was computed for it."
+	},
+	"heightmap": {
+		"width": 1025,
+		"height": 1025,
+		"cellSize": 0.0625,
+		"note": "Resolution every layer was computed at. Use the 16-bit file for geometry, never the 8-bit height layer.",
+		"file": "heightmap16.r16",
+		"format": "r16",
+		"endianness": "little",
+		"cornerAligned": true,
+		"row0": "-z",
+		"col0": "-x",
+		"min": -10.85,
+		"max": 3.72961,
+		"decode": "y = min + value / 65535 * (max - min)"
+	},
+	"bedrock": null,
+	"meshes": {
+		"terrain": {
+			"node": "Terrain",
+			"vertices": 66049,
+			"triangles": 131072,
+			"indexed": true,
+			"topology": "grid",
+			"decimated": false,
+			"maxError": 0.36115,
+			"meanError": 0.00219,
+			"errorNote": "Vertical distance in metres between the mesh and the bilinear heightmap, measured at every heightmap sample.",
+			"uv": "TEXCOORD_0 is planar: u = x / width + 0.5, v = z / depth + 0.5. Image row 0 is v = 0 (do not flip Y).",
+			"normals": "smooth surface normals sampled from the heightmap",
+			"layerStorage": "textures"
+		},
+		"base": null
+	},
+	"layers": [
+		{
+			"layer": "sand",
+			"kind": "mask",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Coverage of the sand material.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_0.png",
+				"channel": "R",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "grass",
+			"kind": "mask",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Coverage of the grass material. Also usable as grass-blade density: 0 on rock (rock > 0.5) and under water.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_0.png",
+				"channel": "G",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "rock",
+			"kind": "mask",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Coverage of the rock material.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_0.png",
+				"channel": "B",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "ao",
+			"kind": "analysis",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Ambient occlusion as visibility: 1 = fully open, 0 = fully occluded. Multiply ambient light by it.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_0.png",
+				"channel": "A",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "flow",
+			"kind": "analysis",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Accumulated water runoff (multiple-flow-direction, log scale): 0 = none, 1 = main channels. 0 under water.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_1.png",
+				"channel": "R",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "flowDirX",
+			"kind": "analysis",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "X component of the unit flow direction (outflow-weighted mean of the downhill neighbours), stored as 0.5 + 0.5 · dx. (0.5, 0.5) with flowDirZ = no flow.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_1.png",
+				"channel": "G",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "flowDirZ",
+			"kind": "analysis",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Z component of the unit flow direction, stored as 0.5 + 0.5 · dz. (0.5, 0.5) with flowDirX = no flow.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_1.png",
+				"channel": "B",
+				"width": 1025,
+				"height": 1025
+			}
+		},
+		{
+			"layer": "curvature",
+			"kind": "analysis",
+			"range": [
+				0,
+				1
+			],
+			"meaning": "Curvature κ = −∇²h of the heightfield smoothed at `smoothing` metres: 0.5 = flat, above 0.5 convex (crests), below 0.5 concave (hollows).",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_layers_1.png",
+				"channel": "A",
+				"width": 1025,
+				"height": 1025
+			},
+			"unit": "1/m",
+			"smoothing": 0.2496,
+			"kref": 0.5008,
+			"decode": "κ = (value − 0.5) · 2 · 0.5008 (1/m), clamped at ±0.5008"
+		},
+		{
+			"layer": "sedimentDepth",
+			"kind": "analysis",
+			"unit": "m",
+			"range": [
+				0,
+				2.75557
+			],
+			"meaning": "Thickness of loose material (sand, deposits) over the bedrock, in metres.",
+			"vertexAttribute": null,
+			"texture": {
+				"file": "terrain_sediment.r16",
+				"channel": "R",
+				"width": 1025,
+				"height": 1025,
+				"format": "r16",
+				"endianness": "little",
+				"decode": "m = value / 65535 * 2.75557"
+			}
+		}
+	],
+	"layerTextures": {
+		"files": [
+			{
+				"file": "terrain_layers_0.png",
+				"width": 1025,
+				"height": 1025,
+				"channels": [
+					"sand",
+					"grass",
+					"rock",
+					"ao"
+				]
+			},
+			{
+				"file": "terrain_layers_1.png",
+				"width": 1025,
+				"height": 1025,
+				"channels": [
+					"flow",
+					"flowDirX",
+					"flowDirZ",
+					"curvature"
+				]
+			}
+		],
+		"encoding": "PNG RGBA, 8 bits per channel, linear data (not sRGB), straight alpha (never premultiplied): up to four layers per file in R, G, B, A. Unused colour channels are 0, an unused alpha is 255. Load without premultiplying alpha (ImageBitmap premultiplyAlpha: \"none\"; three.js TextureLoader / GLTFLoader do this).",
+		"sampling": "Corner-aligned like the mesh grid: texel i sits exactly at u = i / (width - 1). For exact values sample at uvTex = uv * (size - 1) / size + 0.5 / size per axis (size = width for u, height for v); plain uv is off by half a texel. Bilinear filtering, clamp to edge, no Y flip."
+	},
+	"material": {
+		"note": "Layered material as previewed in Terraforma. Start from the base layer, then mix each layer in blendOrder over the result using its mask (see `layers`, by name) as the blend factor. Masks are independent 0–1 coverages: they do not sum to 1.",
+		"base": "dirt",
+		"blendOrder": [
+			"sand",
+			"grass",
+			"mountain",
+			"rock",
+			"snow"
+		],
+		"textureProjection": "World-space planar on XZ: uv = position.xz / (tileSize * textureScale). Rock and mountain are triplanar in the tool.",
+		"textureScale": 1,
+		"layers": [
+			{
+				"layer": "dirt",
+				"maskExported": null,
+				"enabled": true,
+				"textureSet": "aerial_beach_01",
+				"textureSource": "https://polyhaven.com/a/aerial_beach_01",
+				"tileSize": 26,
+				"tint": "#ffffff",
+				"normalStrength": 1.7
+			},
+			{
+				"layer": "sand",
+				"maskExported": true,
+				"enabled": true,
+				"textureSet": "aerial_beach_01",
+				"textureSource": "https://polyhaven.com/a/aerial_beach_01",
+				"tileSize": 8.6,
+				"tint": "#ffffff",
+				"normalStrength": 1.7
+			},
+			{
+				"layer": "grass",
+				"maskExported": true,
+				"enabled": true,
+				"textureSet": "aerial_grass_rock",
+				"textureSource": "https://polyhaven.com/a/aerial_grass_rock",
+				"tileSize": 8.55,
+				"tint": "#ffffff",
+				"normalStrength": 1.5
+			},
+			{
+				"layer": "mountain",
+				"maskExported": false,
+				"enabled": false,
+				"textureSet": "seaside_rock",
+				"textureSource": "https://polyhaven.com/a/seaside_rock",
+				"tileSize": 2.4,
+				"tint": "#ffffff",
+				"normalStrength": 1
+			},
+			{
+				"layer": "rock",
+				"maskExported": true,
+				"enabled": true,
+				"textureSet": "seaside_rock",
+				"textureSource": "https://polyhaven.com/a/seaside_rock",
+				"tileSize": 3.7,
+				"tint": "#ffffff",
+				"normalStrength": 2.05
+			},
+			{
+				"layer": "snow",
+				"maskExported": false,
+				"enabled": false,
+				"textureSet": "snow_02",
+				"textureSource": "https://polyhaven.com/a/snow_02",
+				"tileSize": 20,
+				"tint": "#ffffff",
+				"normalStrength": 1
+			}
+		],
+		"lighting": {
+			"ao": "multiply ambient light by the ao layer",
+			"shadow": "optionally multiply direct light by the shadow layer instead of using a shadow map",
+			"underwater": "tint the ground towards the water colour by the underwater layer"
+		}
+	},
+	"bakedTextures": {
+		"resolution": 2048,
+		"embeddedInGlb": false,
+		"files": [
+			"terrain_albedo.png",
+			"terrain_normal.png"
+		],
+		"albedoContainsLighting": false,
+		"normalSpace": "object",
+		"baseColor": "sRGB albedo of the composited layers: no lighting, no AO, no shadow, no water tint",
+		"normal": "Full object-space surface normal, not relative to any vertex normal: R = X, G = Z, B = Y (up), each stored as 0.5 + 0.5 · n; Y is clamped to ≥ 0.05. Sample by world XZ (same layout as TEXCOORD_0, centred texels) without tangents.",
+		"orm": null
+	},
+	"binEncoding": "med-planes",
+	"sedimentEncoding": "sqrt8"
+}

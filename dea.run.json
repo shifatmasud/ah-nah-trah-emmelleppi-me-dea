@@ -1,6 +1,6 @@
 {
  "url": "https://ah-nah-trah.emmelleppi.me/",
- "at": "2026-12-31T01:06:30.863Z",
+ "at": "2026-12-31T01:13:32.779Z",
  "results": [
   {
    "stage": "collect",
@@ -16,15 +16,15 @@
    "stage": "assets",
    "ok": true,
    "status": "done",
-   "candidates": 118,
-   "saved": 95,
-   "notFound": 23,
+   "candidates": 135,
+   "saved": 110,
+   "notFound": 25,
    "tooBig": 0,
    "invalid": 0,
-   "variants": 52,
+   "variants": 63,
    "variantMissed": 0,
    "capturedInvalid": 0,
-   "missed": 31
+   "missed": 33
   },
   {
    "stage": "sourcemaps",
@@ -115,7 +115,7 @@
    "stage": "site",
    "ok": true,
    "status": "done",
-   "note": "dist/: 1 page(s), 98 files, 114.1 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "note": "dist/: 1 page(s), 113 files, 117.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "build": "npm run build",
    "output": "dist"
   },
@@ -125,8 +125,8 @@
    "status": "done",
    "counts": {
     "pages": 1,
-    "shippedFiles": 97,
-    "shippedBytes": 114102434,
+    "shippedFiles": 112,
+    "shippedBytes": 116939586,
     "modules": 93,
     "appModules": 92,
     "vendorModules": 1,
