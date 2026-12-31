@@ -1,0 +1,15 @@
+{
+	"version": 3,
+	"channels": [
+		"macro",
+		"meso",
+		"clump",
+		"micro"
+	],
+	"mean": [
+		0.6174,
+		0.6094,
+		0.6037,
+		0.6925
+	]
+}

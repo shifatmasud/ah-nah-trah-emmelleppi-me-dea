@@ -1,8 +1,8 @@
 # ah-nah-trah.emmelleppi.me decoded by DEA
 
 Source: https://ah-nah-trah.emmelleppi.me/  
-Collected: 2026-12-30T23:51:21.164Z  
-DEA run: 2026-12-30T23:52:21.288Z
+Collected: 2026-12-31T00:26:27.421Z  
+DEA run: 2026-12-31T00:27:23.008Z
 
 Client-side code only, as any visitor's browser receives it. No server code, no logins, nothing behind auth. Private study copy: do not publish or deploy.
 
@@ -11,18 +11,18 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 | Stage | Status | Details |
 |---|---|---|
 | collect | done | pages: 1, files: 2, blocked: 0, pending: 0 |
-| assets | done | candidates: 76, saved: 39, notFound: 37, tooBig: 0, invalid: 0, missed: 39 |
+| assets | partial | 20 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest. candidates: 117, saved: 57, notFound: 60, tooBig: 0, invalid: 0, variants: 34, variantMissed: 20, capturedInvalid: 0, missed: 68 |
 | sourcemaps | skipped | no public source maps |
 | detect | done | signals: [object Object], bundler: vite/rollup (ESM), shape: single hoisted bundle, jsFiles: 7, firstPartyJs: 7, webgl: true, webgpu: false, wasm: false, generator:  |
 | split | done | modules: 93, shaders: 32, runtimeShaders: 4, wgslStatic: 25, classes: 474 |
 | tokens | done | tokens: 20, siteVars: 0, breakpoints: desktop, mobile |
-| webgpu | partial | no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only. mode: static-only, wgsl: 25 |
+| webgpu | done | no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS. mode: static-only, wgsl: 25 |
 | wasm | skipped | no WebAssembly found |
 | workers | skipped | no workers, service workers or worklets |
 | audio | skipped | no Web Audio contexts created |
 | canvas | done | ops: 10677, offscreen: 0 |
 | dom | done | customElements: 0, shadowRoots: 0, iframes: 1 |
-| site | done | dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
+| site | done | dist/: 1 page(s), 60 files, 25.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
 | report | done | counts: [object Object] |
 | publish | done | repo: https://github.com/shifatmasud/ah-nah-trah-emmelleppi-me-dea, visibility: private |
 
@@ -35,15 +35,15 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 ## Collected
 
 - Pages: 1 (https://ah-nah-trah.emmelleppi.me/)
-- Shipped files: 41, 5.63 MB (JS 7, CSS 0)
-- Assets (images, fonts, media, models): 39, 3.99 MB
+- Shipped files: 59, 25.24 MB (JS 7, CSS 0)
+- Assets (images, fonts, media, models): 57, 23.61 MB
 
 ## Runtime per page
 
 | Page | Viewport | Title | Graphics contexts | Programs | Draw calls | Frames | Compiled shaders | Requests |
 |---|---|---|---|---|---|---|---|---|
-| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1247 | 4 | 7 |
-| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1190 | 4 | 6 |
+| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1203 | 4 | 7 |
+| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1148 | 4 | 6 |
 
 ## Code
 

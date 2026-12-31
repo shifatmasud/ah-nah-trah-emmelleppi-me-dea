@@ -16,14 +16,18 @@
   },
   {
    "stage": "assets",
-   "status": "done",
+   "status": "partial",
+   "reason": "20 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest",
    "stats": {
-    "candidates": 76,
-    "saved": 39,
-    "notFound": 37,
+    "candidates": 117,
+    "saved": 57,
+    "notFound": 60,
     "tooBig": 0,
     "invalid": 0,
-    "missed": 39
+    "variants": 34,
+    "variantMissed": 20,
+    "capturedInvalid": 0,
+    "missed": 68
    }
   },
   {
@@ -78,8 +82,8 @@
   },
   {
    "stage": "webgpu",
-   "status": "partial",
-   "reason": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only",
+   "status": "done",
+   "reason": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS",
    "stats": {
     "mode": "static-only",
     "wgsl": 25
@@ -123,7 +127,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "reason": "dist/: 1 page(s), 60 files, 25.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "stats": {
     "build": "npm run build",
     "output": "dist"
@@ -135,8 +139,8 @@
    "stats": {
     "counts": {
      "pages": 1,
-     "shippedFiles": 41,
-     "shippedBytes": 5631781,
+     "shippedFiles": 59,
+     "shippedBytes": 25244942,
      "modules": 93,
      "appModules": 92,
      "vendorModules": 1,
@@ -175,8 +179,8 @@
  },
  "counts": {
   "pages": 1,
-  "shippedFiles": 41,
-  "shippedBytes": 5631781,
+  "shippedFiles": 59,
+  "shippedBytes": 25244942,
   "modules": 93,
   "appModules": 92,
   "vendorModules": 1,

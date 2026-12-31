@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "0bae7c6"
+  "commit": "688add0"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-30T23:52:21.296Z",
+ "decodedAt": "2026-12-31T00:27:23.027Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -32,7 +32,8 @@
   },
   {
    "stage": "assets",
-   "status": "done"
+   "status": "partial",
+   "reason": "20 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest"
   },
   {
    "stage": "sourcemaps",
@@ -53,8 +54,8 @@
   },
   {
    "stage": "webgpu",
-   "status": "partial",
-   "reason": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS only"
+   "status": "done",
+   "reason": "no WebGPU adapter on the runner (adapter available); WGSL extracted statically from JS"
   },
   {
    "stage": "wasm",
@@ -82,7 +83,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 42 files, 5.7 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 60 files, 25.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -95,8 +96,8 @@
  ],
  "counts": {
   "pages": 1,
-  "shippedFiles": 41,
-  "shippedBytes": 5631781,
+  "shippedFiles": 59,
+  "shippedBytes": 25244942,
   "modules": 93,
   "appModules": 92,
   "vendorModules": 1,
@@ -130,12 +131,12 @@
   },
   {
    "path": "dea.run.json",
-   "bytes": 2698,
+   "bytes": 2863,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2343,
+   "bytes": 2441,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
@@ -760,12 +761,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3566,
+   "bytes": 3737,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3652,
+   "bytes": 3790,
    "purpose": "Human report."
   },
   {
@@ -810,7 +811,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6104,
+   "bytes": 6102,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -850,7 +851,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5805,
+   "bytes": 5800,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1070,7 +1071,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 18993,
+   "bytes": 29303,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1234,13 +1235,83 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_mediterranean.json",
+   "bytes": 123,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_mediterranean.ktx2",
+   "bytes": 1879951,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.json",
+   "bytes": 117,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.ktx2",
+   "bytes": 1902106,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.json",
+   "bytes": 120,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.ktx2",
+   "bytes": 1947254,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.json",
+   "bytes": 114,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.ktx2",
+   "bytes": 1858856,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam.json",
+   "bytes": 133,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam.ktx2",
+   "bytes": 1942484,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/index-BcxRKVxj.js",
    "bytes": 1601806,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/coast-sdf.bin",
+   "bytes": 208021,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/coast-sdf.json",
+   "bytes": 3147,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/luts.json",
    "bytes": 790,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.bin",
+   "bytes": 438241,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.json",
+   "bytes": 873,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1266,6 +1337,26 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/sets.json",
    "bytes": 1071,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2",
+   "bytes": 747683,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2",
+   "bytes": 2895252,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal_1k.ktx2",
+   "bytes": 1185206,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal.ktx2",
+   "bytes": 4603480,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {

@@ -1,0 +1,66 @@
+{
+	"N": 256,
+	"activeRows": 185,
+	"warmTime": 40,
+	"format": "rgba32f",
+	"compression": "deflate-raw",
+	"inputs": {
+		"terrain": "f5550bac",
+		"smoothing": 2,
+		"size": 64,
+		"waveHeight": 0.39,
+		"direction": -12,
+		"period": 10,
+		"cf": 0.019,
+		"breakThreshold": 0.155,
+		"waves": [
+			[
+				1,
+				0,
+				0.62,
+				0
+			],
+			[
+				0.86,
+				-7.5,
+				0.48,
+				1.7
+			],
+			[
+				1.17,
+				6.5,
+				0.45,
+				3.9
+			],
+			[
+				0.72,
+				-14,
+				0.3,
+				5.1
+			]
+		],
+		"scale": 0.34,
+		"solver": {
+			"N": 256,
+			"g": 9.81,
+			"dry": 0.0001,
+			"epsU": 0.015,
+			"spongeNorth": 20,
+			"spongeSide": 10,
+			"spongeRate": 2.2,
+			"brkSpan": 0.23,
+			"brkTau": 0.7,
+			"maxDepth": 6.5,
+			"dtMax": 0.01,
+			"maxSubsteps": 4
+		}
+	},
+	"stats": {
+		"maxEta": 1.198,
+		"minEta": -0.529,
+		"maxRunupZb": 1.192,
+		"maxSpd": 4.02,
+		"maxBrk": 1
+	},
+	"baked": "2026-12-16"
+}
