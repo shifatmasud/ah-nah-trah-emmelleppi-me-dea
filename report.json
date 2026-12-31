@@ -18,15 +18,15 @@
    "stage": "assets",
    "status": "done",
    "stats": {
-    "candidates": 135,
-    "saved": 110,
-    "notFound": 25,
+    "candidates": 141,
+    "saved": 112,
+    "notFound": 29,
     "tooBig": 0,
     "invalid": 0,
     "variants": 63,
     "variantMissed": 0,
     "capturedInvalid": 0,
-    "missed": 33
+    "missed": 37
    }
   },
   {
@@ -48,11 +48,11 @@
     ],
     "bundler": "vite/rollup (ESM)",
     "shape": "single hoisted bundle",
-    "jsFiles": 7,
-    "firstPartyJs": 7,
+    "jsFiles": 8,
+    "firstPartyJs": 8,
     "webgl": true,
     "webgpu": false,
-    "wasm": false,
+    "wasm": true,
     "generator": ""
    }
   },
@@ -60,11 +60,11 @@
    "stage": "split",
    "status": "done",
    "stats": {
-    "modules": 93,
+    "modules": 95,
     "shaders": 32,
     "runtimeShaders": 4,
     "wgslStatic": 25,
-    "classes": 474
+    "classes": 477
    }
   },
   {
@@ -90,9 +90,13 @@
   },
   {
    "stage": "wasm",
-   "status": "skipped",
-   "reason": "no WebAssembly found",
-   "stats": {}
+   "status": "done",
+   "stats": {
+    "binaries": 1,
+    "wat": 1,
+    "runtimeInstances": 0,
+    "hints": "C/C++ (Emscripten)"
+   }
   },
   {
    "stage": "workers",
@@ -126,7 +130,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 113 files, 117.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "reason": "dist/: 1 page(s), 115 files, 117.6 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "stats": {
     "build": "npm run build",
     "output": "dist"
@@ -138,12 +142,12 @@
    "stats": {
     "counts": {
      "pages": 1,
-     "shippedFiles": 112,
-     "shippedBytes": 116939586,
-     "modules": 93,
-     "appModules": 92,
+     "shippedFiles": 114,
+     "shippedBytes": 117524448,
+     "modules": 95,
+     "appModules": 94,
      "vendorModules": 1,
-     "classes": 474,
+     "classes": 477,
      "glslStatic": 7,
      "wgslStatic": 25,
      "runtimeGlsl": 4,
@@ -174,16 +178,16 @@
   "shape": "single hoisted bundle",
   "webgl": true,
   "webgpu": false,
-  "wasm": false
+  "wasm": true
  },
  "counts": {
   "pages": 1,
-  "shippedFiles": 112,
-  "shippedBytes": 116939586,
-  "modules": 93,
-  "appModules": 92,
+  "shippedFiles": 114,
+  "shippedBytes": 117524448,
+  "modules": 95,
+  "appModules": 94,
   "vendorModules": 1,
-  "classes": 474,
+  "classes": 477,
   "glslStatic": 7,
   "wgslStatic": 25,
   "runtimeGlsl": 4,

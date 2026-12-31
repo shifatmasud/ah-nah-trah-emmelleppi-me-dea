@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "721c4f8"
+  "commit": "3326467"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-31T01:13:32.789Z",
+ "decodedAt": "2026-12-31T01:18:14.550Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -23,7 +23,7 @@
   "shape": "single hoisted bundle",
   "webgl": true,
   "webgpu": false,
-  "wasm": false
+  "wasm": true
  },
  "stages": [
   {
@@ -58,8 +58,7 @@
   },
   {
    "stage": "wasm",
-   "status": "skipped",
-   "reason": "no WebAssembly found"
+   "status": "done"
   },
   {
    "stage": "workers",
@@ -82,7 +81,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 113 files, 117.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 115 files, 117.6 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -95,12 +94,12 @@
  ],
  "counts": {
   "pages": 1,
-  "shippedFiles": 112,
-  "shippedBytes": 116939586,
-  "modules": 93,
-  "appModules": 92,
+  "shippedFiles": 114,
+  "shippedBytes": 117524448,
+  "modules": 95,
+  "appModules": 94,
   "vendorModules": 1,
-  "classes": 474,
+  "classes": 477,
   "glslStatic": 7,
   "wgslStatic": 25,
   "runtimeGlsl": 4,
@@ -125,23 +124,28 @@
   },
   {
    "path": "AGENTS.md",
-   "bytes": 2537,
+   "bytes": 2635,
    "purpose": "How to read this repo."
   },
   {
    "path": "dea.run.json",
-   "bytes": 2765,
+   "bytes": 2836,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2341,
+   "bytes": 2300,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
    "path": "modules/_analysis/toplevel.tsv",
    "bytes": 84646,
    "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/_pretty/basis_transcoder-o4Hde_L7.pretty.js",
+   "bytes": 82561,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
   },
   {
    "path": "modules/_pretty/bench-D6Yba8-K.pretty.js",
@@ -564,6 +568,21 @@
    "purpose": "App module (prettified)."
   },
   {
+   "path": "modules/basis_transcoder-o4Hde_L7/_analysis/toplevel.tsv",
+   "bytes": 134,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/basis_transcoder-o4Hde_L7/app/000_prelude.js",
+   "bytes": 82483,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/basis_transcoder-o4Hde_L7/app/001_prelude_part1.js",
+   "bytes": 262,
+   "purpose": "App module (prettified)."
+  },
+  {
    "path": "modules/bench-D6Yba8-K/_analysis/toplevel.tsv",
    "bytes": 694,
    "purpose": "Top-level declarations with byte offsets."
@@ -610,7 +629,7 @@
   },
   {
    "path": "modules/class_inventory.md",
-   "bytes": 146976,
+   "bytes": 147676,
    "purpose": "Every class with fields and methods."
   },
   {
@@ -675,7 +694,7 @@
   },
   {
    "path": "modules/graph.json",
-   "bytes": 48403,
+   "bytes": 49106,
    "purpose": "Module graph: entry points, imports, exports, shader owners."
   },
   {
@@ -710,12 +729,12 @@
   },
   {
    "path": "modules/index.json",
-   "bytes": 25172,
+   "bytes": 25895,
    "purpose": "One line per module: purpose, size, files."
   },
   {
    "path": "modules/INDEX.tsv",
-   "bytes": 8815,
+   "bytes": 9071,
    "purpose": "Module index (TSV)."
   },
   {
@@ -760,12 +779,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3639,
+   "bytes": 3695,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3707,
+   "bytes": 3751,
    "purpose": "Human report."
   },
   {
@@ -780,7 +799,7 @@
   },
   {
    "path": "runtime/detect.json",
-   "bytes": 277,
+   "bytes": 276,
    "purpose": "Framework / bundler detection."
   },
   {
@@ -810,7 +829,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6105,
+   "bytes": 6104,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -850,7 +869,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5800,
+   "bytes": 5802,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1070,7 +1089,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 42408,
+   "bytes": 43612,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1206,6 +1225,16 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/toy_squeak.mp3",
    "bytes": 4863,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-o4Hde_L7.js",
+   "bytes": 57529,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/basis_transcoder-VXdx5NbI.wasm",
+   "bytes": 527333,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1652,6 +1681,16 @@
    "path": "vercel.json",
    "bytes": 314,
    "purpose": "Vercel import settings (build npm run build, output dist)."
+  },
+  {
+   "path": "wasm/basis_transcoder-VXdx5NbI.wat",
+   "bytes": 4830064,
+   "purpose": "WebAssembly disassembly (WAT)."
+  },
+  {
+   "path": "wasm/wasm.json",
+   "bytes": 3764,
+   "purpose": "WebAssembly binaries: imports, exports, memory, glue, language hints."
   }
  ]
 }

@@ -4759,3 +4759,24 @@
   - gaitInfo()  [359b]
   - runInfo()  [568b]
   - update(e, t, n)  [651b]
+
+## ExceptionInfo  (basis_transcoder-o4Hde_L7.js byte 7670, 915 bytes)
+  - constructor(excPtr)  [58b]
+  - set_type(type)  [43b]
+  - get_type()  [41b]
+  - set_destructor(destructor)  [61b]
+  - get_destructor()  [47b]
+  - set_caught(caught)  [63b]
+  - get_caught()  [42b]
+  - set_rethrown(rethrown)  [73b]
+  - get_rethrown()  [44b]
+  - init(type, destructor)  [99b]
+  - set_adjusted_ptr(adjustedPtr)  [66b]
+  - get_adjusted_ptr()  [50b]
+  - get_exception_ptr()  [207b]
+
+## InternalError extends Error  (basis_transcoder-o4Hde_L7.js byte 54795, 97 bytes)
+  - constructor(message)  [62b]
+
+## BindingError extends Error  (basis_transcoder-o4Hde_L7.js byte 54953, 95 bytes)
+  - constructor(message)  [61b]

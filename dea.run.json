@@ -1,6 +1,6 @@
 {
  "url": "https://ah-nah-trah.emmelleppi.me/",
- "at": "2026-12-31T01:13:32.779Z",
+ "at": "2026-12-31T01:18:14.542Z",
  "results": [
   {
    "stage": "collect",
@@ -16,15 +16,15 @@
    "stage": "assets",
    "ok": true,
    "status": "done",
-   "candidates": 135,
-   "saved": 110,
-   "notFound": 25,
+   "candidates": 141,
+   "saved": 112,
+   "notFound": 29,
    "tooBig": 0,
    "invalid": 0,
    "variants": 63,
    "variantMissed": 0,
    "capturedInvalid": 0,
-   "missed": 33
+   "missed": 37
   },
   {
    "stage": "sourcemaps",
@@ -44,22 +44,22 @@
    ],
    "bundler": "vite/rollup (ESM)",
    "shape": "single hoisted bundle",
-   "jsFiles": 7,
-   "firstPartyJs": 7,
+   "jsFiles": 8,
+   "firstPartyJs": 8,
    "webgl": true,
    "webgpu": false,
-   "wasm": false,
+   "wasm": true,
    "generator": ""
   },
   {
    "stage": "split",
    "ok": true,
    "status": "done",
-   "modules": 93,
+   "modules": 95,
    "shaders": 32,
    "runtimeShaders": 4,
    "wgslStatic": 25,
-   "classes": 474,
+   "classes": 477,
    "note": ""
   },
   {
@@ -83,8 +83,12 @@
   {
    "stage": "wasm",
    "ok": true,
-   "skipped": true,
-   "note": "no WebAssembly found"
+   "status": "done",
+   "binaries": 1,
+   "wat": 1,
+   "runtimeInstances": 0,
+   "hints": "C/C++ (Emscripten)",
+   "note": ""
   },
   {
    "stage": "workers",
@@ -115,7 +119,7 @@
    "stage": "site",
    "ok": true,
    "status": "done",
-   "note": "dist/: 1 page(s), 113 files, 117.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "note": "dist/: 1 page(s), 115 files, 117.6 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "build": "npm run build",
    "output": "dist"
   },
@@ -125,12 +129,12 @@
    "status": "done",
    "counts": {
     "pages": 1,
-    "shippedFiles": 112,
-    "shippedBytes": 116939586,
-    "modules": 93,
-    "appModules": 92,
+    "shippedFiles": 114,
+    "shippedBytes": 117524448,
+    "modules": 95,
+    "appModules": 94,
     "vendorModules": 1,
-    "classes": 474,
+    "classes": 477,
     "glslStatic": 7,
     "wgslStatic": 25,
     "runtimeGlsl": 4,
