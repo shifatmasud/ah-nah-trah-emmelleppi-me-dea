@@ -1,8 +1,8 @@
 # ah-nah-trah.emmelleppi.me decoded by DEA
 
 Source: https://ah-nah-trah.emmelleppi.me/  
-Collected: 2026-12-31T00:44:52.109Z  
-DEA run: 2026-12-31T00:46:02.512Z
+Collected: 2026-12-31T00:54:13.431Z  
+DEA run: 2026-12-31T00:55:09.828Z
 
 Client-side code only, as any visitor's browser receives it. No server code, no logins, nothing behind auth. Private study copy: do not publish or deploy.
 
@@ -11,7 +11,7 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 | Stage | Status | Details |
 |---|---|---|
 | collect | done | pages: 1, files: 2, blocked: 0, pending: 0 |
-| assets | partial | 18 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest. candidates: 138, saved: 95, notFound: 43, tooBig: 0, invalid: 0, variants: 70, variantMissed: 18, capturedInvalid: 0, missed: 51 |
+| assets | done | candidates: 120, saved: 95, notFound: 25, tooBig: 0, invalid: 0, variants: 52, variantMissed: 0, capturedInvalid: 0, missed: 33 |
 | sourcemaps | skipped | no public source maps |
 | detect | done | signals: [object Object], bundler: vite/rollup (ESM), shape: single hoisted bundle, jsFiles: 7, firstPartyJs: 7, webgl: true, webgpu: false, wasm: false, generator:  |
 | split | done | modules: 93, shaders: 32, runtimeShaders: 4, wgslStatic: 25, classes: 474 |
@@ -42,8 +42,8 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 
 | Page | Viewport | Title | Graphics contexts | Programs | Draw calls | Frames | Compiled shaders | Requests |
 |---|---|---|---|---|---|---|---|---|
-| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1245 | 4 | 7 |
-| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1186 | 4 | 6 |
+| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1203 | 4 | 7 |
+| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1148 | 4 | 6 |
 
 ## Code
 

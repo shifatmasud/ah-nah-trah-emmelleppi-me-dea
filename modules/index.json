@@ -830,6 +830,28 @@
    "purpose": "defines e, t, n, r, i, a, ..."
   },
   {
+   "module": "boot.worker-D4X7Dhb9/app/000_prelude.js",
+   "files": [
+    "boot.worker-D4X7Dhb9/app/000_prelude.js"
+   ],
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "bytes": 953,
+   "lines": 52,
+   "vendor": null,
+   "purpose": "defines e, t, n, r, i"
+  },
+  {
+   "module": "boot.worker-D4X7Dhb9/app/001_a.js",
+   "files": [
+    "boot.worker-D4X7Dhb9/app/001_a.js"
+   ],
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
+   "bytes": 5477,
+   "lines": 283,
+   "vendor": null,
+   "purpose": "defines a, o, s, c, l, u, ..."
+  },
+  {
    "module": "duckSfx.worker-BFila2q6/app/000_msand.js",
    "files": [
     "duckSfx.worker-BFila2q6/app/000_msand.js"
@@ -949,28 +971,6 @@
    "lines": 1,
    "vendor": null,
    "purpose": "top-level code"
-  },
-  {
-   "module": "boot.worker-D4X7Dhb9/app/000_prelude.js",
-   "files": [
-    "boot.worker-D4X7Dhb9/app/000_prelude.js"
-   ],
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
-   "bytes": 953,
-   "lines": 52,
-   "vendor": null,
-   "purpose": "defines e, t, n, r, i"
-  },
-  {
-   "module": "boot.worker-D4X7Dhb9/app/001_a.js",
-   "files": [
-    "boot.worker-D4X7Dhb9/app/001_a.js"
-   ],
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/boot.worker-D4X7Dhb9.js",
-   "bytes": 5477,
-   "lines": 283,
-   "vendor": null,
-   "purpose": "defines a, o, s, c, l, u, ..."
   },
   {
    "module": "report-DLd-97k6/app/000_prelude.js",

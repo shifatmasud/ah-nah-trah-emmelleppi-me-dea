@@ -1,7 +1,7 @@
 {
  "origin": "https://ah-nah-trah.emmelleppi.me",
  "url": "https://ah-nah-trah.emmelleppi.me/",
- "collectedAt": "2026-12-31T00:44:52.109Z",
+ "collectedAt": "2026-12-31T00:54:13.431Z",
  "pages": {
   "https://ah-nah-trah.emmelleppi.me/": {
    "tag": "home",
@@ -14,7 +14,7 @@
     "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
     "content-encoding": "br",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Thu, 31 Dec 2026 00:44:53 GMT",
+    "date": "Thu, 31 Dec 2026 00:54:14 GMT",
     "etag": "W/\"41c5e5eaa9b7ab55d53a7e2475322491-ssl\"",
     "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
     "referrer-policy": "strict-origin-when-cross-origin",
@@ -23,7 +23,7 @@
     "vary": "Accept-Encoding",
     "x-content-type-options": "nosniff",
     "x-frame-options": "SAMEORIGIN",
-    "x-nf-request-id": "01MB4RX41B1HSKQ7EFCA323HAY"
+    "x-nf-request-id": "01MB4SE7TWDK1APD7JC75P8PQK"
    }
   }
  },
@@ -44,21 +44,11 @@
    "sourcemapHeader": "",
    "firstParty": true
   },
-  "https://ah-nah-trah.emmelleppi.me/favicon.ico": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon.ico",
-   "type": "asset",
-   "ct": "image/vnd.microsoft.icon",
-   "bytes": 10962,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
-  "https://ah-nah-trah.emmelleppi.me/icon-192.png": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/icon-192.png",
+  "https://ah-nah-trah.emmelleppi.me/favicon-32.png": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon-32.png",
    "type": "asset",
    "ct": "image/png",
-   "bytes": 19019,
+   "bytes": 3235,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -74,11 +64,21 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/favicon-32.png": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon-32.png",
+  "https://ah-nah-trah.emmelleppi.me/icon-192.png": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/icon-192.png",
    "type": "asset",
    "ct": "image/png",
-   "bytes": 3235,
+   "bytes": 19019,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/favicon.ico": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/favicon.ico",
+   "type": "asset",
+   "ct": "image/vnd.microsoft.icon",
+   "bytes": 10962,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -134,21 +134,21 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/noise/bluenoise64.bin": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/noise/bluenoise64.bin",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 16384,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/terrain/pebbles.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/pebbles.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
    "bytes": 529800,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/noise/bluenoise64.bin": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/noise/bluenoise64.bin",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 16384,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -194,16 +194,6 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.bin": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.bin",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 438241,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/lut/coast-sdf.bin": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/coast-sdf.bin",
    "type": "asset",
@@ -214,11 +204,11 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
+  "https://ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.bin": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/lut/ocean2d-init.bin",
    "type": "asset",
-   "ct": "application/javascript; charset=UTF-8",
-   "bytes": 4659,
+   "ct": "application/octet-stream",
+   "bytes": 438241,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -234,11 +224,11 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+  "https://ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/bloomKernel.worker-Cb1BET8z.js",
    "type": "asset",
    "ct": "application/javascript; charset=UTF-8",
-   "bytes": 6276,
+   "bytes": 4659,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -249,6 +239,16 @@
    "type": "asset",
    "ct": "application/javascript; charset=UTF-8",
    "bytes": 6447,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/duckSfx.worker-BFila2q6.js",
+   "type": "asset",
+   "ct": "application/javascript; charset=UTF-8",
+   "bytes": 6276,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -284,16 +284,6 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 1947254,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.ktx2",
    "type": "asset",
@@ -314,11 +304,11 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.json": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.json",
+  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_porous_surf.ktx2",
    "type": "asset",
-   "ct": "application/json",
-   "bytes": 117,
+   "ct": "application/octet-stream",
+   "bytes": 1947254,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -334,16 +324,6 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.json": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.json",
-   "type": "asset",
-   "ct": "application/json",
-   "bytes": 114,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_mediterranean.json": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_mediterranean.json",
    "type": "asset",
@@ -354,11 +334,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.json": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_wispy.json",
    "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 2895252,
+   "ct": "application/json",
+   "bytes": 114,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.json": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam_plateau.json",
+   "type": "asset",
+   "ct": "application/json",
+   "bytes": 117,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -374,16 +364,6 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 747683,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal.ktx2",
    "type": "asset",
@@ -394,31 +374,41 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_3.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_3.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2",
    "type": "asset",
-   "ct": "audio/mpeg",
-   "bytes": 3493,
+   "ct": "application/octet-stream",
+   "bytes": 2895252,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
-   "via": "scan"
+   "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_4.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_4.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2",
    "type": "asset",
-   "ct": "audio/mpeg",
-   "bytes": 3493,
+   "ct": "application/octet-stream",
+   "bytes": 747683,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
-   "via": "scan"
+   "via": "variant"
   },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_1.mp3": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_1.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
    "bytes": 3180,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_3.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_3.mp3",
+   "type": "asset",
+   "ct": "audio/mpeg",
+   "bytes": 3493,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -434,31 +424,21 @@
    "asset": true,
    "via": "scan"
   },
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_4.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_4.mp3",
+   "type": "asset",
+   "ct": "audio/mpeg",
+   "bytes": 3493,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/quack_6.mp3": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/quack_6.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
    "bytes": 3179,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/meow.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/meow.mp3",
-   "type": "asset",
-   "ct": "audio/mpeg",
-   "bytes": 5391,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/horn.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/horn.mp3",
-   "type": "asset",
-   "ct": "audio/mpeg",
-   "bytes": 7256,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -474,11 +454,21 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/bark.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/bark.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/horn.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/horn.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
-   "bytes": 3922,
+   "bytes": 7256,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/meow.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/meow.mp3",
+   "type": "asset",
+   "ct": "audio/mpeg",
+   "bytes": 5391,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -494,16 +484,6 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/dog_tiny.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/dog_tiny.mp3",
-   "type": "asset",
-   "ct": "audio/mpeg",
-   "bytes": 3493,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "scan"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/dog_bark.mp3": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/dog_bark.mp3",
    "type": "asset",
@@ -514,21 +494,21 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_longing.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_longing.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/dog_tiny.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/dog_tiny.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
-   "bytes": 10076,
+   "bytes": 3493,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_happy.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_happy.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/bark.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/bark.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
-   "bytes": 11016,
+   "bytes": 3922,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -554,21 +534,21 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/chicken.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/chicken.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_longing.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_longing.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
-   "bytes": 9135,
+   "bytes": 10076,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_double.mp3": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_double.mp3",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_happy.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_happy.mp3",
    "type": "asset",
    "ct": "audio/mpeg",
-   "bytes": 8195,
+   "bytes": 11016,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -584,6 +564,16 @@
    "asset": true,
    "via": "scan"
   },
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/chicken.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/chicken.mp3",
+   "type": "asset",
+   "ct": "audio/mpeg",
+   "bytes": 9135,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/music.m4a": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/music.m4a",
    "type": "asset",
@@ -594,15 +584,15 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_luma.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/audio/cat_double.mp3": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/cat_double.mp3",
    "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 251560,
+   "ct": "audio/mpeg",
+   "bytes": 8195,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
-   "via": "variant"
+   "via": "scan"
   },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_2.m4a": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_2.m4a",
@@ -614,6 +604,16 @@
    "asset": true,
    "via": "scan"
   },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_albedo.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_albedo.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 403633,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
   "https://ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_1.m4a": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/audio/sea_small_waves_1.m4a",
    "type": "asset",
@@ -624,21 +624,11 @@
    "asset": true,
    "via": "scan"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_luma.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_luma.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 881640,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_albedo.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_albedo.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 403633,
+   "bytes": 251560,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -664,21 +654,31 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_luma.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 250992,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_albedo.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_albedo.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
    "bytes": 4854301,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_luma.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 881640,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_albedo.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_albedo.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 1571671,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -694,21 +694,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_luma.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_luma.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 877942,
+   "bytes": 250992,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_albedo.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_albedo.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_luma.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1571671,
+   "bytes": 877942,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -734,31 +734,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_luma.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 902669,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_luma.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 261144,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_albedo.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_albedo.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
    "bytes": 4719432,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_luma.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 902669,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -774,11 +764,11 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_luma.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_luma.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_luma.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 919076,
+   "bytes": 261144,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -789,6 +779,16 @@
    "type": "asset",
    "ct": "application/octet-stream",
    "bytes": 4413600,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_luma.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_luma.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 919076,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -814,21 +814,11 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_eac.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_eac.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_bc5.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_bc5.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1365752,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_bc5.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_bc5.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 1383217,
+   "bytes": 5122696,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -844,21 +834,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_bc5.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_bc5.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_bc5.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_bc5.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 5122696,
+   "bytes": 1383217,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_bc5.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_bc5.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_eac.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_eac.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1352414,
+   "bytes": 1365752,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -874,16 +864,6 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_eac.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_eac.ktx2",
-   "type": "asset",
-   "ct": "application/octet-stream",
-   "bytes": 1273289,
-   "sourcemapHeader": "",
-   "firstParty": true,
-   "asset": true,
-   "via": "variant"
-  },
   "https://ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_normal_eac.ktx2": {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_normal_eac.ktx2",
    "type": "asset",
@@ -894,21 +874,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_bc5.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_bc5.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_bc5.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_bc5.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1375210,
+   "bytes": 1352414,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_eac.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_eac.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_eac.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_eac.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1347559,
+   "bytes": 1273289,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -934,21 +914,31 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_eac.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_eac.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_bc5.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_bc5.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1369216,
+   "bytes": 1375210,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_bc5.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_bc5.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_eac.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_eac.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 1378331,
+   "bytes": 1347559,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_eac.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_eac.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 5399256,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -964,11 +954,21 @@
    "asset": true,
    "via": "variant"
   },
-  "https://ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_eac.ktx2": {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_eac.ktx2",
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_eac.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_eac.ktx2",
    "type": "asset",
    "ct": "application/octet-stream",
-   "bytes": 5399256,
+   "bytes": 1369216,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "variant"
+  },
+  "https://ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_bc5.ktx2": {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_bc5.ktx2",
+   "type": "asset",
+   "ct": "application/octet-stream",
+   "bytes": 1378331,
    "sourcemapHeader": "",
    "firstParty": true,
    "asset": true,
@@ -1058,8 +1058,8 @@
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/terrain.json",
-   "why": "scan",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/duck.gltf",
+   "why": "scan-base",
    "reason": "not-found-404"
   },
   {
@@ -1073,8 +1073,8 @@
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/duck.gltf",
-   "why": "scan-base",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/terrain.json",
+   "why": "scan",
    "reason": "not-found-404"
   },
   {
@@ -1098,13 +1098,8 @@
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/layers0.bin",
-   "why": "scan-base",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/layers1.bin",
-   "why": "scan-base",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/layers1.bin",
+   "why": "scan",
    "reason": "not-found-404"
   },
   {
@@ -1113,8 +1108,13 @@
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/layers1.bin",
-   "why": "scan",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/layers1.bin",
+   "why": "scan-base",
+   "reason": "not-found-404"
+  },
+  {
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/layers0.bin",
+   "why": "scan-base",
    "reason": "not-found-404"
   },
   {
@@ -1128,13 +1128,13 @@
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/.css",
-   "why": "scan",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/.css",
+   "why": "scan-base",
    "reason": "not-found-404"
   },
   {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/.css",
-   "why": "scan-base",
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/.css",
+   "why": "scan",
    "reason": "not-found-404"
   },
   {
@@ -1144,11 +1144,6 @@
   },
   {
    "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/report-DLd-97k6.js",
-   "why": "scan-base",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/assets/bench-D6Yba8-K.js",
    "why": "scan-base",
    "reason": "not-found-404"
   },
@@ -1163,98 +1158,13 @@
    "reason": "not-found-404"
   },
   {
+   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/assets/bench-D6Yba8-K.js",
+   "why": "scan-base",
+   "reason": "not-found-404"
+  },
+  {
    "url": "https://ah-nah-trah.emmelleppi.me/assets/assets/report-DLd-97k6.js",
    "why": "scan",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_beach_01_1k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_beach_01_2k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_beach_01_1k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_beach_01_2k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_grass_rock_1k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/damp_beach_sand_02_1k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/aerial_grass_rock_2k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/damp_beach_sand_02_2k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/damp_beach_sand_02_1k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/damp_beach_sand_02_2k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/rock_01_1k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/rock_01_2k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/rock_01_1k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/rock_01_2k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/seaside_rock_1k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/seaside_rock_2k_luma.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/seaside_rock_1k_albedo.ktx2",
-   "why": "variant",
-   "reason": "not-found-404"
-  },
-  {
-   "url": "https://ah-nah-trah.emmelleppi.me/assets/audio/terrain/seaside_rock_2k_albedo.ktx2",
-   "why": "variant",
    "reason": "not-found-404"
   }
  ]

@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "840102c"
+  "commit": "31c34f0"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-31T00:46:02.522Z",
+ "decodedAt": "2026-12-31T00:55:09.837Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -32,8 +32,7 @@
   },
   {
    "stage": "assets",
-   "status": "partial",
-   "reason": "18 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest"
+   "status": "done"
   },
   {
    "stage": "sourcemaps",
@@ -131,12 +130,12 @@
   },
   {
    "path": "dea.run.json",
-   "bytes": 2865,
+   "bytes": 2762,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2443,
+   "bytes": 2339,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
@@ -761,12 +760,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3740,
+   "bytes": 3635,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3793,
+   "bytes": 3703,
    "purpose": "Human report."
   },
   {
@@ -811,7 +810,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6104,
+   "bytes": 6102,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -851,7 +850,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5805,
+   "bytes": 5800,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1071,7 +1070,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 40291,
+   "bytes": 37491,
    "purpose": "URL -> file map of everything collected."
   },
   {

@@ -1,6 +1,6 @@
 {
  "url": "https://ah-nah-trah.emmelleppi.me/",
- "at": "2026-12-31T00:46:02.512Z",
+ "at": "2026-12-31T00:55:09.828Z",
  "results": [
   {
    "stage": "collect",
@@ -15,17 +15,16 @@
   {
    "stage": "assets",
    "ok": true,
-   "status": "partial",
-   "candidates": 138,
+   "status": "done",
+   "candidates": 120,
    "saved": 95,
-   "notFound": 43,
+   "notFound": 25,
    "tooBig": 0,
    "invalid": 0,
-   "variants": 70,
-   "variantMissed": 18,
+   "variants": 52,
+   "variantMissed": 0,
    "capturedInvalid": 0,
-   "missed": 51,
-   "note": "18 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest"
+   "missed": 33
   },
   {
    "stage": "sourcemaps",

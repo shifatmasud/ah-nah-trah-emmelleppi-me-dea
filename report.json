@@ -16,18 +16,17 @@
   },
   {
    "stage": "assets",
-   "status": "partial",
-   "reason": "18 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest",
+   "status": "done",
    "stats": {
-    "candidates": 138,
+    "candidates": 120,
     "saved": 95,
-    "notFound": 43,
+    "notFound": 25,
     "tooBig": 0,
     "invalid": 0,
-    "variants": 70,
-    "variantMissed": 18,
+    "variants": 52,
+    "variantMissed": 0,
     "capturedInvalid": 0,
-    "missed": 51
+    "missed": 33
    }
   },
   {
