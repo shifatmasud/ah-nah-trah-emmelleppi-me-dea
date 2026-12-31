@@ -56,15 +56,6 @@
    "modules": 11
   },
   {
-   "file": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
-   "format": "top-level",
-   "imports": [
-    "./index-BcxRKVxj.js"
-   ],
-   "dynamicImports": [],
-   "modules": 3
-  },
-  {
    "file": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
    "format": "top-level",
    "imports": [
@@ -72,6 +63,15 @@
    ],
    "dynamicImports": [],
    "modules": 2
+  },
+  {
+   "file": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
+   "format": "top-level",
+   "imports": [
+    "./index-BcxRKVxj.js"
+   ],
+   "dynamicImports": [],
+   "modules": 3
   }
  ],
  "nodes": [
@@ -2677,6 +2677,27 @@
    "shaders": []
   },
   {
+   "id": "report-DLd-97k6/app/000_prelude.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "vendor": null,
+   "exports": [
+    "r",
+    "i"
+   ],
+   "imports": [],
+   "shaders": []
+  },
+  {
+   "id": "report-DLd-97k6/app/001_a.js",
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "vendor": null,
+   "exports": [],
+   "imports": [
+    "report-DLd-97k6/app/000_prelude.js"
+   ],
+   "shaders": []
+  },
+  {
    "id": "bench-D6Yba8-K/app/000_prelude.js",
    "source": "https://ah-nah-trah.emmelleppi.me/assets/bench-D6Yba8-K.js",
    "vendor": null,
@@ -2724,27 +2745,6 @@
    ],
    "imports": [
     "bench-D6Yba8-K/app/000_prelude.js"
-   ],
-   "shaders": []
-  },
-  {
-   "id": "report-DLd-97k6/app/000_prelude.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
-   "vendor": null,
-   "exports": [
-    "r",
-    "i"
-   ],
-   "imports": [],
-   "shaders": []
-  },
-  {
-   "id": "report-DLd-97k6/app/001_a.js",
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
-   "vendor": null,
-   "exports": [],
-   "imports": [
-    "report-DLd-97k6/app/000_prelude.js"
    ],
    "shaders": []
   }

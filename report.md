@@ -1,8 +1,8 @@
 # ah-nah-trah.emmelleppi.me decoded by DEA
 
 Source: https://ah-nah-trah.emmelleppi.me/  
-Collected: 2026-12-31T01:17:17.166Z  
-DEA run: 2026-12-31T01:18:14.541Z
+Collected: 2026-12-31T01:26:33.017Z  
+DEA run: 2026-12-31T01:27:34.770Z
 
 Client-side code only, as any visitor's browser receives it. No server code, no logins, nothing behind auth. Private study copy: do not publish or deploy.
 
@@ -11,7 +11,7 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 | Stage | Status | Details |
 |---|---|---|
 | collect | done | pages: 1, files: 2, blocked: 0, pending: 0 |
-| assets | done | candidates: 141, saved: 112, notFound: 29, tooBig: 0, invalid: 0, variants: 63, variantMissed: 0, capturedInvalid: 0, missed: 37 |
+| assets | done | candidates: 152, saved: 122, notFound: 30, tooBig: 0, invalid: 0, variants: 63, variantMissed: 0, capturedInvalid: 0, missed: 38 |
 | sourcemaps | skipped | no public source maps |
 | detect | done | signals: [object Object], bundler: vite/rollup (ESM), shape: single hoisted bundle, jsFiles: 8, firstPartyJs: 8, webgl: true, webgpu: false, wasm: true, generator:  |
 | split | done | modules: 95, shaders: 32, runtimeShaders: 4, wgslStatic: 25, classes: 477 |
@@ -22,7 +22,7 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 | audio | skipped | no Web Audio contexts created |
 | canvas | done | ops: 10677, offscreen: 0 |
 | dom | done | customElements: 0, shadowRoots: 0, iframes: 1 |
-| site | done | dist/: 1 page(s), 115 files, 117.6 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
+| site | done | dist/: 1 page(s), 125 files, 130.2 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.. build: npm run build, output: dist |
 | report | done | counts: [object Object] |
 | publish | done | repo: https://github.com/shifatmasud/ah-nah-trah-emmelleppi-me-dea, visibility: private |
 
@@ -35,15 +35,15 @@ Client-side code only, as any visitor's browser receives it. No server code, no 
 ## Collected
 
 - Pages: 1 (https://ah-nah-trah.emmelleppi.me/)
-- Shipped files: 114, 117.52 MB (JS 8, CSS 0)
-- Assets (images, fonts, media, models): 112, 115.89 MB
+- Shipped files: 124, 130.20 MB (JS 8, CSS 0)
+- Assets (images, fonts, media, models): 122, 128.56 MB
 
 ## Runtime per page
 
 | Page | Viewport | Title | Graphics contexts | Programs | Draw calls | Frames | Compiled shaders | Requests |
 |---|---|---|---|---|---|---|---|---|
-| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1180 | 4 | 7 |
-| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1116 | 4 | 6 |
+| home | desktop | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1219 | 4 | 7 |
+| home | mobile | ah nah trah · a duck's adventure to see the sea · Three.js W | webgl2,webgl2 | 2 | 0 | 1160 | 4 | 6 |
 
 ## Code
 

@@ -18,15 +18,15 @@
    "stage": "assets",
    "status": "done",
    "stats": {
-    "candidates": 141,
-    "saved": 112,
-    "notFound": 29,
+    "candidates": 152,
+    "saved": 122,
+    "notFound": 30,
     "tooBig": 0,
     "invalid": 0,
     "variants": 63,
     "variantMissed": 0,
     "capturedInvalid": 0,
-    "missed": 37
+    "missed": 38
    }
   },
   {
@@ -130,7 +130,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 115 files, 117.6 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "reason": "dist/: 1 page(s), 125 files, 130.2 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
    "stats": {
     "build": "npm run build",
     "output": "dist"
@@ -142,8 +142,8 @@
    "stats": {
     "counts": {
      "pages": 1,
-     "shippedFiles": 114,
-     "shippedBytes": 117524448,
+     "shippedFiles": 124,
+     "shippedBytes": 130195223,
      "modules": 95,
      "appModules": 94,
      "vendorModules": 1,
@@ -182,8 +182,8 @@
  },
  "counts": {
   "pages": 1,
-  "shippedFiles": 114,
-  "shippedBytes": 117524448,
+  "shippedFiles": 124,
+  "shippedBytes": 130195223,
   "modules": 95,
   "appModules": 94,
   "vendorModules": 1,
