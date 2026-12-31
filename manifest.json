@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "31c34f0"
+  "commit": "1968f5d"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-31T00:55:09.837Z",
+ "decodedAt": "2026-12-31T01:06:30.872Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -82,7 +82,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 98 files, 118.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 98 files, 114.1 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -96,7 +96,7 @@
  "counts": {
   "pages": 1,
   "shippedFiles": 97,
-  "shippedBytes": 118299974,
+  "shippedBytes": 114102434,
   "modules": 93,
   "appModules": 92,
   "vendorModules": 1,
@@ -810,7 +810,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6102,
+   "bytes": 6103,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -850,7 +850,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5800,
+   "bytes": 5802,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1070,7 +1070,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 37491,
+   "bytes": 37241,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1281,6 +1281,26 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/foam/foam.ktx2",
    "bytes": 1942484,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/hdri/qwantani_sunset_puresky_1k.hdr",
+   "bytes": 1061624,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/hdri/qwantani_sunset_puresky_1k.json",
+   "bytes": 248,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/hdri/qwantani_sunset_puresky_2k.hdr",
+   "bytes": 4171959,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/hdri/qwantani_sunset_puresky_2k.json",
+   "bytes": 250,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
@@ -1526,26 +1546,6 @@
   {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/sets.json",
    "bytes": 1071,
-   "purpose": "Shipped file, byte for byte (raw)."
-  },
-  {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo_1k.ktx2",
-   "bytes": 747683,
-   "purpose": "Shipped file, byte for byte (raw)."
-  },
-  {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/albedo.ktx2",
-   "bytes": 2895252,
-   "purpose": "Shipped file, byte for byte (raw)."
-  },
-  {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal_1k.ktx2",
-   "bytes": 1185206,
-   "purpose": "Shipped file, byte for byte (raw)."
-  },
-  {
-   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/terraforma/normal.ktx2",
-   "bytes": 4603480,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
