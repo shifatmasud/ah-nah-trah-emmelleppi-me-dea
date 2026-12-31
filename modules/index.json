@@ -973,6 +973,28 @@
    "purpose": "defines a, o, s, c, l, u, ..."
   },
   {
+   "module": "report-DLd-97k6/app/000_prelude.js",
+   "files": [
+    "report-DLd-97k6/app/000_prelude.js"
+   ],
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "bytes": 193,
+   "lines": 4,
+   "vendor": null,
+   "purpose": "defines r, i"
+  },
+  {
+   "module": "report-DLd-97k6/app/001_a.js",
+   "files": [
+    "report-DLd-97k6/app/001_a.js"
+   ],
+   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
+   "bytes": 9685,
+   "lines": 285,
+   "vendor": null,
+   "purpose": "defines a"
+  },
+  {
    "module": "bench-D6Yba8-K/app/000_prelude.js",
    "files": [
     "bench-D6Yba8-K/app/000_prelude.js"
@@ -1004,28 +1026,6 @@
    "lines": 23,
    "vendor": null,
    "purpose": "defines C"
-  },
-  {
-   "module": "report-DLd-97k6/app/000_prelude.js",
-   "files": [
-    "report-DLd-97k6/app/000_prelude.js"
-   ],
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
-   "bytes": 193,
-   "lines": 4,
-   "vendor": null,
-   "purpose": "defines r, i"
-  },
-  {
-   "module": "report-DLd-97k6/app/001_a.js",
-   "files": [
-    "report-DLd-97k6/app/001_a.js"
-   ],
-   "source": "https://ah-nah-trah.emmelleppi.me/assets/report-DLd-97k6.js",
-   "bytes": 9685,
-   "lines": 285,
-   "vendor": null,
-   "purpose": "defines a"
   }
  ]
 }

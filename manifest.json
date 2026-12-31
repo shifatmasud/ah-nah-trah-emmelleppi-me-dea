@@ -2,7 +2,7 @@
  "schema": "dea.manifest/v1",
  "dea": {
   "version": "0.1.0",
-  "commit": "688add0"
+  "commit": "840102c"
  },
  "site": {
   "url": "https://ah-nah-trah.emmelleppi.me/",
@@ -12,7 +12,7 @@
    "https://ah-nah-trah.emmelleppi.me/"
   ]
  },
- "decodedAt": "2026-12-31T00:27:23.027Z",
+ "decodedAt": "2026-12-31T00:46:02.522Z",
  "source": "live",
  "status": "done",
  "stack": {
@@ -33,7 +33,7 @@
   {
    "stage": "assets",
    "status": "partial",
-   "reason": "20 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest"
+   "reason": "18 variant/captured asset(s) missing or invalid bytes - see assetsMissed in manifest"
   },
   {
    "stage": "sourcemaps",
@@ -83,7 +83,7 @@
   {
    "stage": "site",
    "status": "done",
-   "reason": "dist/: 1 page(s), 60 files, 25.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+   "reason": "dist/: 1 page(s), 98 files, 118.3 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
   },
   {
    "stage": "report",
@@ -96,8 +96,8 @@
  ],
  "counts": {
   "pages": 1,
-  "shippedFiles": 59,
-  "shippedBytes": 25244942,
+  "shippedFiles": 97,
+  "shippedBytes": 118299974,
   "modules": 93,
   "appModules": 92,
   "vendorModules": 1,
@@ -131,12 +131,12 @@
   },
   {
    "path": "dea.run.json",
-   "bytes": 2863,
+   "bytes": 2865,
    "purpose": "Raw stage results of the last run."
   },
   {
    "path": "manifest.json",
-   "bytes": 2441,
+   "bytes": 2443,
    "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
   },
   {
@@ -761,12 +761,12 @@
   },
   {
    "path": "report.json",
-   "bytes": 3737,
+   "bytes": 3740,
    "purpose": "Machine-readable report: stages, stack, runtime, counts."
   },
   {
    "path": "report.md",
-   "bytes": 3790,
+   "bytes": 3793,
    "purpose": "Human report."
   },
   {
@@ -811,7 +811,7 @@
   },
   {
    "path": "runtime/home/desktop/report.json",
-   "bytes": 6102,
+   "bytes": 6104,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -851,7 +851,7 @@
   },
   {
    "path": "runtime/home/mobile/report.json",
-   "bytes": 5800,
+   "bytes": 5805,
    "purpose": "Runtime report for one page and viewport."
   },
   {
@@ -1071,7 +1071,7 @@
   },
   {
    "path": "source/manifest.json",
-   "bytes": 29303,
+   "bytes": 40291,
    "purpose": "URL -> file map of everything collected."
   },
   {
@@ -1330,8 +1330,198 @@
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_albedo.ktx2",
+   "bytes": 403633,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_luma.ktx2",
+   "bytes": 251560,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_normal_bc5.ktx2",
+   "bytes": 1348226,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_1k_normal_eac.ktx2",
+   "bytes": 1344018,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_albedo.ktx2",
+   "bytes": 1450332,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_luma.ktx2",
+   "bytes": 881640,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_bc5.ktx2",
+   "bytes": 5122696,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_beach_01_2k_normal_eac.ktx2",
+   "bytes": 5022905,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_albedo.ktx2",
+   "bytes": 1210807,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_bc5.ktx2",
+   "bytes": 1383217,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_1k_normal_eac.ktx2",
+   "bytes": 1365752,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_albedo.ktx2",
+   "bytes": 4854301,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_normal_bc5.ktx2",
+   "bytes": 5543612,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/aerial_grass_rock_2k_normal_eac.ktx2",
+   "bytes": 5474829,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_albedo.ktx2",
+   "bytes": 405769,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_luma.ktx2",
+   "bytes": 250992,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_bc5.ktx2",
+   "bytes": 1352414,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_1k_normal_eac.ktx2",
+   "bytes": 1273289,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_albedo.ktx2",
+   "bytes": 1571671,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_luma.ktx2",
+   "bytes": 877942,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_normal_bc5.ktx2",
+   "bytes": 5434161,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/damp_beach_sand_02_2k_normal_eac.ktx2",
+   "bytes": 5244192,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
    "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/pebbles.ktx2",
    "bytes": 529800,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_albedo.ktx2",
+   "bytes": 1192173,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_luma.ktx2",
+   "bytes": 255248,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_bc5.ktx2",
+   "bytes": 1375210,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_1k_normal_eac.ktx2",
+   "bytes": 1347559,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_albedo.ktx2",
+   "bytes": 4719432,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_luma.ktx2",
+   "bytes": 902669,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_bc5.ktx2",
+   "bytes": 5507317,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/rock_01_2k_normal_eac.ktx2",
+   "bytes": 5399256,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_albedo.ktx2",
+   "bytes": 1116279,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_luma.ktx2",
+   "bytes": 261144,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_bc5.ktx2",
+   "bytes": 1378331,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_1k_normal_eac.ktx2",
+   "bytes": 1369216,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_albedo.ktx2",
+   "bytes": 4413600,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_luma.ktx2",
+   "bytes": 919076,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_normal_bc5.ktx2",
+   "bytes": 5436855,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ah-nah-trah.emmelleppi.me/assets/terrain/seaside_rock_2k_normal_eac.ktx2",
+   "bytes": 5393709,
    "purpose": "Shipped file, byte for byte (raw)."
   },
   {
